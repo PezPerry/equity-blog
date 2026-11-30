@@ -2,6 +2,23 @@
   "_comment": "Trading Log registry. Newest first. Rebuild the index and the front-page teaser with: python build-trading-log.py. Register a new entry page (root HTML tagged tile-variant=trading-log) with: python build-trading-log.py --add <file.html>. 'url' is the branded address the row links to; 'source' is the Pages copy (null for entries stored only in Base44). 'time' is the UK time the note went live.",
   "entries": [
     {
+      "slug": "housebuilders-vistry-cash-call",
+      "date": "2026-11-30",
+      "time": "09:20",
+      "tag": "Market view",
+      "tickers": [
+        "VTY",
+        "CRST"
+      ],
+      "companies": "Vistry Group, Crest Nicholson",
+      "title": "Housebuilders: Vistry's cash call puts liquidity back in focus",
+      "why": "Vistry falls around -60% after warning on its 2026 loss and announcing a £500m equity raise. What it means for Crest Nicholson's own liquidity position.",
+      "url": "https://equityandmarketsinsight.com/TradeDetail?slug=housebuilders-vistry-cash-call",
+      "source": "housebuilders-vistry-cash-call.html",
+      "readMinutes": 2,
+      "related": null
+    },
+    {
       "slug": "nasdaq-weak-but-may-turn-quickly",
       "date": "2026-11-10",
       "time": "18:34",
