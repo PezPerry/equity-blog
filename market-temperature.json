@@ -1,7 +1,7 @@
 {
  "snapshot_version": 1,
- "generated_at_utc": "2026-11-29T07:00:10.732673+00:00",
- "synced_at_utc": "2026-11-29T07:10:02+00:00",
+ "generated_at_utc": "2026-11-30T07:00:10.659420+00:00",
+ "synced_at_utc": "2026-11-30T07:10:02+00:00",
  "note": "Latest prices, checked about once an hour and possibly delayed, compared with the last completed close.",
  "instruments": [
   {
@@ -16,7 +16,7 @@
    "previous_date": "2026-11-26",
    "direction": "Up",
    "description": "Rising",
-   "status": "Market closed",
+   "status": "Latest completed session",
    "roll_warning": null,
    "live": null
   },
@@ -32,7 +32,7 @@
    "previous_date": "2026-11-25",
    "direction": "Up",
    "description": "Rising",
-   "status": "Market closed",
+   "status": "Latest completed session",
    "roll_warning": null,
    "live": null
   },
@@ -48,7 +48,7 @@
    "previous_date": "2026-11-26",
    "direction": "Down",
    "description": "Anxiety easing",
-   "status": "Market closed",
+   "status": "Latest completed session",
    "roll_warning": null,
    "live": null
   },
@@ -56,17 +56,25 @@
    "id": "brent",
    "name": "Brent crude futures",
    "units": "USD per barrel",
-   "latest": 90.83999633789062,
+   "latest": 95.44000244140625,
    "previous": 94.61000061035156,
-   "change": -0.03984784111763817,
-   "score": -0.673762435933049,
+   "change": 0.008772876288977383,
+   "score": 0.14833512513641117,
    "observation_date": "2026-11-27",
    "previous_date": "2026-11-25",
-   "direction": "Down",
-   "description": "Falling",
-   "status": "Market closed",
+   "direction": "Up",
+   "description": "Rising slightly",
+   "status": "Latest completed session",
    "roll_warning": "Rolling front-contract series: expiry/roll can cause artificial daily jumps. Yahoo does not supply a verified daily contract mapping here, so no roll adjustment is claimed. Closes are not guaranteed official settlements.",
-   "live": null
+   "live": {
+    "price": 92.01,
+    "change": -0.03593883438458667,
+    "score": -0.6076674650470686,
+    "as_at_utc": "2026-11-30T07:00:22+00:00",
+    "session_date": "2026-11-30",
+    "direction": "Down",
+    "description": "Falling"
+   }
   },
   {
    "id": "gas",
@@ -80,25 +88,41 @@
    "previous_date": "2026-11-25",
    "direction": "Up",
    "description": "Rising strongly",
-   "status": "Market closed",
+   "status": "Latest completed session",
    "roll_warning": "Rolling front-contract series: expiry/roll can cause artificial daily jumps. Yahoo does not supply a verified daily contract mapping here, so no roll adjustment is claimed. Closes are not guaranteed official settlements.",
-   "live": null
+   "live": {
+    "price": 3.443,
+    "change": -0.013749624154377194,
+    "score": -0.20966519034014078,
+    "as_at_utc": "2026-11-30T07:00:13+00:00",
+    "session_date": "2026-11-30",
+    "direction": "Down",
+    "description": "Falling slightly"
+   }
   },
   {
    "id": "gold",
    "name": "Gold futures",
    "units": "USD per troy ounce",
-   "latest": 3668.5,
+   "latest": 3639.60009765625,
    "previous": 3535.800048828125,
-   "change": 0.03753038897543304,
-   "score": 1.0,
+   "change": 0.029356877480254395,
+   "score": 0.9465559816295412,
    "observation_date": "2026-11-27",
    "previous_date": "2026-11-25",
    "direction": "Up",
    "description": "Rising strongly",
-   "status": "Market closed",
+   "status": "Latest completed session",
    "roll_warning": "Rolling front-contract series: expiry/roll can cause artificial daily jumps. Yahoo does not supply a verified daily contract mapping here, so no roll adjustment is claimed. Closes are not guaranteed official settlements.",
-   "live": null
+   "live": {
+    "price": 3685.6,
+    "change": 0.012638724340449325,
+    "score": 0.40751132788784317,
+    "as_at_utc": "2026-11-30T07:00:19+00:00",
+    "session_date": "2026-11-30",
+    "direction": "Up",
+    "description": "Rising"
+   }
   },
   {
    "id": "pound",
@@ -112,9 +136,17 @@
    "previous_date": "2026-11-26",
    "direction": "Up",
    "description": "Strengthening slightly",
-   "status": "Market closed",
+   "status": "Latest completed session",
    "roll_warning": null,
-   "live": null
+   "live": {
+    "price": 101.52419605165936,
+    "change": 1.2778322704409817e-06,
+    "score": 0.00032478836675910644,
+    "as_at_utc": "2026-11-30T07:10:01+00:00",
+    "session_date": "2026-11-30",
+    "direction": "Up",
+    "description": "Little changed"
+   }
   },
   {
    "id": "dollar",
@@ -128,9 +160,17 @@
    "previous_date": "2026-11-25",
    "direction": "Up",
    "description": "Strengthening",
-   "status": "Market closed",
+   "status": "Latest completed session",
    "roll_warning": null,
-   "live": null
+   "live": {
+    "price": 104.202,
+    "change": 0.0018459557718117914,
+    "score": 0.2903429625163309,
+    "as_at_utc": "2026-11-30T07:00:22+00:00",
+    "session_date": "2026-11-30",
+    "direction": "Up",
+    "description": "Strengthening"
+   }
   }
  ]
 }
