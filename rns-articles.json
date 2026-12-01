@@ -1,5 +1,18 @@
 [
   {
+    "company": "Mobico Group PLC",
+    "ticker": "MCG",
+    "publish_date": "01 December 2026",
+    "date_iso": "2026-12-01",
+    "time_period": "",
+    "announcement_type": "Acquisition / deal",
+    "period_detail": "",
+    "priority": "medium",
+    "source_format": "html",
+    "added_at": "2026-12-01T07:16:00.388538",
+    "locked": true
+  },
+  {
     "company": "RHI Magnesita NV",
     "ticker": "RHIM",
     "publish_date": "30 November 2026",
@@ -259,10 +272,23 @@
     "time_period": "H1 to 30 September 2026",
     "announcement_type": "Interim results",
     "period_detail": "H1 to 30 September 2026",
-    "priority": "high",
+    "type_workings": "Type stated explicitly in the source document. [rns.json record]",
+    "body": "<ul><li><strong>Investec plc</strong> has published its <strong>unaudited consolidated interim financial report</strong> for the <strong>six months ended 30 September 2026</strong>.</li><li>Disclosed under the <strong>dual listed company</strong> structure, notifying both the <strong>London Stock Exchange</strong> and the <strong>JSE</strong> (share codes <strong>INVP</strong> / <strong>INL</strong>).</li><li>The scraped page is a <strong>publication notice only</strong> — it links to the full RNS PDF and contains <strong>no financial figures</strong>; results detail (revenue, profit, EPS, dividend, guidance) is in the linked document, not this text.</li><li>Document also submitted to the <strong>National Storage Mechanism</strong> for inspection.</li></ul>",
     "source_format": "html",
-    "added_at": "2026-11-27T13:55:55.031592",
-    "locked": true
+    "headline": "Investec publishes its unaudited consolidated interim financial report for the six months ended 30 September 2026.",
+    "priority": "high",
+    "priority_reason": "Interim results publication for the dual-listed banking and wealth group, a market-moving event for traders.",
+    "figures": [],
+    "guidance": {
+      "status": "none",
+      "previous": "",
+      "current": "",
+      "commentary": ""
+    },
+    "explainer": "",
+    "source_url": "https://uk.advfn.com/stock-market/london/investec-INVP/share-news/Investec-PLC-Half-year-Financial-Report/99796271",
+    "related_news_url": "https://news.google.com/search?q=%22Investec%20plc%22",
+    "added_at": "2026-11-27T13:55:55.031592"
   },
   {
     "company": "Gamma Communications plc",
@@ -272,10 +298,23 @@
     "time_period": "",
     "announcement_type": "Acquisition / deal",
     "period_detail": "",
-    "priority": "high",
+    "type_workings": "Type stated explicitly in the source document. [rns.json record]",
+    "body": "<ul><li><strong>Gamma Communications plc</strong> confirms all regulatory Conditions (paragraphs 3(a) to 3(g) of the Scheme Document) for the recommended cash acquisition by <strong>Bradbury Bidco Limited</strong> — a vehicle of funds advised by <strong>Epiris GP III Limited</strong> — are now <strong>satisfied</strong>.</li><li>The deal is implemented via a <strong>Court-sanctioned scheme of arrangement</strong>; shareholders approved all resolutions at meetings held on <strong>2 November 2026</strong>.</li><li><strong>Sanction Hearing</strong> scheduled for <strong>14 January 2027</strong> — the earliest date given the Court's holiday closure — with the Scheme expected to become <strong>Effective on 18 January 2027</strong>.</li><li>Last day of dealings on the Main Market expected <strong>15 January 2027</strong>; dealings suspended from <strong>7.30 a.m. on 18 January 2027</strong> and listing cancelled from <strong>7.30 a.m. on 19 January 2027</strong>.</li><li>Dates are indicative only and subject to Court sanction and delivery of the Court Order to the Registrar of Companies.</li><li>Advisers: <strong>Barclays</strong> (lead), <strong>Q Advisors</strong>, <strong>Investec</strong> and <strong>Peel Hunt</strong> for Gamma; <strong>Goldman Sachs International</strong> for Epiris/Bidco.</li></ul>",
     "source_format": "html",
-    "added_at": "2026-11-27T10:55:54.879868",
-    "locked": true
+    "headline": "All regulatory conditions for Epiris's recommended cash takeover of Gamma are satisfied, with the scheme expected effective 18 January 2027 and shares cancelled 19 January.",
+    "priority": "high",
+    "priority_reason": "Material M&A milestone: all regulatory conditions for the Epiris cash takeover are now satisfied, with a firm timetable to delisting.",
+    "figures": [],
+    "guidance": {
+      "status": "none",
+      "previous": "",
+      "current": "",
+      "commentary": ""
+    },
+    "explainer": "",
+    "source_url": "https://uk.advfn.com/stock-market/london/gamma-communications-GAMA/share-news/Gamma-Communications-PLC-Statement-re-Satisfaction/99792294",
+    "related_news_url": "https://news.google.com/search?q=%22Gamma%20Communications%20plc%22",
+    "added_at": "2026-11-27T10:55:54.879868"
   },
   {
     "company": "Entain plc",
@@ -285,10 +324,23 @@
     "time_period": "",
     "announcement_type": "Corporate update",
     "period_detail": "",
-    "priority": "high",
+    "type_workings": "Rule 'fallback': no specific pattern matched; generic corporate announcement [rns.json record]",
+    "body": "<ul><li><strong>Entain Group Pty Ltd</strong> (<strong>Entain Australia</strong>) has reached a preliminary agreement with <strong>AUSTRAC</strong> to resolve the civil penalty proceedings begun in <strong>December 2024</strong> in the Federal Court of Australia.</li><li>Proposed terms: a <strong>Statement of Agreed Facts and Admissions</strong> and payment of a <strong>AU$185m</strong> civil penalty <strong>plus AUSTRAC's costs</strong>; an application has been filed to vacate the scheduled trial dates.</li><li>The proceedings relate to contraventions of Australia's <strong>Anti-Money Laundering and Counter-Terrorism Financing Act 2006</strong> over the period <strong>December 2018 to August 2024</strong>.</li><li>Terms remain subject to final approval by the boards of <strong>Entain plc</strong> and AUSTRAC and by the <strong>Federal Court of Australia</strong> — no certainty of final approval; penalty expected to be paid in full in <strong>late December 2026</strong>.</li><li>Entain says it co-operated fully and has completed significant enhancements to Entain Australia's AML/CTF systems, processes and controls.</li></ul>",
     "source_format": "html",
-    "added_at": "2026-11-27T10:55:54.843851",
-    "locked": true
+    "headline": "Entain's Australian subsidiary reaches preliminary agreement with AUSTRAC to settle anti-money-laundering proceedings for a AU$185m civil penalty plus costs.",
+    "priority": "high",
+    "priority_reason": "Material inside-information disclosure: a preliminary AU$185m regulatory settlement resolving long-running AML proceedings against Entain's Australian business.",
+    "figures": [],
+    "guidance": {
+      "status": "none",
+      "previous": "",
+      "current": "",
+      "commentary": ""
+    },
+    "explainer": "",
+    "source_url": "https://uk.advfn.com/stock-market/london/entain-ENT/share-news/Entain-PLC-Preliminary-agreement-reached-with-AUST/99792301",
+    "related_news_url": "https://news.google.com/search?q=%22Entain%20plc%22",
+    "added_at": "2026-11-27T10:55:54.843851"
   },
   {
     "company": "Diploma PLC",
@@ -298,10 +350,23 @@
     "time_period": "",
     "announcement_type": "Board / management change",
     "period_detail": "",
-    "priority": "medium",
+    "type_workings": "Type stated explicitly in the source document. [rns.json record]",
+    "body": "<ul><li><strong>Janice Stipp</strong>, Non-Executive Director and Chair of the Audit Committee, will step down from the board on <strong>31 December 2026</strong>, citing other commitments.</li><li><strong>Mandy Gradden</strong>, independent Non-Executive Director and Audit Committee member, succeeds her as <strong>Chair of the Audit Committee from 1 December 2026</strong>, allowing an orderly handover.</li><li>Routine Listing Rule 6.4.6R disclosure with <strong>no impact</strong> on trading or guidance.</li></ul>",
     "source_format": "html",
-    "added_at": "2026-11-27T10:55:54.805096",
-    "locked": true
+    "headline": "Audit Committee Chair Janice Stipp to step down from Diploma's board on 31 December 2026, with Mandy Gradden succeeding her from 1 December 2026.",
+    "priority": "medium",
+    "priority_reason": "Routine board and audit committee composition change with no impact on trading or guidance.",
+    "figures": [],
+    "guidance": {
+      "status": "none",
+      "previous": "",
+      "current": "",
+      "commentary": ""
+    },
+    "explainer": "",
+    "source_url": "https://uk.advfn.com/stock-market/london/diploma-DPLM/share-news/Diploma-PLC-Board-and-Audit-Committee-changes/99794510",
+    "related_news_url": "https://news.google.com/search?q=%22Diploma%20PLC%22",
+    "added_at": "2026-11-27T10:55:54.805096"
   },
   {
     "company": "Coca-Cola HBC AG",
@@ -311,10 +376,23 @@
     "time_period": "",
     "announcement_type": "Acquisition / deal",
     "period_detail": "",
-    "priority": "high",
+    "type_workings": "Type stated explicitly in the source document. [rns.json record]",
+    "body": "<ul><li><strong>Coca-Cola HBC</strong> has completed the acquisition of a <strong>75% shareholding</strong> in <strong>Coca-Cola Beverages Africa (CCBA)</strong> from <strong>The Coca-Cola Company</strong> and <strong>Gutsche Family Investments</strong> for a combined <strong>$2.6bn</strong> (at signing).</li><li>Deal adds <strong>14 African markets</strong>, makes the group the <strong>second-largest Coca-Cola bottler globally</strong> by volume, serving <strong>~1.2 billion consumers</strong> across <strong>43 markets</strong> and employing nearly <strong>50,000 people</strong>.</li><li>Final condition cleared with merger control approval from the <strong>Fair Competition Commission of Tanzania</strong>; UKLR 7.3.3R confirmation of no material change.</li><li><strong>21,027,676 new ordinary shares</strong> issued to <strong>GFI</strong>, representing <strong>5.45%</strong> of enlarged share capital; admission to LSE, JSE and Euronext Athens expected <strong>Monday 30 November 2026</strong>.</li><li>Cash funded via existing liquidity and bonds issued <strong>March 2026</strong>; leverage to stay within the <strong>1.5–2.0x</strong> net debt/EBITDA target range; transaction reconfirmed as <strong>low-single-digit EPS accretive</strong> from the first full year post-completion.</li><li>A <strong>call/put option</strong> covers the remaining <strong>25%</strong> TCCC stake, exercisable between three and five years after completion; CCBA detail and 2026 figures due with FY2026 results on <strong>17 February 2027</strong>.</li></ul>",
     "source_format": "html",
-    "added_at": "2026-11-27T07:56:04.798519",
-    "locked": true
+    "headline": "Coca-Cola HBC completes its $2.6bn acquisition of a 75% stake in Coca-Cola Beverages Africa, becoming the world's second-largest Coca-Cola bottler by volume.",
+    "priority": "high",
+    "priority_reason": "Completion of a $2.6bn transformational acquisition making Coca-Cola HBC the second-largest Coca-Cola bottler globally, with new share issuance and EPS accretion.",
+    "figures": [],
+    "guidance": {
+      "status": "none",
+      "previous": "",
+      "current": "",
+      "commentary": ""
+    },
+    "explainer": "",
+    "source_url": "https://uk.advfn.com/stock-market/london/coca-cola-hbc-CCH/share-news/Coca-Cola-HBC-AG-Completion-of-CCBA-acquisition/99793001",
+    "related_news_url": "https://news.google.com/search?q=%22Coca-Cola%20HBC%20AG%22",
+    "added_at": "2026-11-27T07:56:04.798519"
   },
   {
     "company": "Imperial Brands plc",
@@ -324,10 +402,23 @@
     "time_period": "",
     "announcement_type": "M&A / takeover approach",
     "period_detail": "",
-    "priority": "high",
+    "type_workings": "Type stated explicitly in the source document. [rns.json record]",
+    "body": "<ul><li><strong>Imperial Brands</strong> notes the announcement by <strong>Altria Group, Inc.</strong> that it is considering a <strong>possible offer</strong> for the company, made under Rule 2.4 of the Takeover Code.</li><li>Board confirms it has had <strong>no discussions with, or approach or proposal from, Altria</strong> or the third party referenced in Altria's announcement.</li><li>Board says it will consider any proposal to maximise shareholder value, but states <strong>strong confidence in its strategy and trading</strong> per FY results published <strong>17 November 2026</strong>.</li><li>Under Rule 2.6(a), Altria must by <strong>5.00pm on 24 December 2026</strong> either announce a firm intention to bid or walk away (a 'put up or shut up' deadline).</li><li>Shareholders advised to <strong>take no action</strong>; <strong>Goldman Sachs</strong> and <strong>Morgan Stanley</strong> advising Imperial Brands.</li></ul>",
     "source_format": "html",
-    "added_at": "2026-11-27T07:07:58.946811",
-    "locked": true
+    "headline": "Imperial Brands notes Altria Group is considering a possible offer, but confirms it has had no approach or discussions with the US tobacco group.",
+    "priority": "high",
+    "priority_reason": "A Rule 2.4 statement responding to a possible takeover offer for a FTSE 100 constituent is highly price-sensitive.",
+    "figures": [],
+    "guidance": {
+      "status": "none",
+      "previous": "",
+      "current": "",
+      "commentary": ""
+    },
+    "explainer": "",
+    "source_url": "https://uk.advfn.com/stock-market/london/imperial-brands-IMB/share-news/Imperial-Brands-PLC-Statement-re-Possible-Offer/99791620",
+    "related_news_url": "https://news.google.com/search?q=%22Imperial%20Brands%20plc%22",
+    "added_at": "2026-11-27T07:07:58.946811"
   },
   {
     "company": "Crest Nicholson Holdings Ltd",
@@ -337,10 +428,23 @@
     "time_period": "",
     "announcement_type": "Board / management change",
     "period_detail": "",
-    "priority": "medium",
+    "type_workings": "Type stated explicitly in the source document. [rns.json record]",
+    "body": "<ul><li><strong>Iain Ferguson</strong> to retire as Chairman of <strong>Crest Nicholson</strong>, stepping down at the conclusion of the Group's <strong>AGM in March 2027</strong>.</li><li>Decision follows his approaching <strong>eight years</strong> on the Board.</li><li>A search is underway to identify and appoint his successor; a further announcement will follow in due course.</li><li>Routine board succession with <strong>no impact</strong> on trading or guidance.</li></ul>",
     "source_format": "html",
-    "added_at": "2026-11-27T07:07:58.917337",
-    "locked": true
+    "headline": "Crest Nicholson Chairman Iain Ferguson to retire at the March 2027 AGM after nearly eight years on the Board, with a successor search underway.",
+    "priority": "medium",
+    "priority_reason": "Chairman's planned retirement is a notable board change but has a long notice period and no impact on trading or guidance.",
+    "figures": [],
+    "guidance": {
+      "status": "none",
+      "previous": "",
+      "current": "",
+      "commentary": ""
+    },
+    "explainer": "",
+    "source_url": "https://uk.advfn.com/stock-market/london/crest-nicholson-CRST/share-news/Crest-Nicholson-Holdings-PLC-Directorate-change/99791563",
+    "related_news_url": "https://news.google.com/search?q=%22Crest%20Nicholson%20Holdings%20plc%22",
+    "added_at": "2026-11-27T07:07:58.917337"
   },
   {
     "company": "Shawbrook Group PLC",
