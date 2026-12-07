@@ -1324,8 +1324,9 @@ if (window.parent !== window) {
   shellTargets().forEach(o => { try { window.parent.postMessage({ type: 'emi-rns-request' }, o); } catch (e) {} });
 }
 
-function loadPublicFeed() {
-  return fetch(LIVE_PUBLIC_FEED + '?refresh=' + Math.floor(Date.now()/15000), {cache:'no-store',signal:AbortSignal.timeout(10000)}).then(r => {
+function loadPublicFeed(live = false) {
+  const url = live ? LIVE_PUBLIC_FEED.replace('rns-articles.json','rns-live.json') : LIVE_PUBLIC_FEED;
+  return fetch(url + '?refresh=' + Math.floor(Date.now()/15000), {cache:'no-store',signal:AbortSignal.timeout(10000)}).then(r => {
     if (!r.ok) throw new Error('HTTP ' + r.status);
     return r.json();
   }).catch(() => fetch('rns-articles.json?' + Date.now(), {cache:'no-store',signal:AbortSignal.timeout(10000)}).then(r => {
@@ -1351,9 +1352,12 @@ async function refreshLiveFeed() {
   if (refreshing || document.hidden) return;
   refreshing = true;
   try {
-    const data = await loadPublicFeed();
-    if (!Array.isArray(data)) throw new Error('Invalid feed');
-    publicRecords = data;
+    const data = await loadPublicFeed(true);
+    if (Array.isArray(data)) publicRecords = data;
+    else if (data && Array.isArray(data.records) && /^\d{4}-\d{2}-\d{2}$/.test(data.window_start)) {
+      // Replace the complete recent window, keeping the older history loaded once.
+      publicRecords = publicRecords.filter(a => (a.date_iso || '') < data.window_start && (a.added_at || '').slice(0,10) < data.window_start).concat(data.records);
+    } else throw new Error('Invalid feed');
     // If the shell ceases to authorise replies, recent private data expires.
     if (Date.now()-recentReceivedAt > 75000) { recentRecords=[]; shellUnlocked=false; }
     applyLiveRecords();
