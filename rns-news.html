@@ -626,10 +626,10 @@ function isEmbargoed(a) {
   return (iso && iso >= cutoffISO) || (added && added >= cutoffISO);
 }
 function renderLocked() {
-  return '<div class="rns-locked"><h4>Sign in to read this announcement</h4>'
-    + '<p>Summaries of announcements from the last ' + RNS_EMBARGO_DAYS + ' days are for account holders. '
-    + 'A free account is all you need, and older announcements stay open to everyone.</p>'
-    + '<div class="rns-locked-actions"><a href="' + JOIN_URL + '" target="_top" rel="noopener">Create a free account</a>'
+  return '<div class="rns-locked"><h4>Premium announcement</h4>'
+    + '<p>Announcements from the last ' + RNS_EMBARGO_DAYS + ' days are for Premium subscribers. '
+    + 'Older announcements stay open to everyone.</p>'
+    + '<div class="rns-locked-actions"><a href="https://equityandmarketsinsight.com/Premium" target="_top" rel="noopener">Go Premium</a>'
     + '<a class="rns-locked-signin" href="' + JOIN_URL + '" target="_top" rel="noopener">Sign in</a></div></div>';
 }
 if (MY_MODE) watchFilterActive = true;
