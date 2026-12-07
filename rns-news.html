@@ -611,7 +611,7 @@ function shellTargets() {
   return SHELL_ORIGINS;
 }
 function rnsKey(a) {
-  return [a.added_at || '', a.date_iso || '', a.ticker || '', a.company || ''].join('|');
+  return a.announcement_id || [a.added_at || '', a.date_iso || '', a.ticker || '', a.company || ''].join('|');
 }
 function isEmbargoed(a) {
   if (a && a.locked) return true;
@@ -1158,6 +1158,7 @@ function renderCompanies() {
 
 /* ── Render cards ── */
 function renderArticles() {
+  const openKeys = new Set(Array.from(document.querySelectorAll('.card.open[data-announcement-key]')).map(n => n.dataset.announcementKey));
   const filtered = getFiltered();
   const container = document.getElementById('articleList');
   const countEl = document.getElementById('resultCount');
@@ -1205,7 +1206,7 @@ function renderArticles() {
     const signalShortLabels = { high: 'H', medium: 'M', low: 'L' };
     const signalBadge = `<span class="signal-badge signal-${signal}" title="${(a.priority_reason && !isEmbargoed(a)) ? esc(a.priority_reason) : ''}">${signalLabels[signal]}</span><span class="signal-short signal-short-${signal}">${signalShortLabels[signal]}</span>`;
     return `
-      <div class="card" id="card-${i}">
+      <div class="card${openKeys.has(rnsKey(a)) ? ' open' : ''}" id="card-${i}" data-announcement-key="${esc(rnsKey(a))}">
         <div class="card-header" onclick="toggleCard(${i})">
           <div class="card-title-area">
             <div class="card-company">${esc(a.company)} ${tickerBadge}</div>
@@ -1218,7 +1219,7 @@ function renderArticles() {
             ${chevronSVG}
           </div>
         </div>
-        <div class="card-body">${isEmbargoed(a) ? renderLocked() : renderBody(a) + renderNumbers(a) + renderLinks(a) + renderTimeline(a)}</div>
+        <div class="card-body">${isEmbargoed(a) ? renderLocked() : (a.summary_status && a.summary_status !== 'complete' ? '<p>Announcement received. Summary in progress.</p>' : renderBody(a) + renderNumbers(a)) + renderLinks(a) + renderTimeline(a)}</div>
       </div>`;
   }).join('');
 }
@@ -1278,12 +1279,18 @@ function handleDeepLink() {
 /* ── Full records for signed-in visitors (Paywall Phase 2) ── */
 let rawArticles = null;     // the file as loaded, stubs included
 let pendingRecent = null;   // a shell reply that arrived before the file did
+let recentRecords = [];
+let recentReceivedAt = 0;
+let publicRecords = [];
+let refreshing = false;
+let lastFeedSignature = '';
+const LIVE_PUBLIC_FEED = 'https://raw.githubusercontent.com/PezPerry/equity-blog/main/rns-articles.json';
 function buildArticles() {
   allArticles = rawArticles.filter(a => {
     if (a.locked) return !a.empty;   // stub: listed with the sign-in panel
     const hasBody = a.body && a.body.trim().length > 0 && !/cannot summarise/i.test(a.body);
     const hasDetails = a.details && Array.isArray(a.details) && a.details.length > 0;
-    return hasBody || hasDetails;
+    return hasBody || hasDetails || (a.summary_status && a.summary_status !== 'complete');
   });
   companyHistory = new Map();
   allArticles.forEach((a, i) => {
@@ -1295,17 +1302,21 @@ function buildArticles() {
 function mergeRecent(records) {
   const byKey = new Map();
   records.forEach(r => { if (r && typeof r === 'object' && !r.locked) byKey.set(rnsKey(r), r); });
-  rawArticles = rawArticles.map(a => (a.locked && byKey.has(rnsKey(a))) ? byKey.get(rnsKey(a)) : a);
+  const merged = new Map(rawArticles.map(a => [rnsKey(a), a]));
+  // Authenticated records can arrive before a static deployment contains their
+  // stub. Append them as well as upgrading pending metadata in place.
+  byKey.forEach((r,k) => merged.set(k,r));
+  rawArticles = Array.from(merged.values()).sort((a,b) => (b.date_iso || '').localeCompare(a.date_iso || '') || (b.source_published_at || b.added_at || '').localeCompare(a.source_published_at || a.added_at || ''));
 }
 window.addEventListener('message', e => {
   if (SHELL_ORIGINS.indexOf(e.origin) === -1 || e.source !== window.parent) return;
   const d = e.data;
   if (!d || d.type !== 'emi-rns-recent' || !Array.isArray(d.records)) return;
   shellUnlocked = true;
+  recentRecords = d.records;
+  recentReceivedAt = Date.now();
   if (!rawArticles) { pendingRecent = d.records; return; }
-  mergeRecent(d.records);
-  buildArticles();
-  renderArticles();
+  applyLiveRecords();
   if (location.hash.indexOf('#item=') === 0) handleDeepLink();
 });
 if (window.parent !== window) {
@@ -1313,11 +1324,49 @@ if (window.parent !== window) {
   shellTargets().forEach(o => { try { window.parent.postMessage({ type: 'emi-rns-request' }, o); } catch (e) {} });
 }
 
-Promise.all([
-  fetch('rns-articles.json?' + Date.now()).then(r => {
+function loadPublicFeed() {
+  return fetch(LIVE_PUBLIC_FEED + '?refresh=' + Math.floor(Date.now()/15000), {cache:'no-store',signal:AbortSignal.timeout(10000)}).then(r => {
     if (!r.ok) throw new Error('HTTP ' + r.status);
     return r.json();
-  }),
+  }).catch(() => fetch('rns-articles.json?' + Date.now(), {cache:'no-store',signal:AbortSignal.timeout(10000)}).then(r => {
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    return r.json();
+  }));
+}
+function applyLiveRecords() {
+  const signature = JSON.stringify([publicRecords, recentRecords]);
+  if (signature === lastFeedSignature) return;
+  lastFeedSignature = signature;
+  rawArticles = publicRecords.map(r => ({...r}));
+  if (recentRecords.length) mergeRecent(recentRecords);
+  buildArticles();
+  const company = document.getElementById('companyFilter').value;
+  const sector = document.getElementById('sectorFilter').value;
+  populateCompanyFilter(); populateSectorFilter();
+  document.getElementById('companyFilter').value = company;
+  document.getElementById('sectorFilter').value = sector;
+  renderArticles();
+}
+async function refreshLiveFeed() {
+  if (refreshing || document.hidden) return;
+  refreshing = true;
+  try {
+    const data = await loadPublicFeed();
+    if (!Array.isArray(data)) throw new Error('Invalid feed');
+    publicRecords = data;
+    // If the shell ceases to authorise replies, recent private data expires.
+    if (Date.now()-recentReceivedAt > 75000) { recentRecords=[]; shellUnlocked=false; }
+    applyLiveRecords();
+  } catch (err) { console.warn('RNS refresh failed; retaining last successful feed', err); }
+  finally {
+    shellTargets().forEach(o => { try { window.parent.postMessage({type:'emi-rns-request'},o); } catch (_) {} });
+    refreshing=false;
+  }
+}
+setInterval(refreshLiveFeed,15000);
+document.addEventListener('visibilitychange', () => { if (!document.hidden) refreshLiveFeed(); });
+Promise.all([
+  loadPublicFeed(),
   // Registry + analysis index are optional: links simply don't render without them.
   fetch('companies.json?' + Date.now()).then(r => r.ok ? r.json() : {}).catch(() => ({})),
   fetch('analysis-index.json?' + Date.now()).then(r => r.ok ? r.json() : {}).catch(() => ({})),
@@ -1327,12 +1376,9 @@ Promise.all([
     registry = reg || {};
     analysisIndex = analysis || {};
     calendarIndex = (cal && cal.by_ticker) || {};
-    rawArticles = Array.isArray(data) ? data : [];
-    if (pendingRecent) { mergeRecent(pendingRecent); pendingRecent = null; }
-    buildArticles();
-    populateCompanyFilter();
-    populateSectorFilter();
-    renderArticles();
+    publicRecords = Array.isArray(data) ? data : [];
+    if (pendingRecent) { recentRecords=pendingRecent; pendingRecent = null; }
+    applyLiveRecords();
     handleDeepLink();
   })
   .catch(err => {
