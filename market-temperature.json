@@ -1,7 +1,7 @@
 {
  "snapshot_version": 1,
  "generated_at_utc": "2026-12-07T07:00:13.261336+00:00",
- "synced_at_utc": "2026-12-07T10:10:04+00:00",
+ "synced_at_utc": "2026-12-07T11:10:05+00:00",
  "note": "Latest prices, checked about once an hour and possibly delayed, compared with the last completed close.",
  "instruments": [
   {
@@ -19,10 +19,10 @@
    "status": "Latest completed session",
    "roll_warning": null,
    "live": {
-    "price": 10987.41,
-    "change": 0.0010121986015501072,
-    "score": 0.06324769705438223,
-    "as_at_utc": "2026-12-07T09:55:33+00:00",
+    "price": 10993.57,
+    "change": 0.00157340776216075,
+    "score": 0.09831511062330815,
+    "as_at_utc": "2026-12-07T10:55:34+00:00",
     "session_date": "2026-12-07",
     "direction": "Up",
     "description": "Rising slightly"
@@ -59,13 +59,13 @@
    "status": "Latest completed session",
    "roll_warning": null,
    "live": {
-    "price": 21.75,
-    "change": 0.0036917361986339436,
-    "score": -0.013947195153624485,
-    "as_at_utc": "2026-12-07T09:55:31+00:00",
+    "price": 22.12,
+    "change": 0.020766032400633794,
+    "score": -0.07845303425670012,
+    "as_at_utc": "2026-12-07T10:55:31+00:00",
     "session_date": "2026-12-07",
     "direction": "Up",
-    "description": "Little changed"
+    "description": "Anxiety rising slightly"
    }
   },
   {
@@ -83,10 +83,10 @@
    "status": "Latest completed session",
    "roll_warning": "Rolling front-contract series: expiry/roll can cause artificial daily jumps. Yahoo does not supply a verified daily contract mapping here, so no roll adjustment is claimed. Closes are not guaranteed official settlements.",
    "live": {
-    "price": 92.73,
-    "change": 0.01200483225531257,
-    "score": 0.20459885035982037,
-    "as_at_utc": "2026-12-07T09:59:59+00:00",
+    "price": 92.19,
+    "change": 0.006111565681195419,
+    "score": 0.10415966551450644,
+    "as_at_utc": "2026-12-07T11:00:20+00:00",
     "session_date": "2026-12-07",
     "direction": "Up",
     "description": "Rising slightly"
@@ -110,7 +110,7 @@
     "price": 3.49,
     "change": -0.026227708628556945,
     "score": -0.387116970184209,
-    "as_at_utc": "2026-12-07T10:00:22+00:00",
+    "as_at_utc": "2026-12-07T11:00:30+00:00",
     "session_date": "2026-12-07",
     "direction": "Down",
     "description": "Falling"
@@ -131,10 +131,10 @@
    "status": "Latest completed session",
    "roll_warning": "Rolling front-contract series: expiry/roll can cause artificial daily jumps. Yahoo does not supply a verified daily contract mapping here, so no roll adjustment is claimed. Closes are not guaranteed official settlements.",
    "live": {
-    "price": 3803.6,
-    "change": 0.005365673065810039,
-    "score": 0.16698793831148026,
-    "as_at_utc": "2026-12-07T10:00:33+00:00",
+    "price": 3797.0,
+    "change": 0.0036211643261334636,
+    "score": 0.11269616275378111,
+    "as_at_utc": "2026-12-07T11:00:33+00:00",
     "session_date": "2026-12-07",
     "direction": "Up",
     "description": "Rising slightly"
@@ -155,10 +155,10 @@
    "status": "Latest completed session",
    "roll_warning": null,
    "live": {
-    "price": 101.36812912842197,
-    "change": 0.0008247274558188522,
-    "score": 0.21571066343165166,
-    "as_at_utc": "2026-12-07T10:10:09+00:00",
+    "price": 101.3585046662592,
+    "change": 0.0007297035089057768,
+    "score": 0.19085678172092108,
+    "as_at_utc": "2026-12-07T11:10:11+00:00",
     "session_date": "2026-12-07",
     "direction": "Up",
     "description": "Strengthening slightly"
@@ -179,13 +179,13 @@
    "status": "Latest completed session",
    "roll_warning": null,
    "live": {
-    "price": 104.767,
-    "change": -0.0012678886934629485,
-    "score": -0.20738003733225865,
-    "as_at_utc": "2026-12-07T10:00:33+00:00",
+    "price": 104.637,
+    "change": -0.0025071641759130125,
+    "score": -0.41008000393067323,
+    "as_at_utc": "2026-12-07T11:00:34+00:00",
     "session_date": "2026-12-07",
     "direction": "Down",
-    "description": "Weakening slightly"
+    "description": "Weakening"
    }
   }
  ]
