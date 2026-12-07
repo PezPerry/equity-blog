@@ -4,20 +4,21 @@
     "ticker": "SHEL",
     "publish_date": "07 December 2026",
     "date_iso": "2026-12-07",
-    "time_period": "",
-    "announcement_type": "Announcement",
-    "period_detail": "",
-    "priority": "medium",
+    "time_period": "Q3 2026",
+    "announcement_type": "Dividend declaration",
+    "period_detail": "Q3 2026",
+    "priority": "low",
     "source_format": "html",
     "added_at": "2026-12-07T20:52:20.412+00:00",
     "announcement_id": "investegate:9910820",
     "announcement_aliases": [
       "investegate:9910820"
     ],
-    "summary_status": "pending",
+    "summary_status": "complete",
     "source_published_at": "2026-12-07T07:00:00+00:00",
     "discovered_at": "2026-12-07T20:52:20.412+00:00",
-    "publication_queued_at": "2026-12-07T20:53:54.483+00:00",
+    "summary_completed_at": "2026-12-07T20:56:39.192Z",
+    "publication_queued_at": "2026-12-07T20:57:37.008+00:00",
     "locked": true
   },
   {
@@ -281,17 +282,20 @@
     "publish_date": "07 December 2026",
     "date_iso": "2026-12-07",
     "time_period": "",
-    "announcement_type": "Announcement",
+    "announcement_type": "Corporate update",
     "period_detail": "",
-    "priority": "medium",
+    "priority": "low",
     "source_format": "html",
     "added_at": "2026-12-07T20:52:11.074+00:00",
     "announcement_id": "investegate:9912308",
-    "announcement_aliases": [],
-    "summary_status": "pending",
+    "announcement_aliases": [
+      "investegate:9912308"
+    ],
+    "summary_status": "complete",
     "source_published_at": "2026-12-07T10:59:00+00:00",
     "discovered_at": "2026-12-07T20:52:11.074+00:00",
-    "publication_queued_at": "2026-12-07T20:52:29.457+00:00",
+    "summary_completed_at": "2026-12-07T20:56:58.450Z",
+    "publication_queued_at": "2026-12-07T20:57:37.243+00:00",
     "locked": true
   },
   {
