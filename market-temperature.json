@@ -1,7 +1,7 @@
 {
  "snapshot_version": 1,
  "generated_at_utc": "2026-12-07T07:00:13.261336+00:00",
- "synced_at_utc": "2026-12-07T16:10:06+00:00",
+ "synced_at_utc": "2026-12-07T17:10:03+00:00",
  "note": "Latest prices, checked about once an hour and possibly delayed, compared with the last completed close.",
  "instruments": [
   {
@@ -19,13 +19,13 @@
    "status": "Latest completed session",
    "roll_warning": null,
    "live": {
-    "price": 11002.91,
-    "change": 0.0024243320413985803,
-    "score": 0.1514855071710143,
-    "as_at_utc": "2026-12-07T15:55:39+00:00",
+    "price": 10976.93,
+    "change": 5.7414185446358346e-05,
+    "score": 0.003587551891668595,
+    "as_at_utc": "2026-12-07T16:35:30+00:00",
     "session_date": "2026-12-07",
     "direction": "Up",
-    "description": "Rising slightly"
+    "description": "Little changed"
    }
   },
   {
@@ -43,10 +43,10 @@
    "status": "Latest completed session",
    "roll_warning": null,
    "live": {
-    "price": 26477.244,
-    "change": -0.015547148239271946,
-    "score": -0.39159237906943994,
-    "as_at_utc": "2026-12-07T16:10:33+00:00",
+    "price": 26453.967,
+    "change": -0.01641261252363757,
+    "score": -0.4133911818401168,
+    "as_at_utc": "2026-12-07T17:10:34+00:00",
     "session_date": "2026-12-07",
     "direction": "Down",
     "description": "Falling"
@@ -67,13 +67,13 @@
    "status": "Latest completed session",
    "roll_warning": null,
    "live": {
-    "price": 23.02,
-    "change": 0.062298104243335706,
-    "score": -0.23535912937228792,
-    "as_at_utc": "2026-12-07T15:55:31+00:00",
+    "price": 23.38,
+    "change": 0.07891093298041651,
+    "score": -0.2981215674185232,
+    "as_at_utc": "2026-12-07T16:55:31+00:00",
     "session_date": "2026-12-07",
     "direction": "Up",
-    "description": "Anxiety rising slightly"
+    "description": "Anxiety rising"
    }
   },
   {
@@ -91,13 +91,13 @@
    "status": "Latest completed session",
    "roll_warning": "Rolling front-contract series: expiry/roll can cause artificial daily jumps. Yahoo does not supply a verified daily contract mapping here, so no roll adjustment is claimed. Closes are not guaranteed official settlements.",
    "live": {
-    "price": 91.56,
-    "change": -0.0007639119886075907,
-    "score": -0.013019383471687483,
-    "as_at_utc": "2026-12-07T16:00:36+00:00",
+    "price": 90.81,
+    "change": -0.008949004452659004,
+    "score": -0.15251825131239813,
+    "as_at_utc": "2026-12-07T17:00:37+00:00",
     "session_date": "2026-12-07",
     "direction": "Down",
-    "description": "Little changed"
+    "description": "Falling slightly"
    }
   },
   {
@@ -115,10 +115,10 @@
    "status": "Latest completed session",
    "roll_warning": "Rolling front-contract series: expiry/roll can cause artificial daily jumps. Yahoo does not supply a verified daily contract mapping here, so no roll adjustment is claimed. Closes are not guaranteed official settlements.",
    "live": {
-    "price": 3.501,
-    "change": -0.023158512294721545,
-    "score": -0.341816101454823,
-    "as_at_utc": "2026-12-07T16:00:32+00:00",
+    "price": 3.504,
+    "change": -0.022321458749130052,
+    "score": -0.32946131907408105,
+    "as_at_utc": "2026-12-07T17:00:38+00:00",
     "session_date": "2026-12-07",
     "direction": "Down",
     "description": "Falling"
@@ -139,10 +139,10 @@
    "status": "Latest completed session",
    "roll_warning": "Rolling front-contract series: expiry/roll can cause artificial daily jumps. Yahoo does not supply a verified daily contract mapping here, so no roll adjustment is claimed. Closes are not guaranteed official settlements.",
    "live": {
-    "price": 3782.6,
-    "change": -0.0001850365604340043,
-    "score": -0.0057586202812111315,
-    "as_at_utc": "2026-12-07T16:00:36+00:00",
+    "price": 3782.2,
+    "change": -0.00029076436283870244,
+    "score": -0.009049030921073467,
+    "as_at_utc": "2026-12-07T17:00:25+00:00",
     "session_date": "2026-12-07",
     "direction": "Down",
     "description": "Little changed"
@@ -163,10 +163,10 @@
    "status": "Latest completed session",
    "roll_warning": null,
    "live": {
-    "price": 101.41164160112443,
-    "change": 0.0012543334770387382,
-    "score": 0.3280757838089809,
-    "as_at_utc": "2026-12-07T16:10:07+00:00",
+    "price": 101.43084278023755,
+    "change": 0.0014439099742864503,
+    "score": 0.37766025162780753,
+    "as_at_utc": "2026-12-07T17:10:08+00:00",
     "session_date": "2026-12-07",
     "direction": "Up",
     "description": "Strengthening"
@@ -187,10 +187,10 @@
    "status": "Latest completed session",
    "roll_warning": null,
    "live": {
-    "price": 104.683,
-    "change": -0.0020686513128921336,
-    "score": -0.3383554003650661,
-    "as_at_utc": "2026-12-07T16:00:37+00:00",
+    "price": 104.66,
+    "change": -0.002287907744402684,
+    "score": -0.3742177021478878,
+    "as_at_utc": "2026-12-07T17:00:37+00:00",
     "session_date": "2026-12-07",
     "direction": "Down",
     "description": "Weakening"
