@@ -1349,7 +1349,14 @@ function applyLiveRecords() {
   renderArticles();
 }
 async function refreshLiveFeed() {
-  if (refreshing || document.hidden) return;
+  if (document.hidden) return;
+  // Private headline requests and entitlement expiry must not wait on the
+  // public CDN, including during a slow fetch or a deployment failure.
+  shellTargets().forEach(o => { try { window.parent.postMessage({type:'emi-rns-request'},o); } catch (_) {} });
+  if (Date.now()-recentReceivedAt > 75000 && recentRecords.length) {
+    recentRecords=[]; shellUnlocked=false; applyLiveRecords();
+  }
+  if (refreshing) return;
   refreshing = true;
   try {
     const data = await loadPublicFeed(true);
@@ -1358,12 +1365,9 @@ async function refreshLiveFeed() {
       // Replace the complete recent window, keeping the older history loaded once.
       publicRecords = publicRecords.filter(a => (a.date_iso || '') < data.window_start && (a.added_at || '').slice(0,10) < data.window_start).concat(data.records);
     } else throw new Error('Invalid feed');
-    // If the shell ceases to authorise replies, recent private data expires.
-    if (Date.now()-recentReceivedAt > 75000) { recentRecords=[]; shellUnlocked=false; }
     applyLiveRecords();
   } catch (err) { console.warn('RNS refresh failed; retaining last successful feed', err); }
   finally {
-    shellTargets().forEach(o => { try { window.parent.postMessage({type:'emi-rns-request'},o); } catch (_) {} });
     refreshing=false;
   }
 }
