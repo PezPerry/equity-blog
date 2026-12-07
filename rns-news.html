@@ -1219,7 +1219,7 @@ function renderArticles() {
             ${chevronSVG}
           </div>
         </div>
-        <div class="card-body">${isEmbargoed(a) ? renderLocked() : (a.summary_status && a.summary_status !== 'complete' ? '<p>Announcement received. Summary in progress.</p>' : renderBody(a) + renderNumbers(a)) + renderLinks(a) + renderTimeline(a)}</div>
+        <div class="card-body">${isEmbargoed(a) ? renderLocked() : (a.summary_status && a.summary_status !== 'complete' ? '<p>Announcement received. '+(a.summary_status === 'review_required' ? 'Summary awaiting editorial review.' : 'Summary in progress.')+'</p>' : renderBody(a) + renderNumbers(a)) + renderLinks(a) + renderTimeline(a)}</div>
       </div>`;
   }).join('');
 }
