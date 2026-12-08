@@ -1,7 +1,25 @@
 {
-  "generated_at": "2026-12-08T13:38:50.594+00:00",
+  "generated_at": "2026-12-08T13:55:52.002+00:00",
   "window_start": "2026-12-01",
   "records": [
+    {
+      "company": "Rotork",
+      "ticker": "ROR",
+      "publish_date": "08 December 2026",
+      "date_iso": "2026-12-08",
+      "time_period": "",
+      "announcement_type": "Announcement",
+      "period_detail": "",
+      "priority": "medium",
+      "source_format": "html",
+      "added_at": "2026-12-08T13:55:43.708+00:00",
+      "announcement_id": "advfn:99860673",
+      "announcement_aliases": [],
+      "summary_status": "pending",
+      "discovered_at": "2026-12-08T13:55:43.708+00:00",
+      "publication_queued_at": "2026-12-08T13:55:51.144+00:00",
+      "locked": true
+    },
     {
       "company": "Vesuvius",
       "ticker": "VSVS",
@@ -54,12 +72,14 @@
       "source_format": "html",
       "added_at": "2026-12-08T13:00:18.964+00:00",
       "announcement_id": "investegate:9914849",
-      "announcement_aliases": [],
+      "announcement_aliases": [
+        "advfn:99860506"
+      ],
       "summary_status": "complete",
       "source_published_at": "2026-12-08T13:00:00+00:00",
-      "discovered_at": "2026-12-08T13:00:18.964+00:00",
+      "discovered_at": "2026-12-08T13:55:43.723+00:00",
       "summary_completed_at": "2026-12-08T13:00:39.992Z",
-      "publication_queued_at": "2026-12-08T13:01:00.553+00:00",
+      "publication_queued_at": "2026-12-08T13:55:51.029+00:00",
       "locked": true
     },
     {
