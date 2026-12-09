@@ -1,5 +1,23 @@
 [
   {
+    "company": "Melrose Industries PLC",
+    "ticker": "MRO",
+    "publish_date": "09 December 2026",
+    "date_iso": "2026-12-09",
+    "time_period": "",
+    "announcement_type": "Announcement",
+    "period_detail": "",
+    "priority": "medium",
+    "source_format": "html",
+    "added_at": "2026-12-09T14:55:23.793+00:00",
+    "announcement_id": "advfn:99871138",
+    "announcement_aliases": [],
+    "summary_status": "pending",
+    "discovered_at": "2026-12-09T14:55:23.793+00:00",
+    "publication_queued_at": "2026-12-09T14:55:26.948+00:00",
+    "locked": true
+  },
+  {
     "company": "Kenmare Resources PLC",
     "ticker": "KMR",
     "publish_date": "09 December 2026",
@@ -49,12 +67,14 @@
     "source_format": "html",
     "added_at": "2026-12-09T14:29:17.073+00:00",
     "announcement_id": "investegate:9917379",
-    "announcement_aliases": [],
+    "announcement_aliases": [
+      "advfn:99871207"
+    ],
     "summary_status": "complete",
     "source_published_at": "2026-12-09T14:27:00+00:00",
-    "discovered_at": "2026-12-09T14:29:17.073+00:00",
+    "discovered_at": "2026-12-09T14:55:23.783+00:00",
     "summary_completed_at": "2026-12-09T14:29:29.397Z",
-    "publication_queued_at": "2026-12-09T14:29:40.369+00:00",
+    "publication_queued_at": "2026-12-09T14:55:27.141+00:00",
     "locked": true
   },
   {
