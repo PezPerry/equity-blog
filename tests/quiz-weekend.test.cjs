@@ -63,7 +63,7 @@ function browser() {
 }
 
 test('art must load before weather hides; text and link are set without HTML injection', async () => {
-  const b = browser(), data = manifest(); data.issue.title = '<em>Not markup</em>'; b.setData(data);
+  const b = browser(), data = manifest(); data.issue.title = '<em>Not markup</em>'; data.issue.cover.alt = 'A'.repeat(600); b.setData(data);
   const controller = mount(b.win); await controller.refresh();
   assert.equal(b.elements.weather.hidden, false);
   assert.equal(b.elements['weekly-quiz'].hidden, true);
@@ -71,6 +71,7 @@ test('art must load before weather hides; text and link are set without HTML inj
   assert.equal(b.elements.weather.hidden, true);
   assert.equal(b.elements['weekly-quiz'].hidden, false);
   assert.equal(b.elements['wq-title'].textContent, '<em>Not markup</em>');
+  assert.equal(b.elements['wq-cover'].alt, data.issue.cover.alt);
   assert.equal(b.elements['wq-link'].href, data.issue.quiz_url);
   assert.match(b.elements['wq-cover'].src, /issue=week-2026-12-11/);
   assert.ok(b.calls.every(c => new URL(c.url).searchParams.has('t') && c.options.cache === 'no-store' && c.options.credentials === 'omit'));

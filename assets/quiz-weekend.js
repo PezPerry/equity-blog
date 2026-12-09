@@ -34,7 +34,7 @@
       var quiz=new URL(issue.quiz_url);
       if(quiz.origin!==SITE||quiz.username||quiz.password||quiz.pathname!=='/KnowledgeQuizzes'||quiz.searchParams.get('quiz')!==issue.id||quiz.hash)return null;
       if(Array.from(quiz.searchParams.keys()).join(',')!=='quiz')return null;
-      if(!issue.cover||!text(issue.cover.src,1000)||!text(issue.cover.alt,500))return null;
+      if(!issue.cover||!text(issue.cover.src,1000)||!text(issue.cover.alt,600))return null;
       var base=new URL('.',baseUrl),cover=new URL(issue.cover.src,base);
       if(cover.protocol!=='https:'||cover.username||cover.password||cover.hash||cover.origin!==base.origin||!cover.pathname.startsWith(base.pathname))return null;
       if(!/\.(?:png|jpe?g|webp|avif)$/i.test(cover.pathname))return null;

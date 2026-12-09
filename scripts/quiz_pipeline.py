@@ -29,6 +29,9 @@ QUIZ_ROOT = "https://equityandmarketsinsight.com/KnowledgeQuizzes?quiz="
 ISSUE_RE = re.compile(r"week-\d{4}-\d{2}-\d{2}\Z")
 ID_RE = re.compile(r"[a-z0-9][a-z0-9-]{0,99}\Z")
 MEDIA_RE = re.compile(r"[a-zA-Z0-9][a-zA-Z0-9_.-]{0,119}\.(?:png|jpg|jpeg|webp)\Z")
+INSTANT_RE = re.compile(r"[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(?:\.[0-9]+)?(?:Z|[+-][0-9]{2}:[0-9]{2})")
+DATE_RE = re.compile(r"[0-9]{4}-[0-9]{2}-[0-9]{2}")
+MAX_JSON_BYTES = 750_000
 REVIEW_CHECKS = ("source_check", "one_best_answer_check", "visual_check", "article_links_check")
 LIVE_CHECKS = ("anonymous", "explanations", "visuals", "related_links", "keyboard", "retry")
 
@@ -53,13 +56,24 @@ def known_fields(value, allowed, name):
 
 
 def instant(value, name):
+    text(value, name)
+    require(INSTANT_RE.fullmatch(value), f"{name} must be an ISO timestamp with T, seconds and a timezone offset")
     try:
-        parsed = datetime.fromisoformat(text(value, name).replace("Z", "+00:00"))
+        parsed = datetime.fromisoformat(value.replace("Z", "+00:00"))
     except ValueError as exc:
         raise QuizError(f"{name} must be an ISO timestamp") from exc
     require(parsed.tzinfo is not None and parsed.utcoffset() is not None,
             f"{name} must include its timezone offset")
     return parsed
+
+
+def calendar_date(value, name):
+    text(value, name)
+    require(DATE_RE.fullmatch(value), f"{name} must use YYYY-MM-DD")
+    try:
+        return date.fromisoformat(value)
+    except ValueError as exc:
+        raise QuizError(f"{name} must be a valid calendar date") from exc
 
 
 def public_url(value, name):
@@ -101,7 +115,7 @@ def safe_path(root: Path, relative: str):
 
 def load_json(path: Path):
     require(path.is_file() and not path.is_symlink(), f"Missing or unsafe JSON file: {path}")
-    require(path.stat().st_size <= 2_000_000, f"JSON is unexpectedly large: {path}")
+    require(path.stat().st_size <= MAX_JSON_BYTES, f"JSON exceeds {MAX_JSON_BYTES} bytes: {path}")
     try:
         value = json.loads(path.read_text(encoding="utf-8-sig"))
     except (ValueError, OSError) as exc:
@@ -111,7 +125,9 @@ def load_json(path: Path):
 
 
 def encoded(value):
-    return (json.dumps(value, ensure_ascii=False, indent=2, allow_nan=False) + "\n").encode("utf-8")
+    result = (json.dumps(value, ensure_ascii=False, indent=2, allow_nan=False) + "\n").encode("utf-8")
+    require(len(result) <= MAX_JSON_BYTES, f"Encoded JSON exceeds {MAX_JSON_BYTES} bytes")
+    return result
 
 
 def digest(value):
@@ -151,10 +167,7 @@ def validate_package(package: Path, *, now=None):
     require(type(issue.get("schema_version")) is int and issue["schema_version"] == 1, "Unsupported schema_version")
     issue_id = issue.get("id")
     require(isinstance(issue_id, str) and ISSUE_RE.fullmatch(issue_id), "Invalid weekly issue id")
-    try:
-        friday = date.fromisoformat(issue.get("week_ending", ""))
-    except (TypeError, ValueError) as exc:
-        raise QuizError("week_ending must be a Friday ISO date") from exc
+    friday = calendar_date(issue.get("week_ending"), "week_ending")
     require(friday.weekday() == 4 and issue_id == "week-" + friday.isoformat(), "Issue id must match its Friday week_ending")
     saturday = datetime.combine(friday + timedelta(days=1), time(8), LONDON)
     monday = datetime.combine(friday + timedelta(days=3), time(), LONDON)
@@ -240,10 +253,7 @@ def validate_package(package: Path, *, now=None):
             for field in ("name", "role", "statement_date"):
                 text(attribution.get(field), "attribution." + field, 200)
             require(attribution["name"].casefold() in q["prompt"].casefold(), "The prompt must name whose view is being tested")
-            try:
-                require(date.fromisoformat(attribution["statement_date"]) <= friday, "Attribution date is after the covered week")
-            except ValueError as exc:
-                raise QuizError("statement_date must be an ISO date") from exc
+            require(calendar_date(attribution["statement_date"], "statement_date") <= friday, "Attribution date is after the covered week")
         else:
             require("attribution" not in q, "Only an attributed-view question may contain attribution")
         options = q.get("options")
@@ -271,10 +281,7 @@ def validate_package(package: Path, *, now=None):
             links.add(public_url(source.get("url"), "source.url"))
             require(instant(source.get("accessed_at"), "source.accessed_at") <= reviewed, "Source access must precede review")
             if "published_at" in source:
-                try:
-                    require(date.fromisoformat(source["published_at"]) <= friday, "Source publication is after the covered week")
-                except (ValueError, TypeError) as exc:
-                    raise QuizError("source.published_at must be an ISO date") from exc
+                require(calendar_date(source["published_at"], "source.published_at") <= friday, "Source publication is after the covered week")
         visual(q.get("visual"))
     articles = issue.get("related_articles")
     require(isinstance(articles, list) and bool(articles), "At least one related article is required")
@@ -286,6 +293,7 @@ def validate_package(package: Path, *, now=None):
         require(urlsplit(url).hostname == "equityandmarketsinsight.com", "Related articles must open on the main site")
         require(isinstance(article.get("metered"), bool), "Article must identify whether reading allowance applies")
         links.add(url)
+    encoded(issue)  # Normalized public JSON must fit the reader's byte limit too.
     return issue, media, links
 
 
@@ -307,9 +315,9 @@ def fetch_public(url, *, json_body=False):
     try:
         with build_opener(SafeRedirect()).open(req, timeout=25) as response:
             require(200 <= response.status < 300, f"URL did not return success: {url}")
-            body = response.read(2_000_001 if json_body else 1)
+            body = response.read(MAX_JSON_BYTES + 1 if json_body else 1)
             if json_body:
-                require(len(body) <= 2_000_000, "Live JSON is too large")
+                require(len(body) <= MAX_JSON_BYTES, "Live JSON is too large")
                 return json.loads(body)
     except Exception as exc:
         if isinstance(exc, QuizError):

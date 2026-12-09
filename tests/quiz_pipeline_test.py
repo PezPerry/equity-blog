@@ -100,6 +100,81 @@ class PipelineTests(unittest.TestCase):
                 with self.assertRaisesRegex(qp.QuizError, "Monday"):
                     qp.validate_package(self.package, now=self.now)
 
+    def test_cutoff_release_and_review_require_full_iso_timestamps(self):
+        for field in ("content_cutoff", "release_at", "reviewed_at"):
+            target = self.issue["review"] if field == "reviewed_at" else self.issue
+            original = target[field]
+            for malformed in (original.replace("T", " "), original[:16] + original[19:]):
+                with self.subTest(field=field, timestamp=malformed):
+                    target[field] = malformed
+                    self.save()
+                    with self.assertRaisesRegex(qp.QuizError, "ISO timestamp"):
+                        qp.validate_package(self.package, now=self.now)
+            target[field] = original
+
+    def test_full_iso_timestamps_accept_z_and_fractional_seconds(self):
+        self.assertEqual(qp.instant("2026-12-11T17:00:00Z", "test"),
+                         qp.instant("2026-12-11T17:00:00+00:00", "test"))
+        self.assertEqual(qp.instant("2026-12-11T17:00:00.125+00:00", "test").microsecond, 125000)
+
+    def test_week_and_source_dates_reject_compact_calendar_dates(self):
+        self.issue["week_ending"] = "20261211"
+        self.save()
+        with self.assertRaisesRegex(qp.QuizError, "YYYY-MM-DD"):
+            qp.validate_package(self.package, now=self.now)
+        self.issue["week_ending"] = "2026-12-11"
+        source = self.issue["questions"][0]["sources"][0]
+        source["published_at"] = "20261211"
+        self.save()
+        with self.assertRaisesRegex(qp.QuizError, "YYYY-MM-DD"):
+            qp.validate_package(self.package, now=self.now)
+        source["published_at"] = "2026-12-11"
+        question = self.issue["questions"][0]
+        question.update(kind="attributed_view", prompt="According to An Analyst, why could spending slow?",
+                        attribution={"name": "An Analyst", "role": "Economist", "statement_date": "20261211"})
+        self.save()
+        with self.assertRaisesRegex(qp.QuizError, "YYYY-MM-DD"):
+            qp.validate_package(self.package, now=self.now)
+
+    def test_issue_size_checks_normalized_public_bytes_before_writing(self):
+        source = copy.deepcopy(self.issue["questions"][0]["sources"][0])
+        source["supports"] = "é" * 1500
+        self.issue["questions"][0]["sources"] = [source]
+        while len((json.dumps(self.issue, ensure_ascii=False, indent=2) + "\n").encode("utf-8")) <= qp.MAX_JSON_BYTES:
+            self.issue["questions"][0]["sources"].append(source)
+        compact = json.dumps(self.issue, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+        self.assertLessEqual(len(compact), qp.MAX_JSON_BYTES)
+        (self.package / "issue.json").write_bytes(compact)
+        with self.assertRaisesRegex(qp.QuizError, "Encoded JSON exceeds"):
+            self.publish()
+        self.assertFalse((self.repo / "knowledge-quizzes/issues").exists())
+
+    def test_archive_growth_beyond_reader_limit_does_not_publish_partial_issue(self):
+        entry = qp.summary(self.issue)
+        entry.update(title="A" * 160, summary="B" * 500)
+        entry["cover"] = dict(entry["cover"], alt="C" * 600)
+        index = {"schema_version": 1, "issues": []}
+        # Put the archive just under the public limit. The next valid entry tips it over.
+        ordinal = 1
+        while True:
+            old_friday = date(2026, 12, 11) - timedelta(weeks=ordinal)
+            next_entry = dict(entry, id="week-" + old_friday.isoformat(), week_ending=old_friday.isoformat())
+            candidate = {"schema_version": 1, "issues": index["issues"] + [next_entry]}
+            if len((json.dumps(candidate, ensure_ascii=False, indent=2) + "\n").encode("utf-8")) > qp.MAX_JSON_BYTES:
+                break
+            index = candidate
+            ordinal += 1
+        remaining = qp.MAX_JSON_BYTES - len(qp.encoded(index))
+        # Use the final existing summary to leave less room than the new summary needs.
+        index["issues"][-1]["summary"] += "D" * max(0, remaining - 20)
+        index_path = self.repo / "knowledge-quizzes/index.json"
+        self.write(index_path, index)
+        original = index_path.read_bytes()
+        with self.assertRaisesRegex(qp.QuizError, "Encoded JSON exceeds"):
+            self.publish()
+        self.assertEqual(index_path.read_bytes(), original)
+        self.assertFalse((self.repo / "knowledge-quizzes/issues").exists())
+
     def test_wrong_weekday_and_question_count_are_refused(self):
         for field, value in (("week_ending", "2026-12-10"), ("question_count", 5)):
             with self.subTest(field=field):
