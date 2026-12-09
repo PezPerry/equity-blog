@@ -1,7 +1,26 @@
 {
-  "generated_at": "2026-12-09T07:51:35.420+00:00",
+  "generated_at": "2026-12-09T07:55:46.235+00:00",
   "window_start": "2026-12-02",
   "records": [
+    {
+      "company": "DCC Energy PLC",
+      "ticker": "DCC",
+      "publish_date": "09 December 2026",
+      "date_iso": "2026-12-09",
+      "time_period": "",
+      "announcement_type": "Announcement",
+      "period_detail": "",
+      "priority": "medium",
+      "source_format": "html",
+      "added_at": "2026-12-09T07:54:39.101+00:00",
+      "announcement_id": "investegate:9916371",
+      "announcement_aliases": [],
+      "summary_status": "pending",
+      "source_published_at": "2026-12-09T07:53:00+00:00",
+      "discovered_at": "2026-12-09T07:54:39.101+00:00",
+      "publication_queued_at": "2026-12-09T07:55:43.251+00:00",
+      "locked": true
+    },
     {
       "company": "DCC Energy PLC",
       "ticker": "DCC",
@@ -15,10 +34,10 @@
       "added_at": "2026-12-09T07:51:30.755+00:00",
       "announcement_id": "investegate:9916369",
       "announcement_aliases": [],
-      "summary_status": "pending",
+      "summary_status": "review_required",
       "source_published_at": "2026-12-09T07:50:00+00:00",
       "discovered_at": "2026-12-09T07:51:30.755+00:00",
-      "publication_queued_at": "2026-12-09T07:51:34.466+00:00",
+      "publication_queued_at": "2026-12-09T07:55:42.885+00:00",
       "locked": true
     },
     {
