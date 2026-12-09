@@ -1,0 +1,479 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://pezperry.github.io/equity-blog/knowledge-quizzes/issue.schema.json",
+  "title": "Weekly market knowledge quiz, version 1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "id",
+    "title",
+    "summary",
+    "quiz_url",
+    "week_ending",
+    "release_at",
+    "feature_until",
+    "content_cutoff",
+    "question_count",
+    "cover",
+    "status",
+    "questions",
+    "related_articles",
+    "review"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^week-\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 160
+    },
+    "summary": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 500
+    },
+    "quiz_url": {
+      "type": "string",
+      "pattern": "^https://equityandmarketsinsight\\.com/KnowledgeQuizzes\\?quiz=week-\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "week_ending": {
+      "type": "string",
+      "format": "date",
+      "description": "Friday of the covered week; must match id"
+    },
+    "release_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Saturday 08:00 Europe/London, with correct DST offset"
+    },
+    "feature_until": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Following Monday 00:00 Europe/London"
+    },
+    "content_cutoff": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Friday source cutoff; no future claims"
+    },
+    "question_count": {
+      "const": 10
+    },
+    "cover": {
+      "$ref": "#/$defs/cover"
+    },
+    "status": {
+      "const": "published"
+    },
+    "questions": {
+      "type": "array",
+      "minItems": 10,
+      "maxItems": 10,
+      "items": {
+        "$ref": "#/$defs/question"
+      }
+    },
+    "related_articles": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/article"
+      }
+    },
+    "review": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "reviewed_at",
+        "reviewer",
+        "source_check",
+        "one_best_answer_check",
+        "visual_check",
+        "article_links_check"
+      ],
+      "properties": {
+        "reviewed_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "reviewer": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120
+        },
+        "source_check": {
+          "const": true
+        },
+        "one_best_answer_check": {
+          "const": true
+        },
+        "visual_check": {
+          "const": true
+        },
+        "article_links_check": {
+          "const": true
+        }
+      }
+    }
+  },
+  "$defs": {
+    "cover": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "src",
+        "alt"
+      ],
+      "properties": {
+        "src": {
+          "type": "string",
+          "pattern": "^https://pezperry\\.github\\.io/equity-blog/knowledge-quizzes/media/week-\\d{4}-\\d{2}-\\d{2}/[a-zA-Z0-9][a-zA-Z0-9_.-]*\\.(png|jpg|jpeg|webp)$"
+        },
+        "alt": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 600
+        },
+        "caption": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1000
+        }
+      }
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "title",
+        "url",
+        "accessed_at",
+        "supports"
+      ],
+      "properties": {
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 300
+        },
+        "url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://"
+        },
+        "accessed_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "published_at": {
+          "type": "string",
+          "format": "date"
+        },
+        "supports": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1500
+        }
+      }
+    },
+    "article": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "title",
+        "url",
+        "metered"
+      ],
+      "properties": {
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 250
+        },
+        "url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://equityandmarketsinsight\\.com/"
+        },
+        "metered": {
+          "type": "boolean"
+        }
+      }
+    },
+    "visual": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind",
+        "src",
+        "alt",
+        "caption",
+        "generated"
+      ],
+      "properties": {
+        "kind": {
+          "enum": [
+            "illustration",
+            "photo",
+            "chart"
+          ]
+        },
+        "src": {
+          "type": "string",
+          "pattern": "^https://pezperry\\.github\\.io/equity-blog/knowledge-quizzes/media/week-\\d{4}-\\d{2}-\\d{2}/[a-zA-Z0-9][a-zA-Z0-9_.-]*\\.(png|jpg|jpeg|webp)$"
+        },
+        "alt": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 600
+        },
+        "caption": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1000
+        },
+        "generated": {
+          "type": "boolean"
+        },
+        "source_urls": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "format": "uri",
+            "pattern": "^https://"
+          }
+        },
+        "data": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "x_label",
+            "y_label",
+            "unit",
+            "points"
+          ],
+          "properties": {
+            "x_label": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 120
+            },
+            "y_label": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 120
+            },
+            "unit": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 120
+            },
+            "points": {
+              "type": "array",
+              "minItems": 2,
+              "maxItems": 200,
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "label",
+                  "value"
+                ],
+                "properties": {
+                  "label": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 160
+                  },
+                  "value": {
+                    "type": "number"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "chart"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "data",
+              "source_urls"
+            ],
+            "properties": {
+              "generated": {
+                "const": false
+              },
+              "source_urls": {
+                "minItems": 1
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "photo"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "source_urls"
+            ],
+            "properties": {
+              "generated": {
+                "const": false
+              },
+              "source_urls": {
+                "minItems": 1
+              }
+            }
+          }
+        }
+      ]
+    },
+    "question": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "kind",
+        "prompt",
+        "options",
+        "correct_option_id",
+        "explanation",
+        "sources",
+        "visual"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9-]{0,99}$"
+        },
+        "kind": {
+          "enum": [
+            "fact",
+            "mechanism",
+            "attributed_view"
+          ]
+        },
+        "prompt": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1600
+        },
+        "follow_up_to": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9-]{0,99}$"
+        },
+        "options": {
+          "type": "array",
+          "minItems": 4,
+          "maxItems": 4,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "text"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[a-z0-9][a-z0-9-]{0,99}$"
+              },
+              "text": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 1000
+              },
+              "feedback": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 2000
+              }
+            }
+          }
+        },
+        "correct_option_id": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9-]{0,99}$"
+        },
+        "explanation": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 5000
+        },
+        "sources": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/source"
+          }
+        },
+        "visual": {
+          "$ref": "#/$defs/visual"
+        },
+        "attribution": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "name",
+            "role",
+            "statement_date"
+          ],
+          "properties": {
+            "name": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 200
+            },
+            "role": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 200
+            },
+            "statement_date": {
+              "type": "string",
+              "format": "date"
+            }
+          }
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "attributed_view"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "attribution"
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

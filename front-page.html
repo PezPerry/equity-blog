@@ -58,6 +58,22 @@ h2.h .sub{font-weight:400;font-style:italic;color:var(--slate)}
 .sec.shut .tog svg{transform:rotate(180deg)}
 .tools{display:flex;align-items:center;gap:10px}
 
+/* Weekend feature: the released quiz replaces weather only after its artwork loads. */
+#weekly-quiz[hidden],#weather[hidden]{display:none!important}
+#weekly-quiz>.wrap{padding-top:28px;padding-bottom:28px}
+.wq-card{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);overflow:hidden;border:1px solid var(--rule);border-radius:12px;background:var(--ivory);color:var(--navy)}
+.wq-card:hover{color:var(--navy);border-color:var(--gold-d)}
+.wq-picture{margin:0;position:relative;min-width:0;background:var(--light)}
+.wq-picture img{width:100%;height:100%;min-height:280px;object-fit:cover;display:block}
+.wq-picture figcaption{position:absolute;left:12px;bottom:12px;padding:4px 7px;border-radius:3px;font-size:11px;background:var(--ivory);color:var(--navy)}
+.wq-body{padding:30px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:14px;min-width:0}
+.wq-kicker{font-size:12px;line-height:1.5;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--slate)}
+.wq-body h2{margin:0;font:600 38px/1.1 var(--serif);overflow-wrap:anywhere}
+.wq-body p{margin:0;font-size:16px;line-height:1.6;color:var(--slate)}
+.wq-meta{font-size:13px;line-height:1.5;color:var(--slate)}
+.wq-go{display:inline-flex;align-items:center;min-height:44px;padding:10px 18px;border-radius:8px;background:var(--navy);color:var(--ivory);font-size:14px;font-weight:600}
+@media(max-width:699px){#weekly-quiz>.wrap{padding-top:22px;padding-bottom:22px}.wq-card{grid-template-columns:minmax(0,1fr)}.wq-picture img{height:auto;min-height:0;aspect-ratio:16/9}.wq-body{padding:22px;gap:12px}.wq-body h2{font-size:30px}}
+
 /* Today's Weather: three independent layers per tile - sky video or poster, static symbol, live text on backplates */
 #weather>.wrap{padding-top:28px;padding-bottom:26px;gap:18px}
 .wx-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:12px 24px}
@@ -370,6 +386,7 @@ h2.h .sub{font-weight:400;font-style:italic;color:var(--slate)}
         <a href="https://equityandmarketsinsight.com/company-data" target="_top">Company Valuation System</a>
         <a href="#verdicts">The Verdict Board</a>
         <a href="https://equityandmarketsinsight.com/Quizzes" target="_top">Company data quizzes</a>
+        <a href="https://equityandmarketsinsight.com/KnowledgeQuizzes" target="_top">Market knowledge quizzes</a>
         <a href="https://equityandmarketsinsight.com/RNSNews" target="_top">RNS News</a>
         <a href="https://equityandmarketsinsight.com/GuidanceTracker" target="_top">Guidance Tracker</a>
         <a href="https://equityandmarketsinsight.com/FinancialCalendar" target="_top">Financial Calendar</a>
@@ -379,6 +396,25 @@ h2.h .sub{font-weight:400;font-style:italic;color:var(--slate)}
 </nav>
 
 <main>
+
+<!-- Only a released, current-week issue can replace Today's Weather at weekends. -->
+<section class="sec white" id="weekly-quiz" aria-labelledby="wq-title" hidden>
+  <div class="wrap">
+    <a class="wq-card" id="wq-link" target="_top" aria-labelledby="wq-kicker wq-title" aria-describedby="wq-summary wq-meta">
+      <figure class="wq-picture">
+        <img id="wq-cover" alt="" width="1200" height="630" decoding="async">
+        <figcaption>Editorial illustration</figcaption>
+      </figure>
+      <div class="wq-body">
+        <span class="wq-kicker" id="wq-kicker">Quiz of the week</span>
+        <h2 id="wq-title"></h2>
+        <p id="wq-summary"></p>
+        <span class="wq-meta" id="wq-meta"></span>
+        <span class="wq-go">Play the weekly quiz <span aria-hidden="true">&nbsp;→</span></span>
+      </div>
+    </a>
+  </div>
+</section>
 
 <!-- Today's Weather: filled in the browser from market-temperature.json, which the tracker bridge publishes. No figures are written into this file. -->
 <section class="sec white" id="weather" aria-labelledby="wx-h">
@@ -649,8 +685,8 @@ h2.h .sub{font-weight:400;font-style:italic;color:var(--slate)}
         </form>
       </div>
       <div><div class="hd">Articles</div><a href="https://equityandmarketsinsight.com/Blog" target="_top">Company Assessments</a><a href="https://equityandmarketsinsight.com/TradingLog" target="_top">Trading Log</a><a href="#greats">The Greats</a><a href="https://equityandmarketsinsight.com/LongReads" target="_top">Long Reads</a></div>
-      <div><div class="hd">Markets</div><a href="#weather">Today's Weather</a><a href="https://equityandmarketsinsight.com/Indices" target="_top">Indices</a><a href="https://equityandmarketsinsight.com/Commodities" target="_top">Commodities</a><a href="https://equityandmarketsinsight.com/Currencies" target="_top">Currencies</a><a href="https://equityandmarketsinsight.com/InterestRates" target="_top">Interest Rates</a><a href="https://equityandmarketsinsight.com/ConsumerConfidence" target="_top">Consumer Confidence</a></div>
-      <div><div class="hd">Investor Tools</div><a href="#verdicts">The Verdict Board</a><a href="https://equityandmarketsinsight.com/Quizzes" target="_top">Company data quizzes</a><a href="https://equityandmarketsinsight.com/RNSNews" target="_top">RNS News</a><a href="https://equityandmarketsinsight.com/GuidanceTracker" target="_top">Guidance Tracker</a><a href="https://equityandmarketsinsight.com/FinancialCalendar" target="_top">Financial Calendar</a></div>
+      <div><div class="hd">Markets</div><a href="#weather" id="weekend-section-link">Today's Weather</a><a href="https://equityandmarketsinsight.com/Indices" target="_top">Indices</a><a href="https://equityandmarketsinsight.com/Commodities" target="_top">Commodities</a><a href="https://equityandmarketsinsight.com/Currencies" target="_top">Currencies</a><a href="https://equityandmarketsinsight.com/InterestRates" target="_top">Interest Rates</a><a href="https://equityandmarketsinsight.com/ConsumerConfidence" target="_top">Consumer Confidence</a></div>
+      <div><div class="hd">Investor Tools</div><a href="#verdicts">The Verdict Board</a><a href="https://equityandmarketsinsight.com/Quizzes" target="_top">Company data quizzes</a><a href="https://equityandmarketsinsight.com/KnowledgeQuizzes" target="_top">Market knowledge quizzes</a><a href="https://equityandmarketsinsight.com/RNSNews" target="_top">RNS News</a><a href="https://equityandmarketsinsight.com/GuidanceTracker" target="_top">Guidance Tracker</a><a href="https://equityandmarketsinsight.com/FinancialCalendar" target="_top">Financial Calendar</a></div>
       <div><div class="hd">Site</div><a href="https://equityandmarketsinsight.com/Infographics" target="_top">Images &amp; Infographics</a><a href="https://equityandmarketsinsight.com/Premium" target="_top">Premium</a><a href="https://equityandmarketsinsight.com/About" target="_top">About &amp; contact</a><a href="https://equityandmarketsinsight.com/Privacy" target="_top">Privacy</a><a href="https://equityandmarketsinsight.com/Terms" target="_top">Terms</a></div>
     </div>
     <p class="legal">© 2026 Equity and Markets Insight. This site is for information and education only and is not financial advice. I am not a financial adviser. Investing involves risk, including loss of capital. The author may hold positions in companies mentioned. Do your own research and consider seeking independent advice.</p>
@@ -884,7 +920,7 @@ const brandedHref=f=>/^https?:/.test(f)?f:
       if(!wants(a)){detach(v);return;}
       attach(v,a.getAttribute('data-sky'));
       v.muted=true;
-      var shut=a.closest('.sec').classList.contains('shut');
+      var section=a.closest('.sec'),shut=section.hidden||section.classList.contains('shut');
       if(document.hidden||shut||a.getAttribute('data-off')==='1'){v.pause();return;}
       var p=v.play();if(p&&p.catch){p.catch(function(){});}
     });
@@ -1013,5 +1049,6 @@ document.getElementById('nlForm').addEventListener('submit',function(e){
   });
 })();
 </script>
+<script src="assets/quiz-weekend.js?v=2026-12-09"></script>
 </body>
 </html>
