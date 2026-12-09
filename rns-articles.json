@@ -1,5 +1,23 @@
 [
   {
+    "company": "Great Portland Estates PLC",
+    "ticker": "GPE",
+    "publish_date": "09 December 2026",
+    "date_iso": "2026-12-09",
+    "time_period": "",
+    "announcement_type": "Announcement",
+    "period_detail": "",
+    "priority": "medium",
+    "source_format": "html",
+    "added_at": "2026-12-09T10:55:42.032+00:00",
+    "announcement_id": "advfn:99867717",
+    "announcement_aliases": [],
+    "summary_status": "pending",
+    "discovered_at": "2026-12-09T10:55:42.032+00:00",
+    "publication_queued_at": "2026-12-09T10:55:44.283+00:00",
+    "locked": true
+  },
+  {
     "company": "Rosebank Industries Plc",
     "ticker": "ROSE",
     "publish_date": "09 December 2026",
@@ -50,12 +68,14 @@
     "source_format": "html",
     "added_at": "2026-12-09T10:21:16.946+00:00",
     "announcement_id": "investegate:9916747",
-    "announcement_aliases": [],
+    "announcement_aliases": [
+      "advfn:99867993"
+    ],
     "summary_status": "complete",
     "source_published_at": "2026-12-09T10:19:00+00:00",
-    "discovered_at": "2026-12-09T10:21:16.946+00:00",
+    "discovered_at": "2026-12-09T10:55:42.017+00:00",
     "summary_completed_at": "2026-12-09T10:21:28.668Z",
-    "publication_queued_at": "2026-12-09T10:21:42.556+00:00",
+    "publication_queued_at": "2026-12-09T10:55:44.467+00:00",
     "locked": true
   },
   {
@@ -70,12 +90,14 @@
     "source_format": "html",
     "added_at": "2026-12-09T10:01:16.951+00:00",
     "announcement_id": "investegate:9916636",
-    "announcement_aliases": [],
+    "announcement_aliases": [
+      "advfn:99867712"
+    ],
     "summary_status": "complete",
     "source_published_at": "2026-12-09T10:00:00+00:00",
-    "discovered_at": "2026-12-09T10:01:16.951+00:00",
+    "discovered_at": "2026-12-09T10:55:42.045+00:00",
     "summary_completed_at": "2026-12-09T10:01:27.610Z",
-    "publication_queued_at": "2026-12-09T10:01:40.089+00:00",
+    "publication_queued_at": "2026-12-09T10:55:44.189+00:00",
     "locked": true
   },
   {
