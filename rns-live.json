@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T07:00:48.966+00:00",
+  "generated_at": "2026-12-10T07:01:15.834+00:00",
   "window_start": "2026-12-03",
   "records": [
     {
@@ -15,10 +15,10 @@
       "added_at": "2026-12-10T07:00:44.595+00:00",
       "announcement_id": "investegate:9917767",
       "announcement_aliases": [],
-      "summary_status": "pending",
+      "summary_status": "review_required",
       "source_published_at": "2026-12-10T07:00:00+00:00",
       "discovered_at": "2026-12-10T07:00:44.595+00:00",
-      "publication_queued_at": "2026-12-10T07:00:47.725+00:00",
+      "publication_queued_at": "2026-12-10T07:01:14.675+00:00",
       "locked": true
     },
     {
@@ -27,17 +27,18 @@
       "publish_date": "10 December 2026",
       "date_iso": "2026-12-10",
       "time_period": "",
-      "announcement_type": "Announcement",
+      "announcement_type": "Acquisition / deal",
       "period_detail": "",
-      "priority": "medium",
+      "priority": "high",
       "source_format": "html",
       "added_at": "2026-12-10T07:00:44.579+00:00",
       "announcement_id": "investegate:9917750",
       "announcement_aliases": [],
-      "summary_status": "pending",
+      "summary_status": "complete",
       "source_published_at": "2026-12-10T07:00:00+00:00",
       "discovered_at": "2026-12-10T07:00:44.579+00:00",
-      "publication_queued_at": "2026-12-10T07:00:47.504+00:00",
+      "summary_completed_at": "2026-12-10T07:00:59.295Z",
+      "publication_queued_at": "2026-12-10T07:01:14.462+00:00",
       "locked": true
     },
     {
@@ -46,17 +47,18 @@
       "publish_date": "10 December 2026",
       "date_iso": "2026-12-10",
       "time_period": "",
-      "announcement_type": "Announcement",
+      "announcement_type": "Joint venture / deal",
       "period_detail": "",
-      "priority": "medium",
+      "priority": "high",
       "source_format": "html",
       "added_at": "2026-12-10T07:00:44.560+00:00",
       "announcement_id": "investegate:9917755",
       "announcement_aliases": [],
-      "summary_status": "pending",
+      "summary_status": "complete",
       "source_published_at": "2026-12-10T07:00:00+00:00",
       "discovered_at": "2026-12-10T07:00:44.560+00:00",
-      "publication_queued_at": "2026-12-10T07:00:47.615+00:00",
+      "summary_completed_at": "2026-12-10T07:00:58.927Z",
+      "publication_queued_at": "2026-12-10T07:01:14.570+00:00",
       "locked": true
     },
     {
