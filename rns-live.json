@@ -1,7 +1,83 @@
 {
-  "generated_at": "2026-12-09T17:42:22.069+00:00",
-  "window_start": "2026-12-02",
+  "generated_at": "2026-12-10T07:00:48.966+00:00",
+  "window_start": "2026-12-03",
   "records": [
+    {
+      "company": "Kenmare Resources PLC",
+      "ticker": "KMR",
+      "publish_date": "10 December 2026",
+      "date_iso": "2026-12-10",
+      "time_period": "",
+      "announcement_type": "Announcement",
+      "period_detail": "",
+      "priority": "medium",
+      "source_format": "html",
+      "added_at": "2026-12-10T07:00:44.595+00:00",
+      "announcement_id": "investegate:9917767",
+      "announcement_aliases": [],
+      "summary_status": "pending",
+      "source_published_at": "2026-12-10T07:00:00+00:00",
+      "discovered_at": "2026-12-10T07:00:44.595+00:00",
+      "publication_queued_at": "2026-12-10T07:00:47.725+00:00",
+      "locked": true
+    },
+    {
+      "company": "Balfour Beatty PLC",
+      "ticker": "BBY",
+      "publish_date": "10 December 2026",
+      "date_iso": "2026-12-10",
+      "time_period": "",
+      "announcement_type": "Announcement",
+      "period_detail": "",
+      "priority": "medium",
+      "source_format": "html",
+      "added_at": "2026-12-10T07:00:44.579+00:00",
+      "announcement_id": "investegate:9917750",
+      "announcement_aliases": [],
+      "summary_status": "pending",
+      "source_published_at": "2026-12-10T07:00:00+00:00",
+      "discovered_at": "2026-12-10T07:00:44.579+00:00",
+      "publication_queued_at": "2026-12-10T07:00:47.504+00:00",
+      "locked": true
+    },
+    {
+      "company": "Primary Health Properties PLC",
+      "ticker": "PHP",
+      "publish_date": "10 December 2026",
+      "date_iso": "2026-12-10",
+      "time_period": "",
+      "announcement_type": "Announcement",
+      "period_detail": "",
+      "priority": "medium",
+      "source_format": "html",
+      "added_at": "2026-12-10T07:00:44.560+00:00",
+      "announcement_id": "investegate:9917755",
+      "announcement_aliases": [],
+      "summary_status": "pending",
+      "source_published_at": "2026-12-10T07:00:00+00:00",
+      "discovered_at": "2026-12-10T07:00:44.560+00:00",
+      "publication_queued_at": "2026-12-10T07:00:47.615+00:00",
+      "locked": true
+    },
+    {
+      "company": "Watches Of Switzerland Group PLC",
+      "ticker": "WOSG",
+      "publish_date": "10 December 2026",
+      "date_iso": "2026-12-10",
+      "time_period": "",
+      "announcement_type": "Results",
+      "period_detail": "",
+      "priority": "high",
+      "source_format": "html",
+      "added_at": "2026-12-10T07:00:44.544+00:00",
+      "announcement_id": "investegate:9917776",
+      "announcement_aliases": [],
+      "summary_status": "pending",
+      "source_published_at": "2026-12-10T07:00:00+00:00",
+      "discovered_at": "2026-12-10T07:00:44.544+00:00",
+      "publication_queued_at": "2026-12-10T07:00:47.830+00:00",
+      "locked": true
+    },
     {
       "company": "Cordiant Digital Infrastructure Limited NPV",
       "ticker": "CORD",
@@ -3617,817 +3693,6 @@
       "source_url": "https://uk.advfn.com/stock-market/london/gore-street-energy-storage-GSF/share-news/Gore-Street-Energy-Storage-Fund-PLC-Director-Decla/99826333",
       "related_news_url": "https://news.google.com/search?q=%22Gore%20Street%20Energy%20Storage%20Fund%20plc%22",
       "added_at": "2026-12-03T07:57:13.733400"
-    },
-    {
-      "company": "Metro Bank Holdings PLC",
-      "ticker": "MTRO",
-      "publish_date": "02 December 2026",
-      "date_iso": "2026-12-02",
-      "time_period": "",
-      "announcement_type": "Board / management change",
-      "period_detail": "",
-      "type_workings": "Type stated explicitly in the source document. [rns.json record]",
-      "body": "<ul><li><strong>Matthew Stevens</strong> will be appointed Chair of the Risk Oversight Committee on joining the <strong>Metro Bank Holdings PLC</strong> board on <strong>1 February 2027</strong>, subject to regulatory approval, succeeding <strong>Catherine Brown</strong>.</li><li>Stevens was previously <strong>Chief Risk Officer at Barclays UK</strong>, where he chaired the Barclays UK Risk Committee; he will also join the Board Transformation Oversight Committee and the People and Remuneration Committee.</li><li><strong>Catherine Brown</strong> continues as Interim Board Chair and Nomination Committee Chair, leading the search for a permanent Board Chair alongside the Senior Independent Director.</li><li>Routine Listing Rule (UKLR 6.4.6) disclosure with <strong>no impact</strong> on trading or guidance.</li></ul>",
-      "source_format": "html",
-      "headline": "Metro Bank names Matthew Stevens, ex-Barclays UK CRO, as Chair of its Risk Oversight Committee on joining the board on 1 February 2027.",
-      "priority": "low",
-      "priority_reason": "Routine appointment of a board committee chair with no impact on trading or guidance.",
-      "figures": [],
-      "guidance": {
-        "status": "none",
-        "previous": "",
-        "current": "",
-        "commentary": ""
-      },
-      "explainer": "",
-      "source_url": "https://uk.advfn.com/stock-market/london/metro-bank-MTRO/share-news/Board-Update/99826463",
-      "related_news_url": "https://news.google.com/search?q=%22Metro%20Bank%20Holdings%20PLC%22",
-      "added_at": "2026-12-02T15:56:13.815676"
-    },
-    {
-      "company": "CME Group Inc",
-      "ticker": "CME",
-      "publish_date": "02 December 2026",
-      "date_iso": "2026-12-02",
-      "time_period": "November 2026",
-      "announcement_type": "Trading update",
-      "period_detail": "November 2026",
-      "type_workings": "Type stated explicitly in the source document. [rns.json record]",
-      "body": "<ul><li><strong>CME Group</strong> posted a record <strong>November ADV of 39.5 million contracts</strong>, up <strong>19%</strong> on <strong>November 2025</strong>.</li><li>The prior November record was <strong>33.1 million contracts</strong> set in <strong>November 2025</strong>.</li><li>November 2026 was the <strong>second-highest monthly ADV</strong> in company history.</li><li>Asset-class and product-level breakdowns were referenced but <strong>not reproduced</strong> in the scraped text.</li></ul>",
-      "source_format": "html",
-      "headline": "CME Group reported a record November average daily volume of **39.5 million contracts**, up **19%** year over year.",
-      "priority": "medium",
-      "priority_reason": "Monthly volume statistics showing a record November ADV, a routine but closely watched operating metric for the exchange.",
-      "figures": [
-        {
-          "metric": "Average daily volume (ADV)",
-          "current": "39.5 million contracts",
-          "prior": "33.1 million contracts",
-          "change": "+19%",
-          "basis": "year over year",
-          "note": "November 2026 vs November 2025"
-        }
-      ],
-      "guidance": {
-        "status": "none",
-        "previous": "",
-        "current": "",
-        "commentary": ""
-      },
-      "explainer": "Average daily volume (ADV) is the number of futures and options contracts traded per day across CME Group's markets, averaged over the month. It is the exchange's core activity gauge, because CME earns transaction fees on each contract, so higher ADV generally feeds revenue.\n\nThe comparison here is a straight year-on-year one: November 2026's 39.5 million contracts against the 33.1 million recorded in November 2025, a 19% rise. Both figures are monthly records for November, and November 2026 ranked as the second-highest ADV month CME has ever reported. The scraped text refers to per-asset-class and per-product detail but does not actually print those numbers, so no breakdown can be given here.\n\nThis is a routine monthly statistics release rather than a results or guidance statement, and it carries no profit or guidance figures.",
-      "source_url": "https://uk.advfn.com/stock-market/NASDAQ/CME/share-news/CME-Group-Hits-Record-November-ADV-of-39-5-Million/99825007",
-      "related_news_url": "https://news.google.com/search?q=%22CME%20Group%20Inc.%22",
-      "added_at": "2026-12-02T12:56:06.792814"
-    },
-    {
-      "company": "Wizz Air Holdings PLC",
-      "ticker": "WIZZ",
-      "publish_date": "02 December 2026",
-      "date_iso": "2026-12-02",
-      "time_period": "November 2026",
-      "announcement_type": "Trading update",
-      "period_detail": "November 2026",
-      "type_workings": "Type stated explicitly in the source document. [rns.json record]",
-      "body": "<ul><li><strong>Wizz Air</strong> carried <strong>5.77 million</strong> passengers in <strong>November 2026</strong>, up <strong>10%</strong> year-on-year.</li><li>Capacity rose <strong>18.7%</strong> to <strong>6.88 million</strong> seats, outpacing passenger growth.</li><li>Load factor fell <strong>6.7ppts</strong> year-on-year to <strong>84%</strong>, which the company attributes to a 'RASK active' approach to managing the month.</li><li>Fleet stands at <strong>274</strong> Airbus A320 and A321 aircraft; <strong>69.7 million</strong> passengers carried in FY2026.</li><li>Routine monthly traffic statistics with <strong>no change</strong> to guidance; figures include CO2 emission statistics that exclude any SAF uplift benefit.</li></ul>",
-      "source_format": "html",
-      "headline": "Wizz Air carried 5.77 million passengers in November 2026, up 10% year-on-year, though load factor fell 6.7ppts to 84%.",
-      "priority": "medium",
-      "priority_reason": "Monthly operating statistics show solid passenger growth but a notable load-factor decline, relevant to the airline's near-term RASK trajectory.",
-      "figures": [
-        {
-          "metric": "Passengers",
-          "current": "5.77m",
-          "prior": "not stated",
-          "change": "+10%",
-          "basis": "year-on-year",
-          "note": "November 2026"
-        },
-        {
-          "metric": "Capacity (seats)",
-          "current": "6.88m",
-          "prior": "not stated",
-          "change": "+18.7%",
-          "basis": "year-on-year",
-          "note": "November 2026"
-        },
-        {
-          "metric": "Load factor",
-          "current": "84%",
-          "prior": "not stated",
-          "change": "-6.7ppts",
-          "basis": "year-on-year",
-          "note": "November 2026"
-        }
-      ],
-      "guidance": {
-        "status": "none",
-        "previous": "",
-        "current": "",
-        "commentary": ""
-      },
-      "explainer": "These are monthly operating statistics, not financial results. Passengers carried rose 10% year-on-year while seat capacity grew 18.7%, meaning Wizz Air added seats faster than it filled them. The gap between the two shows up directly in the load factor, which measures the percentage of available seats sold.\n\nThe load factor fell 6.7 percentage points to 84%. Wizz Air frames this as a deliberate 'RASK active' choice — RASK is revenue per available seat kilometre — implying it prioritised protecting fares/yield over cramming planes full at lower prices. Whether that trade-off helps or hurts depends on revenue data not provided here.\n\nThe announcement gives only current-month figures; the prior-year comparatives behind the percentages are not printed in the text. The CO2 figures are stated to exclude any benefit from Wizz Air's sustainable aviation fuel (SAF) uplift. There is no guidance in this release.",
-      "source_url": "https://uk.advfn.com/stock-market/london/wizz-air-WIZZ/share-news/Wizz-Air-Holdings-PLC-November-2026-Traffic-and-CO/99819402",
-      "related_news_url": "https://news.google.com/search?q=%22Wizz%20Air%20Holdings%20Plc%22",
-      "added_at": "2026-12-02T10:55:55.485450"
-    },
-    {
-      "company": "Savills PLC",
-      "ticker": "SVS",
-      "publish_date": "02 December 2026",
-      "date_iso": "2026-12-02",
-      "time_period": "",
-      "announcement_type": "Board / management change",
-      "period_detail": "",
-      "type_workings": "Type stated explicitly in the source document. [rns.json record]",
-      "body": "<ul><li><strong>Marcus Sperber</strong>, an Independent Non-Executive Director of <strong>Savills plc</strong>, has been appointed an Independent Non-Executive Director of <strong>Great Portland Estates plc</strong> with effect from <strong>4 January 2027</strong>.</li><li>Routine external-directorship disclosure issued under <strong>Listing Rule UKLR 6.4.9R</strong> — <strong>no impact</strong> on Savills' trading or guidance.</li></ul>",
-      "source_format": "html",
-      "headline": "Savills independent non-executive director Marcus Sperber appointed a non-executive director of Great Portland Estates plc from 4 January 2027.",
-      "priority": "low",
-      "priority_reason": "Routine Listing Rule 6.4.9 disclosure of an external directorship taken by a Savills non-executive director, with no bearing on Savills itself.",
-      "figures": [],
-      "guidance": {
-        "status": "none",
-        "previous": "",
-        "current": "",
-        "commentary": ""
-      },
-      "explainer": "",
-      "source_url": "https://uk.advfn.com/stock-market/london/savills-SVS/share-news/Savills-PLC-Non-Executive-Director-Appointment/99821877",
-      "related_news_url": "https://news.google.com/search?q=%22Savills%20plc%22",
-      "added_at": "2026-12-02T10:55:55.471265"
-    },
-    {
-      "company": "Zigup PLC",
-      "ticker": "ZIG",
-      "publish_date": "02 December 2026",
-      "date_iso": "2026-12-02",
-      "time_period": "H1 to 31 October 2026",
-      "announcement_type": "Interim results",
-      "period_detail": "H1 to 31 October 2026",
-      "type_workings": "Type stated explicitly in the source document. [rns.json record]",
-      "body": "<ul><li><strong>ZIGUP plc</strong> H1 to <strong>31 October 2026</strong>: <strong>EBIT excluding disposal profit</strong> up <strong>nearly 20%</strong>, driven by the Spanish rental market and FMG.</li><li>UK&I <strong>simplification programme</strong> savings raised by <strong>£5m to £25m</strong> annualised from <strong>FY2028</strong>, including a further <strong>£3m</strong> benefit to the current year — delivering a further profit upgrade.</li><li><strong>Steady state cash generation</strong> of <strong>£109m</strong>, up <strong>£61m</strong> on the prior period; Group reiterates target of at least <strong>£200m</strong> steady-state cash flow in <strong>FY2028</strong>.</li><li>Vehicle fleet up <strong>7%</strong> to meet demand; repair volumes grew strongly and market share increased.</li><li>Recent contract wins include expanded <strong>Motability</strong> specialist repair contract (live <strong>November 2026</strong>) and selection as sole non-specialist vehicle replacement provider for a major UK motor insurer.</li><li>Note: source text is truncated and no absolute revenue or adjusted PBT figure is printed; analyst expectations cited as <strong>adj PBT range £163.2m-£170.1m</strong>.</li></ul>",
-      "source_format": "html",
-      "headline": "ZIGUP reports strong H1 growth with EBIT excluding disposal profit up nearly 20%, and raises simplification savings target by **£5m to £25m** from FY2028.",
-      "priority": "high",
-      "priority_reason": "Interim results carrying a further profit upgrade and raised cost-saving guidance.",
-      "figures": [
-        {
-          "metric": "EBIT excluding disposal profit",
-          "current": "not stated",
-          "prior": "not stated",
-          "change": "nearly +20%",
-          "basis": "underlying",
-          "note": "H1 to 31 October 2026"
-        },
-        {
-          "metric": "Steady state cash generation",
-          "current": "£109m",
-          "prior": "not stated",
-          "change": "+£61m",
-          "basis": "",
-          "note": "up £61m on prior period"
-        },
-        {
-          "metric": "Vehicle fleet",
-          "current": "not stated",
-          "prior": "not stated",
-          "change": "+7%",
-          "basis": "net book value of vehicles for hire",
-          "note": ""
-        },
-        {
-          "metric": "Adjusted PBT",
-          "current": "not stated",
-          "prior": "not stated",
-          "change": "not stated",
-          "basis": "",
-          "note": "analyst expectations £163.2m-£170.1m"
-        }
-      ],
-      "guidance": {
-        "status": "raised",
-        "previous": "UK&I simplification programme total incremental annualised savings of £20m from FY2028",
-        "current": "Total incremental annualised savings increased by £5m to £25m from FY2028, including a further £3m benefit in the current financial year; steady state cash flow of at least £200m in FY2028 maintained",
-        "commentary": "Following an earlier profit upgrade this year, faster progress on the UK&I simplification programme has lifted targeted annualised savings to £25m from FY2028, delivering a further profit upgrade. The £200m FY2028 steady-state cash flow target is reaffirmed."
-      },
-      "explainer": "ZIGUP (the former Redde Northgate) is reporting its first-half results for the six months to 31 October 2026. The company highlights 'EBIT excluding disposal profit' — operating profit stripping out gains made when it sells used vehicles off its hire fleet — which grew by nearly 20%. This measure is favoured because vehicle disposal profits can be volatile, so excluding them gives a cleaner read on the underlying trading performance of the rental and claims businesses.\n\nThe headline change is a further upgrade to cost savings. ZIGUP had already told the market it would cut £20m of annual costs from FY2028 through its UK & Ireland 'simplification programme' (consolidating suppliers and streamlining processes). That target has now risen by £5m to £25m, with an extra £3m landing in the current year — the second profit upgrade this year. The group also repeated its goal of generating at least £200m of 'steady state' cash flow in FY2028, a measure that strips out the timing effects of fleet investment.\n\nCash generation was notably strong, at £109m versus the prior period, an increase of £61m. Note that the scraped text is cut off and does not print full revenue, profit or dividend figures, so absolute numbers and the comparison against the quoted analyst adjusted PBT range of £163.2m-£170.1m cannot be confirmed from this announcement alone.",
-      "source_url": "https://uk.advfn.com/stock-market/london/zigup-ZIG/share-news/ZIGUP-PLC-Interim-Results/99819396",
-      "related_news_url": "https://news.google.com/search?q=%22ZIGUP%20plc%22",
-      "added_at": "2026-12-02T08:01:17.757313"
-    },
-    {
-      "company": "Johnson Service Group PLC",
-      "ticker": "JSG",
-      "publish_date": "02 December 2026",
-      "date_iso": "2026-12-02",
-      "time_period": "FY to 31 December 2026 and FY to 31 December 2027",
-      "announcement_type": "Trading update",
-      "period_detail": "FY to 31 December 2026 and FY to 31 December 2027",
-      "type_workings": "Type stated explicitly in the source document. [rns.json record]",
-      "body": "<ul><li><strong>FY27 adjusted operating profit</strong> now expected to be <strong>around 10% below current market expectations</strong> (consensus <strong>£79.3m</strong>, range £77.0m–£80.0m), with the Board expecting weak conditions to persist into 2027.</li><li><strong>FY26 adjusted operating profit</strong> seen <strong>around the lower end</strong> of market expectations (consensus <strong>£77.2m</strong>, range £76.0m–£77.5m), still delivering a targeted adjusted operating margin of <strong>at least 14.0%</strong>.</li><li>UK and Republic of Ireland <strong>hospitality sector</strong> remains weak — elevated labour, energy and business-rates costs are driving customer caution, lower volumes, tougher price rises and higher churn, leaving excess capacity.</li><li>Group reviewing its operational footprint; <strong>two sites currently under consultation for possible closure</strong>.</li><li>Cost inflation continues in labour and energy; despite forward energy purchasing, the <strong>Middle East conflict</strong> is pushing up the cost base.</li><li><strong>£55.0m share buyback</strong> (announced May 2026) continues and is progressing well; next update at the year-end trading update in <strong>January 2027</strong>.</li></ul>",
-      "source_format": "html",
-      "headline": "Johnson Service Group warns FY27 adjusted operating profit will be around 10% below market expectations as hospitality weakness and cost inflation persist.",
-      "priority": "high",
-      "priority_reason": "Effective profit warning: FY27 adjusted operating profit now guided around 10% below market consensus, with two sites under closure consultation.",
-      "figures": [
-        {
-          "metric": "Adjusted operating profit (FY26)",
-          "current": "around lower end of consensus",
-          "prior": "not stated",
-          "change": "not stated",
-          "basis": "company-compiled consensus £77.2m (range £76.0m–£77.5m)",
-          "note": "year ending 31 December 2026"
-        },
-        {
-          "metric": "Adjusted operating profit (FY27)",
-          "current": "around 10% below consensus",
-          "prior": "not stated",
-          "change": "not stated",
-          "basis": "company-compiled consensus £79.3m (range £77.0m–£80.0m)",
-          "note": "year ending 31 December 2027"
-        },
-        {
-          "metric": "Adjusted operating margin (FY26)",
-          "current": "at least 14.0%",
-          "prior": "not stated",
-          "change": "not stated",
-          "basis": "targeted margin",
-          "note": "year ending 31 December 2026"
-        },
-        {
-          "metric": "Share buyback",
-          "current": "£55.0m",
-          "prior": "not stated",
-          "change": "not stated",
-          "basis": "announced May 2026",
-          "note": "ongoing"
-        }
-      ],
-      "guidance": {
-        "status": "lowered",
-        "previous": "Company-compiled market consensus for FY27 adjusted operating profit of £79.3m (range £77.0m–£80.0m); FY26 consensus £77.2m (range £76.0m–£77.5m).",
-        "current": "FY26 adjusted operating profit around the lower end of the FY26 range (margin at least 14.0%); FY27 adjusted operating profit around 10% below the FY27 consensus.",
-        "commentary": "The Board has effectively cut FY27 expectations by roughly 10%, and nudged FY26 to the bottom of the range, citing persistent hospitality-sector weakness, cost inflation and higher customer churn. The FY27 figure is after allowing for the in-year benefit of mitigating actions."
-      },
-      "explainer": "Johnson Service Group is a textile services (linen and workwear rental) provider to the UK and Irish hospitality and hotel markets. Its profits are therefore tied to how busy pubs, hotels and restaurants are. The announcement is a trading update rather than audited results, so it talks in terms of where profit will land versus 'market expectations' — the consensus of analysts' forecasts the company itself compiles. That consensus was £77.2m for 2026 and £79.3m for 2027.\n\nFor the current year (2026) the message is a modest downgrade: profit will come in near the bottom of the forecast range rather than the middle, but the group still expects to hit its target adjusted operating margin of at least 14.0%. 'Adjusted' means before certain one-off or exceptional items, so it flatters the headline statutory figure.\n\nThe more significant signal is for 2027, where adjusted operating profit is now guided to land around 10% below the £79.3m consensus — roughly £8m lower — even after the benefit of cost-cutting and efficiency actions already under way. In cash terms that is a meaningful step down and is why this reads as a profit warning for next year.\n\nThe drivers are demand-side and cost-side together: hospitality customers facing high wage, energy and business-rates bills are cutting volumes, resisting price increases and in some cases switching away, which leaves JSG with spare laundry capacity. At the same time the group's own energy and labour costs are rising, with the Middle East conflict pushing energy prices up despite forward buying. In response it is reviewing its site network, with two locations now in closure consultation, while continuing its £55m buyback.",
-      "source_url": "https://uk.advfn.com/stock-market/london/johnson-service-JSG/share-news/Johnson-Service-Group-PLC-Trading-Update-and-FY27/99819410",
-      "related_news_url": "https://news.google.com/search?q=%22Johnson%20Service%20Group%20PLC%22",
-      "added_at": "2026-12-02T08:01:17.744097"
-    },
-    {
-      "company": "Great Portland Estates PLC",
-      "ticker": "GPE",
-      "publish_date": "02 December 2026",
-      "date_iso": "2026-12-02",
-      "time_period": "",
-      "announcement_type": "Board / management change",
-      "period_detail": "",
-      "type_workings": "Type stated explicitly in the source document. [rns.json record]",
-      "body": "<ul><li><strong>Great Portland Estates plc</strong> appoints <strong>Marcus Sperber</strong> as a Non-Executive Director from <strong>4 January 2027</strong>, joining the Audit, Remuneration and Nomination Committees.</li><li>Sperber is currently a Non-Executive Director of <strong>SEGRO plc</strong>, <strong>Savills plc</strong> and <strong>Cadillac Fairview</strong>, and is Co-Founder of real estate business <strong>NorthCroft Capital</strong>; he previously spent 17 years at <strong>BlackRock</strong>, latterly as Head of Global Real Estate.</li><li>Chair <strong>William Eccleshare</strong> cited his real estate and non-executive experience; no matters require disclosure under UK LR 6.4.8R. Routine board appointment with <strong>no impact</strong> on trading or guidance.</li></ul>",
-      "source_format": "html",
-      "headline": "Great Portland Estates appoints Marcus Sperber as a Non-Executive Director with effect from 4 January 2027.",
-      "priority": "medium",
-      "priority_reason": "Non-executive board appointment — routine governance, no impact on trading or guidance.",
-      "figures": [],
-      "guidance": {
-        "status": "none",
-        "previous": "",
-        "current": "",
-        "commentary": ""
-      },
-      "explainer": "",
-      "source_url": "https://uk.advfn.com/stock-market/london/great-portland-estates-GPE/share-news/Great-Portland-Estates-plc-GPE-appoints-Non-Execut/99819419",
-      "related_news_url": "https://news.google.com/search?q=%22Great%20Portland%20Estates%20plc%22",
-      "added_at": "2026-12-02T08:01:17.730287"
-    },
-    {
-      "company": "Berkeley Group Holdings PLC",
-      "ticker": "BKG",
-      "publish_date": "02 December 2026",
-      "date_iso": "2026-12-02",
-      "time_period": "H1 to 31 October 2026 (trading update); FY27 guidance",
-      "announcement_type": "Trading update",
-      "period_detail": "H1 to 31 October 2026 (trading update); FY27 guidance",
-      "type_workings": "Type stated explicitly in the source document. [rns.json record]",
-      "body": "<ul><li><strong>The Berkeley Group Holdings plc</strong> reports <strong>H1 (six months to 31 October 2026)</strong> pre-tax profit of <strong>c. £178m</strong>, said to be <strong>in line with expectations</strong>, ahead of interim results on <strong>9 December 2026</strong>.</li><li>Underlying sales reservations are <strong>15% lower</strong> in the financial year to date versus the prior year, with the <strong>last three months some 25% lower</strong>, as higher interest rates and property taxation weigh on sentiment.</li><li>Berkeley now targets <strong>pre-tax profit of around £265m for FY27</strong>, with negligible sales risk remaining to hit it; <strong>FY28 guidance deferred</strong> to the FY27 full-year results.</li><li>NAV per share up <strong>4% to c. £40.74</strong>; <strong>£93m</strong> returned via buy-backs in H1; period-end <strong>net cash of £329m</strong>; a further <strong>10%</strong> operating-cost reduction being delivered this year.</li><li>Shareholder returns in H2 to match H1, then Berkeley intends to target returns at <strong>around 1x cover</strong>, with periodic capital reductions as surplus working capital is released.</li><li>Sales prices expected <strong>c. 2% below business-plan levels</strong>; near-term operating margins likely to fall <strong>below the historic range</strong> until re-planning completes.</li></ul>",
-      "source_format": "html",
-      "headline": "Berkeley flags reservations down 25% in the last three months, sets a FY27 pre-tax profit target of around £265m and cuts shareholder-return cover to ~1x.",
-      "priority": "high",
-      "priority_reason": "Trading update with a sharp fall in reservations, a recalibrated strategy, a fresh lower FY27 profit target and a cut to shareholder-return cover.",
-      "figures": [
-        {
-          "metric": "Underlying sales reservations",
-          "current": "15% below prior year (FY to date); last three months 25% lower",
-          "prior": "not stated",
-          "change": "-15% YTD / -25% last 3 months",
-          "basis": "value of underlying reservations",
-          "note": "vs same period last year"
-        },
-        {
-          "metric": "NAV per share",
-          "current": "c. £40.74",
-          "prior": "not stated",
-          "change": "+4%",
-          "basis": "not stated",
-          "note": "period to 31 October 2026"
-        },
-        {
-          "metric": "Pre-tax profit (H1)",
-          "current": "c. £178m",
-          "prior": "not stated",
-          "change": "not stated",
-          "basis": "in line with expectations",
-          "note": "six months to 31 October 2026"
-        },
-        {
-          "metric": "Operating costs",
-          "current": "not stated",
-          "prior": "not stated",
-          "change": "-10%",
-          "basis": "further reduction in current year",
-          "note": ""
-        },
-        {
-          "metric": "Net cash",
-          "current": "£329m",
-          "prior": "not stated",
-          "change": "not stated",
-          "basis": "",
-          "note": "period end"
-        },
-        {
-          "metric": "Shareholder returns (buy-backs)",
-          "current": "£93m",
-          "prior": "not stated",
-          "change": "not stated",
-          "basis": "H1 buy-backs",
-          "note": ""
-        }
-      ],
-      "guidance": {
-        "status": "lowered",
-        "previous": "Prior FY27 profit target not stated in this announcement; return to recent delivery levels retained as an ambition",
-        "current": "Pre-tax profit of around £265m for FY27 (negligible remaining sales risk); shareholder returns targeted at around 1x cover thereafter; FY28 guidance deferred to FY27 full-year results",
-        "commentary": "Berkeley has recalibrated its strategy in response to weaker reservations (down 25% in the last three months), further reducing investment in work-in-progress rather than chasing production or profit the market will not support. It has set an explicit FY27 pre-tax profit target of around £265m and cut planned shareholder-return cover to roughly 1x, while deferring FY28 guidance."
-      },
-      "explainer": "This is a trading update, not full results — Berkeley's audited interim numbers follow on 9 December 2026. The H1 pre-tax profit of about £178m is described as in line with expectations, but the forward-looking detail is the important part: the value of new sales reservations is down 15% so far this year and 25% in the latest three months, which feeds directly into future revenue and profit.\n\nThe company has reset its stance. Rather than keep building at recent volumes, it is cutting back work-in-progress investment and now targets around £265m of pre-tax profit for FY27, saying almost all the sales needed to reach that figure are already secured. Guidance for FY28 has been pushed back to the full-year results, so the medium-term profit path is deliberately left open.\n\nOn capital returns, Berkeley will keep H2 returns in line with H1 (£93m of buy-backs were done in H1), but thereafter intends to target returns at roughly 1x cover — meaning distributions broadly matched to earnings rather than running ahead of them — supplemented by periodic capital reductions as surplus cash is freed up. The 4% rise in NAV per share to about £40.74 and £329m of net cash reflect the balance-sheet-protection focus.\n\nManagement warns that selling prices are tracking about 2% below plan and that near-term operating margins will dip below their historic range until re-planning of land is complete, despite a further 10% cut in operating costs. In plain terms: profits are being managed down to match a weaker market, with the balance sheet and NAV prioritised over output.",
-      "source_url": "https://uk.advfn.com/stock-market/london/berkeley-BKG/share-news/Berkeley-Group-Holdings-The-PLC-Trading-Statement/99819389",
-      "related_news_url": "https://news.google.com/search?q=%22The%20Berkeley%20Group%20Holdings%20plc%22",
-      "added_at": "2026-12-02T07:59:51.388556"
-    },
-    {
-      "company": "Yellow Cake PLC",
-      "ticker": "YCA",
-      "publish_date": "02 December 2026",
-      "date_iso": "2026-12-02",
-      "time_period": "H1 to 30 September 2026",
-      "announcement_type": "Interim results",
-      "period_detail": "H1 to 30 September 2026",
-      "type_workings": "Type stated explicitly in the source document. [rns.json record]",
-      "body": "<ul><li>Unaudited interim results for the <strong>six months to 30 September 2026</strong>; physical <strong>U3O8</strong> holdings raised to <strong>24.37 million lb</strong>, stored in <strong>Canada</strong> and <strong>France</strong>.</li><li>Took delivery of <strong>100,000 lb</strong> bought in the spot market in <strong>April</strong> and <strong>1,160,766 lb</strong> from <strong>Kazatomprom</strong> under the 2026 option in <strong>August</strong>.</li><li>Completed a <strong>USD10m</strong> share buyback programme in <strong>July</strong>; Board says it is actively evaluating options to address the share price discount to NAV.</li><li>Uranium spot price ended the half at <strong>USD89.50/lb</strong>, up <strong>6.6%</strong> from <strong>USD83.95/lb</strong> at 31 March 2026; spot was <strong>USD89.90/lb</strong> on <strong>24 November 2026</strong>.</li><li>Long-term uranium price rose <strong>6.7%</strong> to <strong>USD96.00/lb</strong>, exceeding its previous nominal record of <strong>USD95.00/lb</strong> set in <strong>2007</strong>; 3-year and 5-year forwards reached <strong>USD104.00/lb</strong> and <strong>USD111.00/lb</strong>.</li><li>Scraped text references the estimated NAV as at <strong>24 November 2026</strong> and share count but does not print those values; profit, EPS and NAV per share figures are not in the supplied text.</li></ul>",
-      "source_format": "html",
-      "headline": "Yellow Cake reports H1 to 30 September 2026, lifting physical uranium holdings to **24.37 million lb** as the long-term uranium price set a new nominal high.",
-      "priority": "high",
-      "priority_reason": "Interim results from a London-listed uranium holding company, with physical holdings, buyback completion and material uranium price moves.",
-      "figures": [
-        {
-          "metric": "Physical U3O8 holdings",
-          "current": "24.37 million lb",
-          "prior": "not stated",
-          "change": "not stated",
-          "basis": "",
-          "note": "As at period end; +100,000 lb (April) and +1,160,766 lb (August) added in the half"
-        },
-        {
-          "metric": "Uranium spot price",
-          "current": "USD89.50/lb",
-          "prior": "USD83.95/lb",
-          "change": "+6.6%",
-          "basis": "",
-          "note": "Half-year end vs 31 March 2026"
-        },
-        {
-          "metric": "3-year forward price",
-          "current": "USD104.00/lb",
-          "prior": "not stated",
-          "change": "+5.1%",
-          "basis": "",
-          "note": "Over the half-year"
-        },
-        {
-          "metric": "5-year forward price",
-          "current": "USD111.00/lb",
-          "prior": "not stated",
-          "change": "+4.7%",
-          "basis": "",
-          "note": "Over the half-year"
-        },
-        {
-          "metric": "Long-term uranium price",
-          "current": "USD96.00/lb",
-          "prior": "not stated",
-          "change": "+6.7%",
-          "basis": "",
-          "note": "Exceeds prior nominal record of USD95.00/lb set in 2007"
-        }
-      ],
-      "guidance": {
-        "status": "none",
-        "previous": "",
-        "current": "",
-        "commentary": ""
-      },
-      "explainer": "Yellow Cake is not a conventional trading company: it buys and holds physical uranium (U3O8) as a way of giving investors direct exposure to the uranium price, so its value tracks its stockpile and the spot price rather than sales or profit. The key numbers here are the size of its holding (now 24.37 million lb) and movements in uranium prices during the half-year.\n\nThe prices quoted are market reference prices, not company revenues. The spot price rose 6.6% over the half, from USD83.95/lb at 31 March to USD89.50/lb at end-September, and was USD89.90/lb by late November. More significant for the long-run thesis, the 'long-term' price — what utilities expect to pay to lock in future supply — rose 6.7% to USD96.00/lb, passing its 2007 nominal peak.\n\nThe company issues no financial guidance in the usual sense. Management frames the case around a widening supply-demand gap: rising nuclear demand (data centres, SMRs, state buyers in China and India) against slow, higher-cost supply growth. It completed a USD10m buyback in July and says it is weighing further options to close the persistent discount between its share price and net asset value.\n\nNote the scraped text references, but does not print, the estimated NAV at 24 November 2026 and the share count, so no NAV-per-share, profit or EPS figures can be reported from the supplied material.",
-      "source_url": "https://uk.advfn.com/stock-market/london/yellow-cake-YCA/share-news/Yellow-Cake-PLC-Interim-Report/99819376",
-      "related_news_url": "https://news.google.com/search?q=%22Yellow%20Cake%20plc%22",
-      "added_at": "2026-12-02T07:58:49.788256"
-    },
-    {
-      "company": "Galliford Try Holdings PLC",
-      "ticker": "GFRD",
-      "publish_date": "02 December 2026",
-      "date_iso": "2026-12-02",
-      "time_period": "",
-      "announcement_type": "Acquisition / deal",
-      "period_detail": "",
-      "type_workings": "Type stated explicitly in the source document. [rns.json record]",
-      "body": "<ul><li><strong>Galliford Try</strong> appointed to works in excess of <strong>£95 million</strong> on the new <strong>Eastern Green Link 4 (EGL4)</strong> project.</li><li>Client is <strong>Eastern Green Link 4 Limited</strong>, a joint venture of <strong>National Grid Electricity Transmission</strong> and <strong>SP Energy Networks</strong>.</li><li>EGL4 is a new HVDC electrical link connecting <strong>Fife in Scotland</strong> to <strong>Norfolk in England</strong> via mostly subsea cable; Galliford Try will deliver civil engineering works for both HVDC Converter Stations.</li><li>CEO <strong>Bill Hocking</strong> said the energy sector is a key growth target for the Infrastructure business under the group's Sustainable Growth Strategy.</li></ul>",
-      "source_format": "html",
-      "headline": "Galliford Try appointed to civil engineering works in excess of £95 million on the Eastern Green Link 4 subsea HVDC transmission project.",
-      "priority": "high",
-      "priority_reason": "Major contract win worth over £95 million in the group's targeted energy-infrastructure growth segment.",
-      "figures": [],
-      "guidance": {
-        "status": "none",
-        "previous": "",
-        "current": "",
-        "commentary": ""
-      },
-      "explainer": "",
-      "source_url": "https://uk.advfn.com/stock-market/london/galliford-try-GFRD/share-news/Galliford-Try-Holdings-PLC-Contract/99819356",
-      "related_news_url": "https://news.google.com/search?q=%22Galliford%20Try%20Holdings%20plc%22",
-      "added_at": "2026-12-02T07:58:49.772071"
-    },
-    {
-      "company": "discoverIE Group plc",
-      "ticker": "DSCV",
-      "publish_date": "02 December 2026",
-      "date_iso": "2026-12-02",
-      "time_period": "H1 FY27 (six months to 30 September 2026)",
-      "announcement_type": "Interim results",
-      "period_detail": "H1 FY27 (six months to 30 September 2026)",
-      "type_workings": "Type stated explicitly in the source document. [rns.json record]",
-      "body": "<ul><li><strong>discoverIE Group plc</strong> H1 FY27 (six months to <strong>30 September 2026</strong>): adjusted EPS up <strong>20%</strong> to <strong>23.4p</strong> (H1 2025/26: 19.5p); FY27 adjusted earnings now expected <strong>ahead of the Board's recently upgraded expectations</strong>.</li><li>Sales rose <strong>14% CER</strong> to <strong>£248.9m</strong> and <strong>8% organically</strong>, with momentum accelerating to <strong>11%</strong> organic growth in Q2; organic orders up <strong>22%</strong>, book-to-bill <strong>1.13</strong> and order book up <strong>28%</strong> to <strong>£201m</strong>.</li><li>Adjusted operating profit up <strong>18%</strong> (16% CER) to a record <strong>£35.5m</strong>; adjusted operating margin up <strong>0.3ppts</strong> to <strong>14.3%</strong>; adjusted PBT up <strong>20%</strong> to <strong>£30.6m</strong>.</li><li>Reported profit before tax up <strong>10%</strong> to <strong>£19.4m</strong> (H1 2025/26: £17.6m); fully diluted EPS up <strong>5%</strong> to <strong>14.2p</strong> after <strong>£11.2m</strong> acquisition-related costs (mostly intangible amortisation).</li><li>Interim dividend raised <strong>4%</strong> to <strong>4.20p</strong>; net debt up <strong>£42.2m</strong> to <strong>£122.7m</strong> (gearing 1.6x) after <strong>£50m</strong> of acquisition spend (Trival, Fibreactive); 3Gmetalworx approval still pending, proforma gearing ~1.8x.</li><li>LTM free cash conversion <strong>81%</strong>; completed acquisitions of <strong>Trival</strong> and <strong>Fibreactive</strong> and tripled manufacturing capacity in India during the period.</li></ul>",
-      "source_format": "html",
-      "headline": "discoverIE posts record H1 earnings with adjusted EPS up **20%** and raises FY27 adjusted earnings guidance above recently upgraded Board expectations.",
-      "priority": "high",
-      "priority_reason": "Interim results with a full-year adjusted earnings guidance upgrade above already-raised Board expectations.",
-      "figures": [
-        {
-          "metric": "Sales",
-          "current": "£248.9m",
-          "prior": "not stated",
-          "change": "+14% CER / +8% organic",
-          "basis": "constant exchange rate",
-          "note": "H1 to 30 September 2026"
-        },
-        {
-          "metric": "Adjusted operating profit",
-          "current": "£35.5m",
-          "prior": "not stated",
-          "change": "+18% (+16% CER)",
-          "basis": "adjusted",
-          "note": "record level"
-        },
-        {
-          "metric": "Adjusted operating margin",
-          "current": "14.3%",
-          "prior": "14.0%",
-          "change": "+0.3ppts",
-          "basis": "adjusted",
-          "note": "H1 2025/26 comparative"
-        },
-        {
-          "metric": "Adjusted profit before tax",
-          "current": "£30.6m",
-          "prior": "not stated",
-          "change": "+20%",
-          "basis": "adjusted",
-          "note": ""
-        },
-        {
-          "metric": "Adjusted EPS",
-          "current": "23.4p",
-          "prior": "19.5p",
-          "change": "+20%",
-          "basis": "adjusted",
-          "note": "H1 2025/26 comparative"
-        },
-        {
-          "metric": "Reported profit before tax",
-          "current": "£19.4m",
-          "prior": "£17.6m",
-          "change": "+10%",
-          "basis": "reported (IFRS)",
-          "note": "after £11.2m acquisition-related costs"
-        },
-        {
-          "metric": "Diluted EPS",
-          "current": "14.2p",
-          "prior": "13.5p",
-          "change": "+5%",
-          "basis": "reported, fully diluted",
-          "note": ""
-        },
-        {
-          "metric": "Interim dividend",
-          "current": "4.20p",
-          "prior": "4.05p",
-          "change": "+4%",
-          "basis": "per share",
-          "note": "payable 22 January 2027"
-        },
-        {
-          "metric": "Net debt (excl. IFRS 16)",
-          "current": "£122.7m",
-          "prior": "£80.5m",
-          "change": "+£42.2m",
-          "basis": "",
-          "note": "vs 31 March 2026; gearing 1.6x"
-        },
-        {
-          "metric": "Order book",
-          "current": "£201m",
-          "prior": "not stated",
-          "change": "+28%",
-          "basis": "year-on-year",
-          "note": "at 30 September 2026, c.4.8 months of sales"
-        }
-      ],
-      "guidance": {
-        "status": "raised",
-        "previous": "The Board's recently upgraded FY27 expectations.",
-        "current": "Full-year adjusted earnings expected to be ahead of the Board's recently upgraded expectations.",
-        "commentary": "This is a second upgrade: management now expects FY27 adjusted earnings above an expectation level that had already been raised, citing strong trading momentum, orders well ahead of sales and a strong order book."
-      },
-      "explainer": "These are half-year numbers to 30 September 2026. discoverIE reports two sets of profit figures. The \"adjusted\" measures (adjusted operating profit £35.5m, adjusted EPS 23.4p) strip out acquisition-related costs — chiefly £9.0m of amortisation of acquired intangibles plus £2.2m of net deal expenses, £11.2m in total. On a statutory reported basis, which includes those costs, pre-tax profit rose a more modest 10% to £19.4m and diluted EPS rose 5% to 14.2p. The gap between the two is widening because the group keeps buying companies, and each acquisition brings fresh intangible amortisation.\n\nGrowth is quoted several ways. Total sales grew 14% at constant exchange rates (CER, which removes currency movements); of that, 8% was \"organic\" — i.e. excluding the first 12 months of newly acquired businesses — with the remainder from acquisitions. Encouragingly, organic sales growth accelerated through the half, from 6% in Q1 to 11% in Q2, and orders ran well ahead of sales (book-to-bill of 1.13), lifting the order book 28% year-on-year to £201m. That order visibility underpins the confidence in the second half.\n\nNet debt jumped £42.2m to £122.7m, but this reflects £50m spent on acquisitions (Trival and Fibreactive) plus dividends, not operational strain — cash conversion remains healthy at 81% over the last twelve months. Gearing of 1.6x (rising to a proforma ~1.8x once the pending 3Gmetalworx deal completes) stays within the group's normal range.\n\nOn guidance, this is an upgrade on an upgrade: the company says full-year adjusted earnings will now come in ahead of expectations the Board had already raised recently. The driver is trading momentum — accelerating organic growth, record order intake and margin progression (adjusted operating margin up 0.3ppts to 14.3%, against a medium-term 17% target).",
-      "source_url": "https://uk.advfn.com/stock-market/london/discoverie-DSCV/share-news/discoverIE-Group-plc-FY27-Half-Year-Results/99819358",
-      "related_news_url": "https://news.google.com/search?q=%22discoverIE%20Group%20plc%22",
-      "added_at": "2026-12-02T07:58:07.686775"
-    },
-    {
-      "company": "Hollywood Bowl Group PLC",
-      "ticker": "BOWL",
-      "publish_date": "02 December 2026",
-      "date_iso": "2026-12-02",
-      "time_period": "FY to 30 September 2026",
-      "announcement_type": "Annual results",
-      "period_detail": "FY to 30 September 2026",
-      "type_workings": "Type stated explicitly in the source document. [rns.json record]",
-      "body": "<ul><li>Group revenue up <strong>4.4%</strong> to <strong>£261.6m</strong> (FY25: <strong>£250.7m</strong>); <strong>Stephen Burns</strong> said record-breaking heat tested the business but did not stop revenue and profit growth.</li><li>Statutory profit before tax slipped <strong>(1.2%)</strong> to <strong>£43.8m</strong> (FY25: <strong>£44.3m</strong>); profit after tax down <strong>(5.1%)</strong> to <strong>£32.9m</strong> and basic EPS down <strong>(3.1%)</strong> to <strong>19.7p</strong>.</li><li>Group adjusted EBITDA up <strong>4.0%</strong> to <strong>£71.1m</strong> (FY25: <strong>£68.4m</strong>); group adjusted PBT up <strong>2.9%</strong> to <strong>£50.8m</strong>.</li><li>Exceptional UK heat cut H2 UK like-for-like revenue by <strong>(5.6%)</strong>; management estimates the heat reduced revenue by <strong>£7-8m</strong>, without which group LFL growth would have been around <strong>2%</strong>.</li><li>Strong cash generation: <strong>£49.6m</strong> free cash flow (<strong>69.8%</strong> of adjusted EBITDA) and year-end net cash of <strong>£13.5m</strong>; estate of <strong>95 centres</strong> at year end after <strong>£30.7m</strong> capex.</li><li>Board proposes a final ordinary dividend of <strong>8.94p</strong> per share (total dividend figure truncated in source); Canada revenue up <strong>9.2%</strong> to <strong>£41.8m</strong> with a <strong>35-centre</strong> target by <strong>2032</strong>.</li></ul>",
-      "source_format": "html",
-      "headline": "Hollywood Bowl FY26 revenue rose **4.4%** to **£261.6m** despite record UK summer heat, with adjusted EBITDA up **4.0%** but statutory pre-tax profit down **1.2%**.",
-      "priority": "high",
-      "priority_reason": "Full-year results from a listed leisure operator, a market-moving event.",
-      "figures": [
-        {
-          "metric": "Group revenue",
-          "current": "£261.6m",
-          "prior": "£250.7m",
-          "change": "+4.4%",
-          "basis": "reported",
-          "note": "FY26 vs FY25"
-        },
-        {
-          "metric": "Profit before tax (statutory)",
-          "current": "£43.8m",
-          "prior": "£44.3m",
-          "change": "-1.2%",
-          "basis": "reported",
-          "note": "FY26 vs FY25"
-        },
-        {
-          "metric": "Profit after tax",
-          "current": "£32.9m",
-          "prior": "not stated",
-          "change": "-5.1%",
-          "basis": "reported",
-          "note": "FY26"
-        },
-        {
-          "metric": "Basic EPS",
-          "current": "19.7p",
-          "prior": "not stated",
-          "change": "-3.1%",
-          "basis": "reported",
-          "note": "FY26"
-        },
-        {
-          "metric": "Group adjusted EBITDA",
-          "current": "£71.1m",
-          "prior": "£68.4m",
-          "change": "+4.0%",
-          "basis": "adjusted APM",
-          "note": "FY26 vs FY25"
-        },
-        {
-          "metric": "Group adjusted profit before tax",
-          "current": "£50.8m",
-          "prior": "not stated",
-          "change": "+2.9%",
-          "basis": "adjusted APM",
-          "note": "FY26"
-        },
-        {
-          "metric": "UK revenue",
-          "current": "£219.9m",
-          "prior": "£212.4m",
-          "change": "+3.5%",
-          "basis": "reported",
-          "note": "FY26 vs FY25"
-        },
-        {
-          "metric": "Canada revenue",
-          "current": "£41.8m",
-          "prior": "£38.3m",
-          "change": "+9.2%",
-          "basis": "reported; constant-currency LFL +1.7%",
-          "note": "FY26 vs FY25"
-        },
-        {
-          "metric": "Free cash flow",
-          "current": "£49.6m",
-          "prior": "not stated",
-          "change": "not stated",
-          "basis": "69.8% of group adjusted EBITDA",
-          "note": "FY26"
-        },
-        {
-          "metric": "Net cash",
-          "current": "£13.5m",
-          "prior": "not stated",
-          "change": "not stated",
-          "basis": "year-end",
-          "note": "FY26"
-        },
-        {
-          "metric": "Final ordinary dividend",
-          "current": "8.94p",
-          "prior": "not stated",
-          "change": "not stated",
-          "basis": "per share",
-          "note": "FY26 proposed; total dividend truncated in source"
-        }
-      ],
-      "guidance": {
-        "status": "none",
-        "previous": "",
-        "current": "",
-        "commentary": ""
-      },
-      "explainer": "Hollywood Bowl reports two sets of profit numbers. The statutory figures (profit before tax down 1.2% to £43.8m, EPS down 3.1% to 19.7p) are the audited bottom line. The 'adjusted' figures (adjusted EBITDA up 4.0% to £71.1m, adjusted PBT up 2.9%) strip out items the company treats as one-offs — this year a £3.8m non-cash impairment on two Canadian centres, partly offset by a £1.4m non-cash credit on the UK golf/bowling estate and dilapidations. The gap between the two mainly reflects those non-cash charges rather than a deterioration in trading cash flow.",
-      "source_url": "https://uk.advfn.com/stock-market/london/hollywood-bowl-BOWL/share-news/Hollywood-Bowl-Group-plc-Final-Results-Year-endi/99819357",
-      "related_news_url": "https://news.google.com/search?q=%22Hollywood%20Bowl%20Group%20plc%22",
-      "added_at": "2026-12-02T07:58:07.647534"
-    },
-    {
-      "company": "Softcat plc",
-      "ticker": "SCT",
-      "publish_date": "02 December 2026",
-      "date_iso": "2026-12-02",
-      "time_period": "",
-      "announcement_type": "Acquisition / deal",
-      "period_detail": "",
-      "type_workings": "Type stated explicitly in the source document. [rns.json record]",
-      "body": "<ul><li><strong>Softcat plc</strong> has completed the acquisition of <strong>GDT Topco, L.P.</strong>, a <strong>US-based multi-vendor IT solutions provider</strong>, first announced on <strong>17 September 2026</strong>.</li><li>Deal <strong>significantly accelerates</strong> Softcat's international strategy, combining complementary capabilities and extending reach in the US market, per CEO <strong>Graham Charlton</strong>.</li><li>Under <strong>UK Listing Rule 7.3.3</strong>, Softcat confirms <strong>no material change</strong> to any matter contained in the original acquisition announcement.</li><li>Announcement contains <strong>no new financial terms or figures</strong>; consideration and deal metrics were set out in the 17 September 2026 announcement.</li></ul>",
-      "source_format": "html",
-      "headline": "Softcat has completed its acquisition of US-based multi-vendor IT solutions provider GDT Topco, first announced on 17 September 2026.",
-      "priority": "high",
-      "priority_reason": "Completion of a material US acquisition that accelerates Softcat's international strategy.",
-      "figures": [],
-      "guidance": {
-        "status": "none",
-        "previous": "",
-        "current": "",
-        "commentary": ""
-      },
-      "explainer": "",
-      "source_url": "https://uk.advfn.com/stock-market/london/softcat-SCT/share-news/Softcat-PLC-Completion-of-Acquisition-of-GDT/99816452",
-      "related_news_url": "https://news.google.com/search?q=%22Softcat%20plc%22",
-      "added_at": "2026-12-02T07:56:57.665676"
-    },
-    {
-      "company": "Interactive Brokers Group Inc",
-      "ticker": "IBKR",
-      "publish_date": "02 December 2026",
-      "date_iso": "2026-12-02",
-      "time_period": "November 2026",
-      "announcement_type": "Trading update",
-      "period_detail": "November 2026",
-      "type_workings": "Type stated explicitly in the source document. [rns.json record]",
-      "body": "<ul><li><strong>Interactive Brokers Group</strong> released its <strong>November 2026</strong> Electronic Brokerage monthly performance metrics (DARTs, client balances, execution quality).</li><li>Rolling twelve-month average all-in cost of an <strong>IBKR PRO</strong> client US Reg.-NMS stock trade was <strong>2.3 basis points</strong>.</li><li>The scraped page prints commentary and footnotes only — the <strong>headline metric figures (DARTs, accounts, equity) are not present in the text</strong>, so no numbers can be reported here.</li><li>Routine monthly disclosure for a Nasdaq-listed broker; <strong>no impact</strong> on guidance.</li></ul>",
-      "source_format": "html",
-      "headline": "Interactive Brokers published its November 2026 monthly electronic brokerage metrics, including DARTs and Reg.-NMS execution statistics, but the scraped text carries no actual figures.",
-      "priority": "low",
-      "priority_reason": "Routine monthly brokerage metrics release with no specific figures carried in the scraped text and limited relevance to UK equities.",
-      "figures": [
-        {
-          "metric": "All-in cost of IBKR PRO US Reg.-NMS stock trade",
-          "current": "2.3 basis points",
-          "prior": "not stated",
-          "change": "not stated",
-          "basis": "rolling twelve-month average",
-          "note": "November 2026"
-        }
-      ],
-      "guidance": {
-        "status": "none",
-        "previous": "",
-        "current": "",
-        "commentary": ""
-      },
-      "explainer": "This is Interactive Brokers' standard monthly operating update, in which the broker reports volume and client-activity metrics such as Daily Average Revenue Trades (DARTs), client equity, margin balances and execution-quality statistics. These releases are watched as a near-real-time read on retail and professional trading activity.\n\nThe scraped version of this page contains only the explanatory narrative and footnotes — the actual monthly figures (the data table) have not come through in the text. The one concrete number present is the execution-cost statistic: over the trailing twelve months, IBKR PRO clients paid an average all-in cost of 2.3 basis points on US Reg.-NMS stock trades, a measure of total trading cost versus a benchmark price. No comparative figures or guidance are provided.",
-      "source_url": "https://uk.advfn.com/stock-market/NASDAQ/IBKR/share-news/Interactive-Brokers-Group-Reports-Brokerage-Metric/99816664",
-      "related_news_url": "https://news.google.com/search?q=%22Interactive%20Brokers%20Group%2C%20Inc.%22",
-      "added_at": "2026-12-02T07:56:57.622956"
-    },
-    {
-      "company": "Endeavour Mining plc",
-      "ticker": "EDV",
-      "publish_date": "02 December 2026",
-      "date_iso": "2026-12-02",
-      "time_period": "",
-      "announcement_type": "Exploration / resource update",
-      "period_detail": "",
-      "type_workings": "Type stated explicitly in the source document. [rns.json record]",
-      "body": "<ul><li><strong>Endeavour Mining plc</strong> announces a major discovery at the <strong>Kawsara Main</strong> deposit near the <strong>Sabodala-Massawa</strong> mine in <strong>Senegal</strong>, following a <strong>140,000 metre</strong> drilling programme.</li><li>Maiden Indicated resource of <strong>2.01Moz</strong> grading <strong>1.15g/t Au</strong>, plus an updated Inferred resource of <strong>0.31Moz</strong> grading <strong>1.69g/t Au</strong>.</li><li>The addition lifts M&I resources at Sabodala-Massawa by <strong>39%</strong> and total CIP M&I resources by <strong>60%</strong>, with potential to improve the mine's production profile and life-of-mine outlook.</li><li>Only around a third of the 3km Kawsara trend has been delineated; a further <strong>86,000 metres</strong> of drilling is planned in <strong>2027</strong> targeting the North and South zones, with maiden resources expected in <strong>H2-2027</strong>.</li><li>Kawsara Main reserves are expected to be defined in <strong>H2-2027</strong>, supported by a preliminary feasibility study; the deposit remains subject to technical studies, ESIAs and permits.</li><li>CEO <strong>Ian Cockerill</strong> says the group has discovered <strong>24.4Moz</strong> of M&I resources since 2016 at a sector-leading cost of under <strong>$25/oz</strong>, and remains on track for its <strong>1.5Moz</strong> 2030 production outlook.</li></ul>",
-      "source_format": "html",
-      "headline": "Endeavour reports a major gold discovery at Kawsara Main near its Sabodala-Massawa mine in Senegal, with a maiden 2.0Moz measured and indicated resource.",
-      "priority": "high",
-      "priority_reason": "A major maiden gold resource discovery that lifts Sabodala-Massawa M&I resources by 39% and materially improves the mine's life and production outlook.",
-      "figures": [],
-      "guidance": {
-        "status": "none",
-        "previous": "",
-        "current": "",
-        "commentary": ""
-      },
-      "explainer": "",
-      "source_url": "https://uk.advfn.com/stock-market/london/endeavour-mining-EDV/share-news/Endeavour-Announces-Major-Kawsara-Discovery-at-the/99819293",
-      "related_news_url": "https://news.google.com/search?q=%22Endeavour%20Mining%20plc%22",
-      "added_at": "2026-12-02T07:56:57.583837"
-    },
-    {
-      "company": "Amazon.com Inc",
-      "ticker": "AMZN",
-      "publish_date": "02 December 2026",
-      "date_iso": "2026-12-02",
-      "time_period": "",
-      "announcement_type": "Fundraising / debt issue",
-      "period_detail": "",
-      "type_workings": "Type stated explicitly in the source document. [rns.json record]",
-      "body": "<ul><li><strong>Amazon.com, Inc.</strong> has priced <strong>$13.0bn</strong> of <strong>0.75% Convertible Senior Notes due 2030</strong>, offered to qualified institutional buyers under Rule 144A.</li><li>Notes priced at a conversion premium of approximately <strong>30%</strong> over the <strong>$262.48</strong> closing share price on <strong>1 December 2026</strong>, giving an initial conversion price of about <strong>$341.23</strong> per share.</li><li>Initial purchasers hold an option for up to a further <strong>$2.0bn</strong> of notes; net proceeds expected at about <strong>$12.96bn</strong> (or <strong>$14.95bn</strong> if the option is exercised in full).</li><li>Amazon will spend about <strong>$1,385m</strong> of proceeds on <strong>capped call transactions</strong> to reduce potential dilution, with a cap price of <strong>$524.96</strong> per share (a 100% premium); the remainder is for general corporate purposes including debt repayment, acquisitions and capex.</li><li>Offering and capped call transactions expected to close on <strong>4 December 2026</strong>, subject to customary conditions.</li><li>Notes carry a <strong>0.75%</strong> coupon, pay interest semi-annually from <strong>15 July 2027</strong> and mature <strong>15 January 2030</strong>.</li></ul>",
-      "source_format": "html",
-      "headline": "Amazon has priced $13bn of 0.75% convertible senior notes due 2030 at a ~30% conversion premium, with net proceeds of about $12.96bn.",
-      "priority": "high",
-      "priority_reason": "A $13bn convertible senior note issue is a major capital-raising with potential equity dilution implications.",
-      "figures": [],
-      "guidance": {
-        "status": "none",
-        "previous": "",
-        "current": "",
-        "commentary": ""
-      },
-      "explainer": "",
-      "source_url": "https://uk.advfn.com/stock-market/NASDAQ/AMZN/share-news/Amazon-com-Inc-Announces-Pricing-of-13-Billion/99819123",
-      "related_news_url": "https://news.google.com/search?q=%22Amazon.com%2C%20Inc.%22",
-      "added_at": "2026-12-02T07:56:57.556578"
-    },
-    {
-      "company": "Interactive Brokers Group Inc",
-      "ticker": "IBKR",
-      "publish_date": "01 December 2026",
-      "date_iso": "2026-12-01",
-      "time_period": "November 2026",
-      "announcement_type": "Trading update",
-      "period_detail": "November 2026",
-      "type_workings": "Type stated explicitly in the source document. [rns.json record]",
-      "body": "<ul><li><strong>Interactive Brokers Group</strong> released its <strong>Electronic Brokerage monthly performance metrics for November 2026</strong> — a routine monthly operational disclosure.</li><li>Headline metrics (DARTs, client equity, margin loans, client credits, account numbers) are presented in tables/graphs <strong>not captured</strong> in the scraped text, so figures cannot be reported here.</li><li>Only quantified detail in the text: rolling twelve-month average all-in cost of an <strong>IBKR PRO</strong> US Reg.-NMS stock trade was <strong>2.3 basis points</strong>.</li><li>Full data available at the company's monthly metrics page; no impact on guidance.</li></ul>",
-      "source_format": "html",
-      "headline": "Interactive Brokers published its monthly electronic brokerage performance metrics for November 2026, a routine operational update.",
-      "priority": "low",
-      "priority_reason": "Routine monthly brokerage performance metrics release from a US-listed broker, with no headline figures captured in the scraped text.",
-      "figures": [],
-      "guidance": {
-        "status": "none",
-        "previous": "",
-        "current": "",
-        "commentary": ""
-      },
-      "explainer": "",
-      "source_url": "https://uk.advfn.com/stock-market/NASDAQ/IBKR/share-news/Interactive-Brokers-Group-Reports-Brokerage-Metric/99816664",
-      "related_news_url": "https://news.google.com/search?q=%22Interactive%20Brokers%20Group%2C%20Inc.%22",
-      "added_at": "2026-12-02T07:17:08.719183"
     }
   ]
 }
