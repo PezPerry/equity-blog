@@ -1,5 +1,24 @@
 [
   {
+    "company": "Segro PLC",
+    "ticker": "SGRO",
+    "publish_date": "11 December 2026",
+    "date_iso": "2026-12-11",
+    "time_period": "",
+    "announcement_type": "Announcement",
+    "period_detail": "",
+    "priority": "medium",
+    "source_format": "html",
+    "added_at": "2026-12-11T07:00:08.860+00:00",
+    "announcement_id": "investegate:9920400",
+    "announcement_aliases": [],
+    "summary_status": "pending",
+    "source_published_at": "2026-12-11T07:00:00+00:00",
+    "discovered_at": "2026-12-11T07:00:08.860+00:00",
+    "publication_queued_at": "2026-12-11T07:00:14.871+00:00",
+    "locked": true
+  },
+  {
     "company": "James Halstead PLC",
     "ticker": "JHD",
     "publish_date": "10 December 2026",
@@ -2610,6 +2629,18 @@
     "locked": true
   },
   {
+    "announcement_id": "investegate:9910820",
+    "announcement_aliases": [
+      "investegate:9910820"
+    ],
+    "source_title": "SHELL PLC THIRD QUARTER 2026 EURO AND GBP EQUIVALENT DIVIDEND PAYMENTS",
+    "summary_status": "complete",
+    "source_published_at": "2026-12-07T07:00:00+00:00",
+    "discovered_at": "2026-12-07T20:52:20.412+00:00",
+    "fetched_at": "2026-12-07T20:52:42.145+00:00",
+    "summary_started_at": "2026-12-07T20:56:26.000+00:00",
+    "summary_completed_at": "2026-12-07T20:56:39.192Z",
+    "publication_queued_at": "2026-12-07T20:57:37.008+00:00",
     "company": "Shell PLC",
     "ticker": "SHEL",
     "publish_date": "07 December 2026",
@@ -2617,21 +2648,37 @@
     "time_period": "Q3 2026",
     "announcement_type": "Dividend declaration",
     "period_detail": "Q3 2026",
-    "priority": "low",
+    "type_workings": "Type stated explicitly in the source document. [rns.json record]",
+    "body": "<ul><li><strong>Shell plc</strong> confirmed the GBP and EUR equivalents of its <strong>Q3 2026</strong> interim dividend of <strong>US$0.3906</strong> per ordinary share, originally announced on <strong>29 October 2026</strong>.</li><li>Rates for valid currency elections by <strong>27 November 2026</strong>: <strong>30.07p</strong> or <strong>€0.3605</strong> per share; conversions based on average market rates over <strong>2–4 December 2026</strong>.</li><li>Payable <strong>21 December 2026</strong> to holders on the register at <strong>13 November 2026</strong> — routine currency-conversion notice with <strong>no impact</strong> on trading or guidance.</li></ul>",
     "source_format": "html",
-    "added_at": "2026-12-07T20:52:20.412+00:00",
-    "announcement_id": "investegate:9910820",
-    "announcement_aliases": [
-      "investegate:9910820"
-    ],
-    "summary_status": "complete",
-    "source_published_at": "2026-12-07T07:00:00+00:00",
-    "discovered_at": "2026-12-07T20:52:20.412+00:00",
-    "summary_completed_at": "2026-12-07T20:56:39.192Z",
-    "publication_queued_at": "2026-12-07T20:57:37.008+00:00",
-    "locked": true
+    "headline": "Shell set the sterling and euro equivalents of its already-declared Q3 2026 interim dividend of US$0.3906 per share at 30.07p and €0.3605.",
+    "priority": "low",
+    "priority_reason": "Routine currency-equivalent rates for an already-declared Q3 2026 dividend; no new capital-return decision.",
+    "figures": [],
+    "guidance": {
+      "status": "none",
+      "previous": "",
+      "current": "",
+      "commentary": ""
+    },
+    "explainer": "",
+    "source_url": "https://www.investegate.co.uk/announcement/gnw/shell--shel/shell-plc-third-quarter-2026-euro-and-gbp-equ-/9910820",
+    "related_news_url": "https://news.google.com/search?q=%22Shell%22",
+    "added_at": "2026-12-07T20:52:20.412+00:00"
   },
   {
+    "announcement_id": "investegate:9910833",
+    "announcement_aliases": [
+      "investegate:9910833"
+    ],
+    "source_title": "Publication of 2026 Annual Report",
+    "summary_status": "complete",
+    "source_published_at": "2026-12-07T07:00:00+00:00",
+    "discovered_at": "2026-12-07T20:52:18.821+00:00",
+    "fetched_at": "2026-12-07T20:52:42.125+00:00",
+    "summary_started_at": "2026-12-07T20:56:10.626+00:00",
+    "summary_completed_at": "2026-12-07T20:56:30.941Z",
+    "publication_queued_at": "2026-12-07T20:56:37.736+00:00",
     "company": "Auction Technology Group PLC",
     "ticker": "ATG",
     "publish_date": "07 December 2026",
@@ -2639,21 +2686,37 @@
     "time_period": "FY to 30 September 2026",
     "announcement_type": "Board / management change",
     "period_detail": "FY to 30 September 2026",
-    "priority": "low",
+    "type_workings": "Type stated explicitly in the source document. [rns.json record]",
+    "body": "<ul><li><strong>Auction Technology Group plc</strong> has today published its <strong>2026 Annual Report and Accounts</strong> for the year ended <strong>30 September 2026</strong> and the <strong>Notice of 2027 AGM</strong> — a routine filing following the preliminary results released on <strong>24 November 2026</strong>, with <strong>no impact</strong> on trading or guidance.</li><li>The <strong>2027 AGM</strong> will be held at <strong>1:00pm on Monday 18 January 2027</strong> at the offices of Latham & Watkins (London) LLP, One Leadenhall, London EC3V 1AA.</li><li><strong>Richard Campbell-Breeden</strong>, previously announced on <strong>30 November 2026</strong> as an incoming independent Non-Executive Director (subject to background checks), will stand for election at the AGM; his appointment effective date is not yet set.</li><li>Documents are available on the Company's website and have been submitted to the National Storage Mechanism.</li></ul>",
     "source_format": "html",
-    "added_at": "2026-12-07T20:52:18.821+00:00",
-    "announcement_id": "investegate:9910833",
-    "announcement_aliases": [
-      "investegate:9910833"
-    ],
-    "summary_status": "complete",
-    "source_published_at": "2026-12-07T07:00:00+00:00",
-    "discovered_at": "2026-12-07T20:52:18.821+00:00",
-    "summary_completed_at": "2026-12-07T20:56:30.941Z",
-    "publication_queued_at": "2026-12-07T20:56:37.736+00:00",
-    "locked": true
+    "headline": "ATG publishes its 2026 Annual Report and Accounts and the notice for its 2027 AGM, to be held on 18 January 2027.",
+    "priority": "low",
+    "priority_reason": "Routine publication of the annual report and AGM notice following results already released on 24 November 2026.",
+    "figures": [],
+    "guidance": {
+      "status": "none",
+      "previous": "",
+      "current": "",
+      "commentary": ""
+    },
+    "explainer": "",
+    "source_url": "https://www.investegate.co.uk/announcement/rns/auction-technology-group--atg/publication-of-2026-annual-report/9910833",
+    "related_news_url": "https://news.google.com/search?q=%22Auction%20Technology%20Group%22",
+    "added_at": "2026-12-07T20:52:18.821+00:00"
   },
   {
+    "announcement_id": "investegate:9910810",
+    "announcement_aliases": [
+      "investegate:9910810"
+    ],
+    "source_title": "Transactions in Own Shares",
+    "summary_status": "complete",
+    "source_published_at": "2026-12-07T07:00:00+00:00",
+    "discovered_at": "2026-12-07T20:52:17.581+00:00",
+    "fetched_at": "2026-12-07T20:52:40.131+00:00",
+    "summary_started_at": "2026-12-07T20:56:03.112+00:00",
+    "summary_completed_at": "2026-12-07T20:56:25.796Z",
+    "publication_queued_at": "2026-12-07T20:56:37.620+00:00",
     "company": "Smiths Group",
     "ticker": "SMIN",
     "publish_date": "07 December 2026",
@@ -2661,21 +2724,37 @@
     "time_period": "",
     "announcement_type": "Share buyback transaction",
     "period_detail": "",
-    "priority": "low",
+    "type_workings": "Type stated explicitly in the source document. [rns.json record]",
+    "body": "<ul><li><strong>Smiths Group plc</strong> purchased <strong>1,019,528</strong> of its own ordinary shares from <strong>HSBC Bank plc</strong> on the London Stock Exchange over <strong>30 November to 4 December 2026</strong>.</li><li>Purchases made under the programme first instructed and announced on <strong>22 September 2026</strong>; shares may be cancelled or held in treasury.</li><li>Daily VWAPs ranged from around <strong>2,618 GBp</strong> (30 Nov) up to around <strong>2,785 GBp</strong> (4 Dec) across XLON, BATE, CHIX, AQXE and TRQX venues.</li><li>Routine buyback disclosure with <strong>no impact</strong> on trading or guidance.</li></ul>",
     "source_format": "html",
-    "added_at": "2026-12-07T20:52:17.581+00:00",
-    "announcement_id": "investegate:9910810",
-    "announcement_aliases": [
-      "investegate:9910810"
-    ],
-    "summary_status": "complete",
-    "source_published_at": "2026-12-07T07:00:00+00:00",
-    "discovered_at": "2026-12-07T20:52:17.581+00:00",
-    "summary_completed_at": "2026-12-07T20:56:25.796Z",
-    "publication_queued_at": "2026-12-07T20:56:37.620+00:00",
-    "locked": true
+    "headline": "Smiths Group bought back 1,019,528 ordinary shares on 30 November to 4 December 2026 under its existing buyback programme.",
+    "priority": "low",
+    "priority_reason": "Routine daily share buyback transaction under an existing programme, with no impact on trading or guidance.",
+    "figures": [],
+    "guidance": {
+      "status": "none",
+      "previous": "",
+      "current": "",
+      "commentary": ""
+    },
+    "explainer": "",
+    "source_url": "https://www.investegate.co.uk/announcement/rns/smiths-group--smin/transactions-in-own-shares/9910810",
+    "related_news_url": "https://news.google.com/search?q=%22Smiths%20Group%22",
+    "added_at": "2026-12-07T20:52:17.581+00:00"
   },
   {
+    "announcement_id": "investegate:9910869",
+    "announcement_aliases": [
+      "investegate:9910869"
+    ],
+    "source_title": "Annual Financial Report & Notice of AGM",
+    "summary_status": "complete",
+    "source_published_at": "2026-12-07T07:00:00+00:00",
+    "discovered_at": "2026-12-07T20:52:17.554+00:00",
+    "fetched_at": "2026-12-07T20:52:39.908+00:00",
+    "summary_started_at": "2026-12-07T20:55:33.777+00:00",
+    "summary_completed_at": "2026-12-07T20:56:05.550Z",
+    "publication_queued_at": "2026-12-07T20:56:37.864+00:00",
     "company": "Diploma",
     "ticker": "DPLM",
     "publish_date": "07 December 2026",
@@ -2683,21 +2762,37 @@
     "time_period": "FY to 30 September 2026",
     "announcement_type": "Annual report publication / Notice of AGM",
     "period_detail": "FY to 30 September 2026",
-    "priority": "low",
+    "type_workings": "Type stated explicitly in the source document. [rns.json record]",
+    "body": "<ul><li><strong>Diploma PLC</strong> has published its <strong>Annual Report and Accounts</strong> for the year ended <strong>30 September 2026</strong>, now available on the company website.</li><li>The <strong>2027 AGM</strong> will be held at <strong>9.00am on Wednesday 13 January 2027</strong> at The Charterhouse, Charterhouse Square, London EC1M 6AN.</li><li>Routine administrative filing — the annual report, AGM notice, proxy form and marked-up Performance Share Plan rules have been submitted to the National Storage Mechanism; <strong>no new figures or guidance</strong> are disclosed.</li></ul>",
     "source_format": "html",
-    "added_at": "2026-12-07T20:52:17.554+00:00",
-    "announcement_id": "investegate:9910869",
-    "announcement_aliases": [
-      "investegate:9910869"
-    ],
-    "summary_status": "complete",
-    "source_published_at": "2026-12-07T07:00:00+00:00",
-    "discovered_at": "2026-12-07T20:52:17.554+00:00",
-    "summary_completed_at": "2026-12-07T20:56:05.550Z",
-    "publication_queued_at": "2026-12-07T20:56:37.864+00:00",
-    "locked": true
+    "headline": "Diploma has published its Annual Report and Accounts for the year ended **30 September 2026** and the notice for its **13 January 2027** AGM.",
+    "priority": "low",
+    "priority_reason": "Routine publication of the annual report and AGM notice with no new financial figures disclosed.",
+    "figures": [],
+    "guidance": {
+      "status": "none",
+      "previous": "",
+      "current": "",
+      "commentary": ""
+    },
+    "explainer": "",
+    "source_url": "https://www.investegate.co.uk/announcement/rns/diploma--dplm/annual-financial-report-notice-of-agm/9910869",
+    "related_news_url": "https://news.google.com/search?q=%22Diploma%22",
+    "added_at": "2026-12-07T20:52:17.554+00:00"
   },
   {
+    "announcement_id": "investegate:9910875",
+    "announcement_aliases": [
+      "investegate:9910875"
+    ],
+    "source_title": "Transactions in Own Shares",
+    "summary_status": "complete",
+    "source_published_at": "2026-12-07T07:00:00+00:00",
+    "discovered_at": "2026-12-07T20:52:17.529+00:00",
+    "fetched_at": "2026-12-07T20:52:40.121+00:00",
+    "summary_started_at": "2026-12-07T20:56:07.923+00:00",
+    "summary_completed_at": "2026-12-07T20:56:31.273Z",
+    "publication_queued_at": "2026-12-07T20:56:38.069+00:00",
     "company": "Haleon",
     "ticker": "HLN",
     "publish_date": "07 December 2026",
@@ -2705,21 +2800,37 @@
     "time_period": "",
     "announcement_type": "Share buyback",
     "period_detail": "",
-    "priority": "low",
+    "type_workings": "Rule 'capital returns': opening bullets announce a share buyback [rns.json record]",
+    "body": "<ul><li><strong>Haleon plc</strong> purchased <strong>6,979,792</strong> ordinary shares to be held in treasury under the buyback programme announced on <strong>29 October 2026</strong>.</li><li>Daily purchases on the LSE: <strong>2,323,817</strong> on <strong>30 Nov</strong> (VWAP <strong>357.38p</strong>), <strong>2,227,439</strong> on <strong>1 Dec</strong> (VWAP <strong>356.75p</strong>), <strong>1,431,762</strong> on <strong>2 Dec</strong> (VWAP <strong>358.68p</strong>) and <strong>996,774</strong> on <strong>3 Dec</strong> (VWAP <strong>362.50p</strong>); no purchases on 4 Dec.</li><li>Following settlement, registered capital stands at <strong>8,808,341,409</strong> shares, of which <strong>64,554,780</strong> are held in treasury, leaving <strong>8,743,786,629</strong> shares with voting rights.</li><li>Routine buyback disclosure with <strong>no impact</strong> on trading or guidance.</li></ul>",
     "source_format": "html",
-    "added_at": "2026-12-07T20:52:17.529+00:00",
-    "announcement_id": "investegate:9910875",
-    "announcement_aliases": [
-      "investegate:9910875"
-    ],
-    "summary_status": "complete",
-    "source_published_at": "2026-12-07T07:00:00+00:00",
-    "discovered_at": "2026-12-07T20:52:17.529+00:00",
-    "summary_completed_at": "2026-12-07T20:56:31.273Z",
-    "publication_queued_at": "2026-12-07T20:56:38.069+00:00",
-    "locked": true
+    "headline": "Haleon bought back 6,979,792 ordinary shares between 30 November and 3 December 2026 under its existing buyback programme.",
+    "priority": "low",
+    "priority_reason": "Routine daily share buyback disclosure under an existing programme, with no impact on trading or guidance.",
+    "figures": [],
+    "guidance": {
+      "status": "none",
+      "previous": "",
+      "current": "",
+      "commentary": ""
+    },
+    "explainer": "",
+    "source_url": "https://www.investegate.co.uk/announcement/rns/haleon--hln/transactions-in-own-shares/9910875",
+    "related_news_url": "https://news.google.com/search?q=%22Haleon%22",
+    "added_at": "2026-12-07T20:52:17.529+00:00"
   },
   {
+    "announcement_id": "investegate:9910939",
+    "announcement_aliases": [
+      "investegate:9910939"
+    ],
+    "source_title": "Appointment of Joint Corporate Broker",
+    "summary_status": "complete",
+    "source_published_at": "2026-12-07T07:00:00+00:00",
+    "discovered_at": "2026-12-07T20:52:15.129+00:00",
+    "fetched_at": "2026-12-07T20:52:35.787+00:00",
+    "summary_started_at": "2026-12-07T20:55:31.031+00:00",
+    "summary_completed_at": "2026-12-07T20:56:00.842Z",
+    "publication_queued_at": "2026-12-07T20:56:38.308+00:00",
     "company": "Playtech PLC",
     "ticker": "PTEC",
     "publish_date": "07 December 2026",
@@ -2727,21 +2838,37 @@
     "time_period": "",
     "announcement_type": "Board / management change",
     "period_detail": "",
-    "priority": "low",
+    "type_workings": "Type stated explicitly in the source document. [rns.json record]",
+    "body": "<ul><li><strong>Playtech plc</strong> (LSE: PTEC) has appointed <strong>Citi</strong> as a <strong>Joint Corporate Broker</strong>.</li><li>Citi joins <strong>Peel Hunt LLP</strong>, which continues as the Company's other Joint Corporate Broker.</li><li>Routine adviser appointment with <strong>no impact</strong> on trading or guidance.</li></ul>",
     "source_format": "html",
-    "added_at": "2026-12-07T20:52:15.129+00:00",
-    "announcement_id": "investegate:9910939",
-    "announcement_aliases": [
-      "investegate:9910939"
-    ],
-    "summary_status": "complete",
-    "source_published_at": "2026-12-07T07:00:00+00:00",
-    "discovered_at": "2026-12-07T20:52:15.129+00:00",
-    "summary_completed_at": "2026-12-07T20:56:00.842Z",
-    "publication_queued_at": "2026-12-07T20:56:38.308+00:00",
-    "locked": true
+    "headline": "Playtech has appointed Citi as Joint Corporate Broker, working alongside existing broker Peel Hunt.",
+    "priority": "low",
+    "priority_reason": "Routine appointment of a corporate broker with no impact on trading or guidance.",
+    "figures": [],
+    "guidance": {
+      "status": "none",
+      "previous": "",
+      "current": "",
+      "commentary": ""
+    },
+    "explainer": "",
+    "source_url": "https://www.investegate.co.uk/announcement/rns/playtech--ptec/appointment-of-joint-corporate-broker/9910939",
+    "related_news_url": "https://news.google.com/search?q=%22Playtech%22",
+    "added_at": "2026-12-07T20:52:15.129+00:00"
   },
   {
+    "announcement_id": "investegate:9910900",
+    "announcement_aliases": [
+      "investegate:9910900"
+    ],
+    "source_title": "Acquisition of Openway Food Group",
+    "summary_status": "complete",
+    "source_published_at": "2026-12-07T07:00:00+00:00",
+    "discovered_at": "2026-12-07T20:52:15.108+00:00",
+    "fetched_at": "2026-12-07T20:52:17.483+00:00",
+    "summary_started_at": "2026-12-07T20:52:39.720+00:00",
+    "summary_completed_at": "2026-12-07T20:53:01.088Z",
+    "publication_queued_at": "2026-12-07T20:53:56.404+00:00",
     "company": "Premier Foods PLC",
     "ticker": "PFD",
     "publish_date": "07 December 2026",
@@ -2749,21 +2876,37 @@
     "time_period": "",
     "announcement_type": "Acquisition / deal",
     "period_detail": "",
-    "priority": "high",
+    "type_workings": "Type stated explicitly in the source document. [rns.json record]",
+    "body": "<ul><li><strong>Premier Foods plc</strong> has agreed to acquire <strong>Openway Food Group Pty Ltd</strong>, an Australian better-for-you food company, for an enterprise value of <strong>AUS$165m (c.£84m)</strong> on a cash and debt free basis, implying a <strong>10.0x EV/EBITDA</strong> multiple.</li><li>Openway owns brands <strong>Table of Plenty</strong> and <strong>Red Tractor</strong> across rice cakes, kefir, oats, granola and superfoods, with annual revenue of <strong>c.£56m</strong> and a double-digit % five-year CAGR.</li><li>Deal <strong>doubles</strong> the Group's international business and significantly expands <strong>Australia</strong>, its largest overseas market; a <strong>Melbourne</strong> manufacturing site (c.160 staff) is included.</li><li>Further consideration is payable contingent on performance to <strong>31 December 2027</strong>; the deal is expected to be <strong>adjusted EPS accretive</strong> in the first full year of ownership.</li><li>Consideration funded from existing cash and committed facilities; <strong>net debt/EBITDA</strong> expected to be <strong>below 1.0x</strong> at year-end following the transaction.</li><li>Completion expected on <strong>8 December 2026</strong>, with no further post-completion conditions; fourth acquisition after <strong>The Spice Tailor, FUEL10K and Merchant Gourmet</strong>.</li></ul>",
     "source_format": "html",
-    "added_at": "2026-12-07T20:52:15.108+00:00",
-    "announcement_id": "investegate:9910900",
-    "announcement_aliases": [
-      "investegate:9910900"
-    ],
-    "summary_status": "complete",
-    "source_published_at": "2026-12-07T07:00:00+00:00",
-    "discovered_at": "2026-12-07T20:52:15.108+00:00",
-    "summary_completed_at": "2026-12-07T20:53:01.088Z",
-    "publication_queued_at": "2026-12-07T20:53:56.404+00:00",
-    "locked": true
+    "headline": "Premier Foods agrees to acquire Australian better-for-you food business Openway Food Group for AUS$165m (c.£84m) on a cash and debt free basis.",
+    "priority": "high",
+    "priority_reason": "M&A: Premier Foods has agreed to acquire a branded business for c.£84m, its fourth bolt-on acquisition.",
+    "figures": [],
+    "guidance": {
+      "status": "none",
+      "previous": "",
+      "current": "",
+      "commentary": ""
+    },
+    "explainer": "",
+    "source_url": "https://www.investegate.co.uk/announcement/rns/premier-foods--pfd/acquisition-of-openway-food-group/9910900",
+    "related_news_url": "https://news.google.com/search?q=%22Premier%20Foods%22",
+    "added_at": "2026-12-07T20:52:15.108+00:00"
   },
   {
+    "announcement_id": "investegate:9911706",
+    "announcement_aliases": [
+      "investegate:9911706"
+    ],
+    "source_title": "Suspension - Tribal Group plc",
+    "summary_status": "complete",
+    "source_published_at": "2026-12-07T07:30:00+00:00",
+    "discovered_at": "2026-12-07T20:52:13.081+00:00",
+    "fetched_at": "2026-12-07T20:52:17.505+00:00",
+    "summary_started_at": "2026-12-07T20:52:39.698+00:00",
+    "summary_completed_at": "2026-12-07T20:52:57.549Z",
+    "publication_queued_at": "2026-12-07T20:53:58.139+00:00",
     "company": "Tribal Group PLC",
     "ticker": "TRB",
     "publish_date": "07 December 2026",
@@ -2771,21 +2914,34 @@
     "time_period": "",
     "announcement_type": "Suspension of trading",
     "period_detail": "",
-    "priority": "high",
+    "type_workings": "Type stated explicitly in the source document. [rns.json record]",
+    "body": "<ul><li>Trading in <strong>Tribal Group plc</strong> ordinary shares temporarily suspended on <strong>AIM</strong> from <strong>07/12/2026 7:30am</strong>, at the company's own request, pending an announcement.</li><li>Securities affected: <strong>ordinary shares of 5p each, fully paid</strong> (GB0030181522).</li><li>No reason for the suspension is given; a further announcement is awaited. Queries directed to the company's nominated adviser (<strong>+44 (0) 20 7597 5970</strong>).</li><li>A requested suspension pending an announcement often precedes a material development (e.g. results delay, corporate action or regulatory matter) — watch for the follow-up RNS.</li></ul>",
     "source_format": "html",
-    "added_at": "2026-12-07T20:52:13.081+00:00",
-    "announcement_id": "investegate:9911706",
-    "announcement_aliases": [
-      "investegate:9911706"
-    ],
-    "summary_status": "complete",
-    "source_published_at": "2026-12-07T07:30:00+00:00",
-    "discovered_at": "2026-12-07T20:52:13.081+00:00",
-    "summary_completed_at": "2026-12-07T20:52:57.549Z",
-    "publication_queued_at": "2026-12-07T20:53:58.139+00:00",
-    "locked": true
+    "headline": "Tribal Group shares temporarily suspended from trading on AIM from 7:30am on 7 December 2026, at the company's request, pending an announcement.",
+    "priority": "high",
+    "priority_reason": "Trading in the company's shares has been suspended on AIM pending an announcement, which materially affects the ability to deal.",
+    "figures": [],
+    "guidance": {
+      "status": "none",
+      "previous": "",
+      "current": "",
+      "commentary": ""
+    },
+    "explainer": "",
+    "source_url": "https://www.investegate.co.uk/index.php/announcement/rns/tribal-group--trb/suspension-tribal-group-plc/9911706",
+    "related_news_url": "https://news.google.com/search?q=%22Tribal%20Group%22",
+    "added_at": "2026-12-07T20:52:13.081+00:00"
   },
   {
+    "announcement_id": "investegate:9911718",
+    "announcement_aliases": [],
+    "source_title": "Disclosure Table",
+    "summary_status": "review_required",
+    "source_timestamp_precision": "minute",
+    "source_published_at": "2026-12-07T07:45:00+00:00",
+    "discovered_at": "2026-12-07T20:52:12.927+00:00",
+    "fetched_at": "2026-12-07T20:52:33.867+00:00",
+    "publication_queued_at": "2026-12-07T21:00:29.056+00:00",
     "company": "Spire Healthcare Group",
     "ticker": "SPI",
     "publish_date": "07 December 2026",
@@ -2793,18 +2949,31 @@
     "time_period": "",
     "announcement_type": "Announcement",
     "period_detail": "",
-    "priority": "medium",
+    "type_workings": "Type stated explicitly in the source document. [rns.json record]",
+    "body": "<ul></ul>",
     "source_format": "html",
-    "added_at": "2026-12-07T20:52:12.927+00:00",
-    "announcement_id": "investegate:9911718",
-    "announcement_aliases": [],
-    "summary_status": "review_required",
-    "source_published_at": "2026-12-07T07:45:00+00:00",
-    "discovered_at": "2026-12-07T20:52:12.927+00:00",
-    "publication_queued_at": "2026-12-07T21:00:29.056+00:00",
-    "locked": true
+    "headline": "Disclosure Table",
+    "priority": "medium",
+    "priority_reason": "",
+    "figures": [],
+    "guidance": {
+      "status": "none"
+    },
+    "explainer": "",
+    "source_url": "https://www.investegate.co.uk/index.php/announcement/rns/spire-healthcare-group--spi/disclosure-table/9911718",
+    "related_news_url": "",
+    "added_at": "2026-12-07T20:52:12.927+00:00"
   },
   {
+    "announcement_id": "investegate:9911724",
+    "announcement_aliases": [],
+    "source_title": "Rule 38.5_A - DCC Energy plc",
+    "summary_status": "review_required",
+    "source_timestamp_precision": "minute",
+    "source_published_at": "2026-12-07T07:53:00+00:00",
+    "discovered_at": "2026-12-07T20:52:12.869+00:00",
+    "fetched_at": "2026-12-07T20:52:31.624+00:00",
+    "publication_queued_at": "2026-12-07T21:00:29.300+00:00",
     "company": "DCC Energy PLC",
     "ticker": "DCC",
     "publish_date": "07 December 2026",
@@ -2812,18 +2981,34 @@
     "time_period": "",
     "announcement_type": "Announcement",
     "period_detail": "",
-    "priority": "medium",
+    "type_workings": "Type stated explicitly in the source document. [rns.json record]",
+    "body": "<ul></ul>",
     "source_format": "html",
-    "added_at": "2026-12-07T20:52:12.869+00:00",
-    "announcement_id": "investegate:9911724",
-    "announcement_aliases": [],
-    "summary_status": "review_required",
-    "source_published_at": "2026-12-07T07:53:00+00:00",
-    "discovered_at": "2026-12-07T20:52:12.869+00:00",
-    "publication_queued_at": "2026-12-07T21:00:29.300+00:00",
-    "locked": true
+    "headline": "Rule 38.5_A - DCC Energy plc",
+    "priority": "medium",
+    "priority_reason": "",
+    "figures": [],
+    "guidance": {
+      "status": "none"
+    },
+    "explainer": "",
+    "source_url": "https://www.investegate.co.uk/index.php/announcement/rns/dcc-energy-plc--dcc/rule-38-5_a-dcc-energy-plc/9911724",
+    "related_news_url": "",
+    "added_at": "2026-12-07T20:52:12.869+00:00"
   },
   {
+    "announcement_id": "investegate:9911920",
+    "announcement_aliases": [
+      "investegate:9911920"
+    ],
+    "source_title": "Director Declaration",
+    "summary_status": "complete",
+    "source_published_at": "2026-12-07T09:15:00+00:00",
+    "discovered_at": "2026-12-07T20:52:12.778+00:00",
+    "fetched_at": "2026-12-07T20:52:31.413+00:00",
+    "summary_started_at": "2026-12-07T20:55:06.425+00:00",
+    "summary_completed_at": "2026-12-07T20:55:31.325Z",
+    "publication_queued_at": "2026-12-07T20:55:38.695+00:00",
     "company": "Centrica",
     "ticker": "CNA",
     "publish_date": "07 December 2026",
@@ -2831,21 +3016,34 @@
     "time_period": "",
     "announcement_type": "Board / management change",
     "period_detail": "",
-    "priority": "low",
+    "type_workings": "Type stated explicitly in the source document. [rns.json record]",
+    "body": "<ul><li><strong>Jo Harlow</strong>, Senior Independent Director and Non-Executive Director of <strong>Centrica plc</strong>, has been appointed to the board of <strong>DS Smith plc</strong> as a Non-Executive Director and Senior Independent Director.</li><li>DS Smith shares commenced trading on the London Stock Exchange on <strong>7 December 2026</strong>; Harlow was appointed to its board on <strong>26 November 2026</strong>.</li><li>Routine disclosure made under <strong>UK Listing Rule 6.4.9R(2)</strong> — <strong>no impact</strong> on Centrica's trading or guidance.</li></ul>",
     "source_format": "html",
-    "added_at": "2026-12-07T20:52:12.778+00:00",
-    "announcement_id": "investegate:9911920",
-    "announcement_aliases": [
-      "investegate:9911920"
-    ],
-    "summary_status": "complete",
-    "source_published_at": "2026-12-07T09:15:00+00:00",
-    "discovered_at": "2026-12-07T20:52:12.778+00:00",
-    "summary_completed_at": "2026-12-07T20:55:31.325Z",
-    "publication_queued_at": "2026-12-07T20:55:38.695+00:00",
-    "locked": true
+    "headline": "Centrica notes Senior Independent Director Jo Harlow has joined the board of newly-listed DS Smith plc as a Non-Executive and Senior Independent Director.",
+    "priority": "low",
+    "priority_reason": "Routine Listing Rule 6.4.9 external-directorship disclosure with no impact on trading or guidance.",
+    "figures": [],
+    "guidance": {
+      "status": "none",
+      "previous": "",
+      "current": "",
+      "commentary": ""
+    },
+    "explainer": "",
+    "source_url": "https://www.investegate.co.uk/index.php/announcement/rns/centrica--cna/director-declaration/9911920",
+    "related_news_url": "https://news.google.com/search?q=%22Centrica%22",
+    "added_at": "2026-12-07T20:52:12.778+00:00"
   },
   {
+    "announcement_id": "investegate:9912018",
+    "announcement_aliases": [],
+    "source_title": "IrishForm38.5BIRISHRESIDENTIALPROPERTIESREITPLC",
+    "summary_status": "review_required",
+    "source_timestamp_precision": "minute",
+    "source_published_at": "2026-12-07T09:31:00+00:00",
+    "discovered_at": "2026-12-07T20:52:12.730+00:00",
+    "fetched_at": "2026-12-07T20:52:31.184+00:00",
+    "publication_queued_at": "2026-12-07T21:00:29.404+00:00",
     "company": "Barclays PLC",
     "ticker": "BARC",
     "publish_date": "07 December 2026",
@@ -2853,18 +3051,34 @@
     "time_period": "",
     "announcement_type": "Announcement",
     "period_detail": "",
-    "priority": "medium",
+    "type_workings": "Type stated explicitly in the source document. [rns.json record]",
+    "body": "<ul></ul>",
     "source_format": "html",
-    "added_at": "2026-12-07T20:52:12.730+00:00",
-    "announcement_id": "investegate:9912018",
-    "announcement_aliases": [],
-    "summary_status": "review_required",
-    "source_published_at": "2026-12-07T09:31:00+00:00",
-    "discovered_at": "2026-12-07T20:52:12.730+00:00",
-    "publication_queued_at": "2026-12-07T21:00:29.404+00:00",
-    "locked": true
+    "headline": "IrishForm38.5BIRISHRESIDENTIALPROPERTIESREITPLC",
+    "priority": "medium",
+    "priority_reason": "",
+    "figures": [],
+    "guidance": {
+      "status": "none"
+    },
+    "explainer": "",
+    "source_url": "https://www.investegate.co.uk/index.php/announcement/rns/barclays--barc/irishform38-5birishresidentialpropertiesreitplc/9912018",
+    "related_news_url": "",
+    "added_at": "2026-12-07T20:52:12.730+00:00"
   },
   {
+    "announcement_id": "investegate:9912132",
+    "announcement_aliases": [
+      "investegate:9912132"
+    ],
+    "source_title": "Director Declaration",
+    "summary_status": "complete",
+    "source_published_at": "2026-12-07T10:00:00+00:00",
+    "discovered_at": "2026-12-07T20:52:11.331+00:00",
+    "fetched_at": "2026-12-07T20:52:28.643+00:00",
+    "summary_started_at": "2026-12-07T20:54:56.151+00:00",
+    "summary_completed_at": "2026-12-07T20:55:10.190Z",
+    "publication_queued_at": "2026-12-07T20:55:38.795+00:00",
     "company": "Sainsbury (J) PLC",
     "ticker": "SBRY",
     "publish_date": "07 December 2026",
@@ -2872,21 +3086,37 @@
     "time_period": "",
     "announcement_type": "Board / management change",
     "period_detail": "",
-    "priority": "low",
+    "type_workings": "Type stated explicitly in the source document. [rns.json record]",
+    "body": "<ul><li><strong>Jo Harlow</strong>, a Non-Executive Director of <strong>J Sainsbury plc</strong>, was appointed to the board of <strong>DS Smith plc</strong> on <strong>26 November 2026</strong> as <strong>Senior Independent Director</strong>.</li><li>She will sit on DS Smith's <strong>Remuneration, Nomination and Audit & Risk Committees</strong>; DS Smith was admitted to the Main Market of the London Stock Exchange on <strong>7 December 2026</strong>.</li><li>Routine Listing Rule 6.4.9(2)R external-directorship disclosure with <strong>no impact</strong> on Sainsbury's trading or guidance.</li></ul>",
     "source_format": "html",
-    "added_at": "2026-12-07T20:52:11.331+00:00",
-    "announcement_id": "investegate:9912132",
-    "announcement_aliases": [
-      "investegate:9912132"
-    ],
-    "summary_status": "complete",
-    "source_published_at": "2026-12-07T10:00:00+00:00",
-    "discovered_at": "2026-12-07T20:52:11.331+00:00",
-    "summary_completed_at": "2026-12-07T20:55:10.190Z",
-    "publication_queued_at": "2026-12-07T20:55:38.795+00:00",
-    "locked": true
+    "headline": "Sainsbury's non-executive director Jo Harlow has joined the board of newly-listed DS Smith plc as Senior Independent Director.",
+    "priority": "low",
+    "priority_reason": "Routine Listing Rule 6.4.9 disclosure of an external directorship, with no impact on trading or guidance.",
+    "figures": [],
+    "guidance": {
+      "status": "none",
+      "previous": "",
+      "current": "",
+      "commentary": ""
+    },
+    "explainer": "",
+    "source_url": "https://www.investegate.co.uk/index.php/announcement/rns/sainsbury-j---sbry/director-declaration/9912132",
+    "related_news_url": "https://news.google.com/search?q=%22Sainsbury%20(J)%22",
+    "added_at": "2026-12-07T20:52:11.331+00:00"
   },
   {
+    "announcement_id": "investegate:9912308",
+    "announcement_aliases": [
+      "investegate:9912308"
+    ],
+    "source_title": "Gearing Announcement",
+    "summary_status": "complete",
+    "source_published_at": "2026-12-07T10:59:00+00:00",
+    "discovered_at": "2026-12-07T20:52:11.074+00:00",
+    "fetched_at": "2026-12-07T20:52:28.509+00:00",
+    "summary_started_at": "2026-12-07T20:56:44.053+00:00",
+    "summary_completed_at": "2026-12-07T20:56:58.450Z",
+    "publication_queued_at": "2026-12-07T20:57:37.243+00:00",
     "company": "Jpmorgan European Growth & Income",
     "ticker": "JEGI",
     "publish_date": "07 December 2026",
@@ -2894,21 +3124,34 @@
     "time_period": "",
     "announcement_type": "Corporate update",
     "period_detail": "",
-    "priority": "low",
+    "type_workings": "Rule 'fallback': no specific pattern matched; generic corporate announcement [rns.json record]",
+    "body": "<ul><li><strong>JPMorgan European Growth & Income plc</strong> reported an indicative gearing ratio of <strong>5.3%</strong> as of <strong>4 December 2026</strong>.</li><li>Routine periodic disclosure with <strong>no impact</strong> on trading or guidance.</li></ul>",
     "source_format": "html",
-    "added_at": "2026-12-07T20:52:11.074+00:00",
-    "announcement_id": "investegate:9912308",
-    "announcement_aliases": [
-      "investegate:9912308"
-    ],
-    "summary_status": "complete",
-    "source_published_at": "2026-12-07T10:59:00+00:00",
-    "discovered_at": "2026-12-07T20:52:11.074+00:00",
-    "summary_completed_at": "2026-12-07T20:56:58.450Z",
-    "publication_queued_at": "2026-12-07T20:57:37.243+00:00",
-    "locked": true
+    "headline": "JPMorgan European Growth & Income reports an indicative gearing ratio of 5.3% as at 4 December 2026.",
+    "priority": "low",
+    "priority_reason": "Routine indicative gearing disclosure by an investment trust with no trading or guidance impact.",
+    "figures": [],
+    "guidance": {
+      "status": "none",
+      "previous": "",
+      "current": "",
+      "commentary": ""
+    },
+    "explainer": "",
+    "source_url": "https://www.investegate.co.uk/index.php/announcement/rns/jpmorgan-european-growth-income--jegi/gearing-announcement/9912308",
+    "related_news_url": "https://news.google.com/search?q=%22Jpmorgan%20European%20Growth%20%26%20Income%22",
+    "added_at": "2026-12-07T20:52:11.074+00:00"
   },
   {
+    "announcement_id": "investegate:9912365",
+    "announcement_aliases": [],
+    "source_title": "Standard form for notification of major holdings",
+    "summary_status": "review_required",
+    "source_timestamp_precision": "minute",
+    "source_published_at": "2026-12-07T11:15:00+00:00",
+    "discovered_at": "2026-12-07T20:52:08.794+00:00",
+    "fetched_at": "2026-12-07T20:52:26.613+00:00",
+    "publication_queued_at": "2026-12-07T21:00:29.495+00:00",
     "company": "Vertu Motors PLC",
     "ticker": "VTU",
     "publish_date": "07 December 2026",
@@ -2916,18 +3159,34 @@
     "time_period": "",
     "announcement_type": "Announcement",
     "period_detail": "",
-    "priority": "medium",
+    "type_workings": "Type stated explicitly in the source document. [rns.json record]",
+    "body": "<ul></ul>",
     "source_format": "html",
-    "added_at": "2026-12-07T20:52:08.794+00:00",
-    "announcement_id": "investegate:9912365",
-    "announcement_aliases": [],
-    "summary_status": "review_required",
-    "source_published_at": "2026-12-07T11:15:00+00:00",
-    "discovered_at": "2026-12-07T20:52:08.794+00:00",
-    "publication_queued_at": "2026-12-07T21:00:29.495+00:00",
-    "locked": true
+    "headline": "Standard form for notification of major holdings",
+    "priority": "medium",
+    "priority_reason": "",
+    "figures": [],
+    "guidance": {
+      "status": "none"
+    },
+    "explainer": "",
+    "source_url": "https://www.investegate.co.uk/index.php/announcement/rns/vertu-motors--vtu/standard-form-for-notification-of-major-holdings/9912365",
+    "related_news_url": "",
+    "added_at": "2026-12-07T20:52:08.794+00:00"
   },
   {
+    "announcement_id": "investegate:9912457",
+    "announcement_aliases": [
+      "investegate:9912457"
+    ],
+    "source_title": "Result of General Meeting",
+    "summary_status": "complete",
+    "source_published_at": "2026-12-07T11:52:00+00:00",
+    "discovered_at": "2026-12-07T20:52:08.310+00:00",
+    "fetched_at": "2026-12-07T20:52:25.409+00:00",
+    "summary_started_at": "2026-12-07T20:54:12.594+00:00",
+    "summary_completed_at": "2026-12-07T20:54:59.538Z",
+    "publication_queued_at": "2026-12-07T20:55:39.021+00:00",
     "company": "Tribal Group PLC",
     "ticker": "TRB",
     "publish_date": "07 December 2026",
@@ -2935,21 +3194,34 @@
     "time_period": "",
     "announcement_type": "Board / management change",
     "period_detail": "",
-    "priority": "high",
+    "type_workings": "Type stated explicitly in the source document. [rns.json record]",
+    "body": "<ul><li>At today's General Meeting all three special resolutions passed by poll, each with <strong>99.99%</strong> or <strong>100.00%</strong> of votes in favour.</li><li>Resolution 3 places <strong>Tribal Group plc</strong> into <strong>members' voluntary liquidation</strong>, with <strong>Steven Sherry</strong> and <strong>Emma Cray</strong> of <strong>PricewaterhouseCoopers LLP</strong> appointed joint liquidators.</li><li>Cancellation of admission to trading on <strong>AIM</strong> was approved and is expected to take effect at <strong>7.00 a.m. on 22 December 2026</strong>; shares were suspended from trading at <strong>7.30 a.m. today, 7 December 2026</strong>.</li><li>Liquidators expect to make an initial cash distribution — the vast majority of cash available for return — <strong>on or around 21 December 2026</strong>; record date is <strong>6.00 p.m. on 7 December 2026</strong>.</li><li>Distribution amount and timing to be set by the liquidators after provision for liabilities and the costs of liquidation; amount not stated.</li></ul>",
     "source_format": "html",
-    "added_at": "2026-12-07T20:52:08.310+00:00",
-    "announcement_id": "investegate:9912457",
-    "announcement_aliases": [
-      "investegate:9912457"
-    ],
-    "summary_status": "complete",
-    "source_published_at": "2026-12-07T11:52:00+00:00",
-    "discovered_at": "2026-12-07T20:52:08.310+00:00",
-    "summary_completed_at": "2026-12-07T20:54:59.538Z",
-    "publication_queued_at": "2026-12-07T20:55:39.021+00:00",
-    "locked": true
+    "headline": "Tribal shareholders overwhelmingly approved AIM delisting and members' voluntary liquidation, with shares suspended today and an initial cash distribution due around 21 December 2026.",
+    "priority": "high",
+    "priority_reason": "Shareholders approved cancellation of AIM listing and a members' voluntary liquidation, with cash to be returned to holders — a terminal corporate event for the stock.",
+    "figures": [],
+    "guidance": {
+      "status": "none",
+      "previous": "",
+      "current": "",
+      "commentary": ""
+    },
+    "explainer": "",
+    "source_url": "https://www.investegate.co.uk/index.php/announcement/rns/tribal-group--trb/result-of-general-meeting/9912457",
+    "related_news_url": "https://news.google.com/search?q=%22Tribal%20Group%22",
+    "added_at": "2026-12-07T20:52:08.310+00:00"
   },
   {
+    "announcement_id": "investegate:9912465",
+    "announcement_aliases": [],
+    "source_title": "Block Admission to Trading Application",
+    "summary_status": "review_required",
+    "source_timestamp_precision": "minute",
+    "source_published_at": "2026-12-07T11:55:00+00:00",
+    "discovered_at": "2026-12-07T20:52:08.195+00:00",
+    "fetched_at": "2026-12-07T20:52:22.388+00:00",
+    "publication_queued_at": "2026-12-07T21:00:29.604+00:00",
     "company": "SSP Group PLC",
     "ticker": "SSPG",
     "publish_date": "07 December 2026",
@@ -2957,18 +3229,34 @@
     "time_period": "",
     "announcement_type": "Announcement",
     "period_detail": "",
-    "priority": "medium",
+    "type_workings": "Type stated explicitly in the source document. [rns.json record]",
+    "body": "<ul></ul>",
     "source_format": "html",
-    "added_at": "2026-12-07T20:52:08.195+00:00",
-    "announcement_id": "investegate:9912465",
-    "announcement_aliases": [],
-    "summary_status": "review_required",
-    "source_published_at": "2026-12-07T11:55:00+00:00",
-    "discovered_at": "2026-12-07T20:52:08.195+00:00",
-    "publication_queued_at": "2026-12-07T21:00:29.604+00:00",
-    "locked": true
+    "headline": "Block Admission to Trading Application",
+    "priority": "medium",
+    "priority_reason": "",
+    "figures": [],
+    "guidance": {
+      "status": "none"
+    },
+    "explainer": "",
+    "source_url": "https://www.investegate.co.uk/index.php/announcement/rns/ssp-group--sspg/block-admission-to-trading-application/9912465",
+    "related_news_url": "",
+    "added_at": "2026-12-07T20:52:08.195+00:00"
   },
   {
+    "announcement_id": "investegate:9912549",
+    "announcement_aliases": [
+      "investegate:9912549"
+    ],
+    "source_title": "Transactions in Own Shares",
+    "summary_status": "complete",
+    "source_published_at": "2026-12-07T13:00:00+00:00",
+    "discovered_at": "2026-12-07T20:52:07.719+00:00",
+    "fetched_at": "2026-12-07T20:52:12.740+00:00",
+    "summary_started_at": "2026-12-07T20:53:50.953+00:00",
+    "summary_completed_at": "2026-12-07T20:54:11.378Z",
+    "publication_queued_at": "2026-12-07T20:55:39.685+00:00",
     "company": "Coca-Cola Europacific Partners (DI)",
     "ticker": "CCEP",
     "publish_date": "07 December 2026",
@@ -2976,40 +3264,34 @@
     "time_period": "",
     "announcement_type": "Share buyback",
     "period_detail": "",
-    "priority": "low",
+    "type_workings": "Rule 'capital returns': opening bullets announce a share buyback [rns.json record]",
+    "body": "<ul><li>Routine daily buyback disclosure: CCEP purchased <strong>10,000 ordinary shares</strong> (<strong>5,000</strong> on US venues and <strong>5,000</strong> on London venues) from <strong>30 November to 4 December 2026</strong>, all to be cancelled.</li><li>London purchases ranged from a VWAP of <strong>GBP 88.9683</strong> (1 December) to <strong>GBP 93.5935</strong> (4 December); US purchases from a VWAP of <strong>USD 115.8830</strong> to <strong>USD 121.1382</strong>.</li><li>Part of the buyback programme announced on <strong>17 February 2026</strong>, under which CCEP expects to repurchase up to <strong>EUR 1 billion</strong> of shares; shares bought from <strong>Goldman Sachs</strong>.</li><li>Routine programme transaction with <strong>no impact</strong> on trading or guidance.</li></ul>",
     "source_format": "html",
-    "added_at": "2026-12-07T20:52:07.719+00:00",
-    "announcement_id": "investegate:9912549",
-    "announcement_aliases": [
-      "investegate:9912549"
-    ],
-    "summary_status": "complete",
-    "source_published_at": "2026-12-07T13:00:00+00:00",
-    "discovered_at": "2026-12-07T20:52:07.719+00:00",
-    "summary_completed_at": "2026-12-07T20:54:11.378Z",
-    "publication_queued_at": "2026-12-07T20:55:39.685+00:00",
-    "locked": true
+    "headline": "CCEP bought back 10,000 ordinary shares between 30 November and 4 December 2026 under its EUR 1 billion buyback programme.",
+    "priority": "low",
+    "priority_reason": "Routine daily share buyback transaction report under an existing programme, with no news content.",
+    "figures": [],
+    "guidance": {
+      "status": "none",
+      "previous": "",
+      "current": "",
+      "commentary": ""
+    },
+    "explainer": "",
+    "source_url": "https://www.investegate.co.uk/index.php/announcement/rns/coca-cola-europacific-partners-di---ccep/transactions-in-own-shares/9912549",
+    "related_news_url": "https://news.google.com/search?q=%22Coca-Cola%20Europacific%20Partners%20(DI)%22",
+    "added_at": "2026-12-07T20:52:07.719+00:00"
   },
   {
-    "company": "RHI Magnesita NV",
-    "ticker": "RHIM",
-    "publish_date": "07 December 2026",
-    "date_iso": "2026-12-07",
-    "time_period": "",
-    "announcement_type": "Announcement",
-    "period_detail": "",
-    "priority": "medium",
-    "source_format": "html",
-    "added_at": "2026-12-07T20:52:06.415+00:00",
     "announcement_id": "investegate:9912688",
     "announcement_aliases": [],
+    "source_title": "EQS-News: Form 8 Dealing Disclosure",
     "summary_status": "review_required",
+    "source_timestamp_precision": "minute",
     "source_published_at": "2026-12-07T13:05:00+00:00",
     "discovered_at": "2026-12-07T20:52:06.415+00:00",
+    "fetched_at": "2026-12-07T20:52:12.675+00:00",
     "publication_queued_at": "2026-12-07T21:00:30.088+00:00",
-    "locked": true
-  },
-  {
     "company": "RHI Magnesita NV",
     "ticker": "RHIM",
     "publish_date": "07 December 2026",
@@ -3017,18 +3299,66 @@
     "time_period": "",
     "announcement_type": "Announcement",
     "period_detail": "",
-    "priority": "medium",
+    "type_workings": "Type stated explicitly in the source document. [rns.json record]",
+    "body": "<ul></ul>",
     "source_format": "html",
-    "added_at": "2026-12-07T20:52:04.411+00:00",
-    "announcement_id": "investegate:9912605",
-    "announcement_aliases": [],
-    "summary_status": "review_required",
-    "source_published_at": "2026-12-07T13:20:00+00:00",
-    "discovered_at": "2026-12-07T20:52:04.411+00:00",
-    "publication_queued_at": "2026-12-07T21:00:29.806+00:00",
-    "locked": true
+    "headline": "EQS-News: Form 8 Dealing Disclosure",
+    "priority": "medium",
+    "priority_reason": "",
+    "figures": [],
+    "guidance": {
+      "status": "none"
+    },
+    "explainer": "",
+    "source_url": "https://www.investegate.co.uk/announcement/eqs/rhi-magnesita-n-v-di---rhim/eqs-news-form-8-dealing-disclosure-/9912688",
+    "related_news_url": "",
+    "added_at": "2026-12-07T20:52:06.415+00:00"
   },
   {
+    "announcement_id": "investegate:9912605",
+    "announcement_aliases": [],
+    "source_title": "Form 8 Dealing Disclosure",
+    "summary_status": "review_required",
+    "source_timestamp_precision": "minute",
+    "source_published_at": "2026-12-07T13:20:00+00:00",
+    "discovered_at": "2026-12-07T20:52:04.411+00:00",
+    "fetched_at": "2026-12-07T20:52:10.107+00:00",
+    "publication_queued_at": "2026-12-07T21:00:29.806+00:00",
+    "company": "RHI Magnesita NV",
+    "ticker": "RHIM",
+    "publish_date": "07 December 2026",
+    "date_iso": "2026-12-07",
+    "time_period": "",
+    "announcement_type": "Announcement",
+    "period_detail": "",
+    "type_workings": "Type stated explicitly in the source document. [rns.json record]",
+    "body": "<ul></ul>",
+    "source_format": "html",
+    "headline": "Form 8 Dealing Disclosure",
+    "priority": "medium",
+    "priority_reason": "",
+    "figures": [],
+    "guidance": {
+      "status": "none"
+    },
+    "explainer": "",
+    "source_url": "https://www.investegate.co.uk/announcement/rns/rhi-magnesita-n-v-di---rhim/form-8-dealing-disclosure-/9912605",
+    "related_news_url": "",
+    "added_at": "2026-12-07T20:52:04.411+00:00"
+  },
+  {
+    "announcement_id": "investegate:9912606",
+    "announcement_aliases": [
+      "investegate:9912606"
+    ],
+    "source_title": "Tender Offer and Consent Solicitation",
+    "summary_status": "complete",
+    "source_published_at": "2026-12-07T13:20:00+00:00",
+    "discovered_at": "2026-12-07T20:52:03.660+00:00",
+    "fetched_at": "2026-12-07T20:52:10.460+00:00",
+    "summary_started_at": "2026-12-07T20:53:39.173+00:00",
+    "summary_completed_at": "2026-12-07T20:54:05.078Z",
+    "publication_queued_at": "2026-12-07T20:55:39.867+00:00",
     "company": "Coca-Cola HBC AG (CDI)",
     "ticker": "CCH",
     "publish_date": "07 December 2026",
@@ -3036,21 +3366,37 @@
     "time_period": "",
     "announcement_type": "Financing / refinancing",
     "period_detail": "",
-    "priority": "medium",
+    "type_workings": "Type stated explicitly in the source document. [rns.json record]",
+    "body": "<ul><li>Issuer <strong>Coca-Cola HBC Finance B.V.</strong>, guaranteed by <strong>Coca-Cola HBC AG</strong>, invites holders to tender for cash and/or consent to amended terms on its <strong>EUR700m 1.000% 2027 Notes</strong>, <strong>EUR500m 0.625% 2029 Notes</strong> and <strong>EUR576.6m 1.625% 2031 Notes</strong> (any and all).</li><li>Early (by <strong>4.00pm, 16 December 2026</strong>) tender-plus-consent consideration: <strong>100.25%</strong> (2027s), <strong>93.25%</strong> (2029s) and <strong>92.55%</strong> (2031s) of principal, including a <strong>0.25%</strong> early consent fee; a flat <strong>0.25%</strong> early consent fee is payable to consent-only holders.</li><li>Key proposed amendment excludes any entity in <strong>Russia or Belarus</strong> from the 'Material Subsidiary' definition and raises the materiality threshold from <strong>7%</strong> to <strong>10%</strong> of group net sales revenue, aligning the notes with CCH's post-2022 standard documentation.</li><li>CCH cites a 'complex geopolitical environment' and press speculation that Russia may impose interim administration measures on its Russian business, which could otherwise trigger negative-pledge and event-of-default concerns; it confirms it has received no such notice.</li><li>Rationale also reflects the enlarged group following completion of the <strong>Coca-Cola Beverages Africa (CCBA)</strong> acquisition on <strong>27 November 2026</strong>; tender funded from available cash and bank facilities.</li><li>Expiration and voting deadline <strong>10.00am, 24 December 2026</strong>; noteholder meeting <strong>30 December 2026</strong>; expected settlement on or around <strong>6 January 2027</strong>. Extraordinary Resolution requires <strong>75%</strong> of votes cast.</li></ul>",
     "source_format": "html",
-    "added_at": "2026-12-07T20:52:03.660+00:00",
-    "announcement_id": "investegate:9912606",
-    "announcement_aliases": [
-      "investegate:9912606"
-    ],
-    "summary_status": "complete",
-    "source_published_at": "2026-12-07T13:20:00+00:00",
-    "discovered_at": "2026-12-07T20:52:03.660+00:00",
-    "summary_completed_at": "2026-12-07T20:54:05.078Z",
-    "publication_queued_at": "2026-12-07T20:55:39.867+00:00",
-    "locked": true
+    "headline": "Coca-Cola HBC launches a tender offer and consent solicitation across three euro note series totalling up to **EUR1.78bn**, seeking to align terms and exclude Russian subsidiaries.",
+    "priority": "medium",
+    "priority_reason": "A liability-management exercise (tender offer and consent solicitation) on three euro bond series, with a notable Russia-related rationale, but no direct impact on equity trading or guidance.",
+    "figures": [],
+    "guidance": {
+      "status": "none",
+      "previous": "",
+      "current": "",
+      "commentary": ""
+    },
+    "explainer": "",
+    "source_url": "https://www.investegate.co.uk/announcement/rns/coca-cola-hbc-ag-cdi---cch/tender-offer-and-consent-solicitation/9912606",
+    "related_news_url": "https://news.google.com/search?q=%22Coca-Cola%20HBC%20AG%20(CDI)%22",
+    "added_at": "2026-12-07T20:52:03.660+00:00"
   },
   {
+    "announcement_id": "investegate:9912710",
+    "announcement_aliases": [
+      "investegate:9912710"
+    ],
+    "source_title": "Third Interim Dividend for 2026 - Exchange Rate",
+    "summary_status": "complete",
+    "source_published_at": "2026-12-07T14:20:00+00:00",
+    "discovered_at": "2026-12-07T20:52:03.604+00:00",
+    "fetched_at": "2026-12-07T20:52:09.627+00:00",
+    "summary_started_at": "2026-12-07T20:53:23.837+00:00",
+    "summary_completed_at": "2026-12-07T20:53:45.176Z",
+    "publication_queued_at": "2026-12-07T20:53:58.703+00:00",
     "company": "HSBC Holdings PLC",
     "ticker": "HSBA",
     "publish_date": "07 December 2026",
@@ -3058,21 +3404,37 @@
     "time_period": "FY to 31 December 2026",
     "announcement_type": "Dividend declaration",
     "period_detail": "FY to 31 December 2026",
-    "priority": "low",
+    "type_workings": "Type stated explicitly in the source document. [rns.json record]",
+    "body": "<ul><li>Routine disclosure: HSBC has fixed the currency conversion rates for its <strong>third interim dividend for 2026</strong> of <strong>US$0.10 per ordinary share</strong>, approved on <strong>27 October 2026</strong> and payable on <strong>17 December 2026</strong> to holders of record on <strong>6 November 2026</strong>.</li><li>Converted at forward rates (<strong>US$1=HK$7.831943</strong> and <strong>£1=US$1.299943</strong>), the cash dividend is <strong>approximately HK$0.783194</strong> or <strong>approximately £0.076926</strong> per ordinary share.</li><li>ADS holders receive <strong>US$0.50 per ADS</strong> (each representing five ordinary shares).</li><li>No impact on trading or guidance.</li></ul>",
     "source_format": "html",
-    "added_at": "2026-12-07T20:52:03.604+00:00",
-    "announcement_id": "investegate:9912710",
-    "announcement_aliases": [
-      "investegate:9912710"
-    ],
-    "summary_status": "complete",
-    "source_published_at": "2026-12-07T14:20:00+00:00",
-    "discovered_at": "2026-12-07T20:52:03.604+00:00",
-    "summary_completed_at": "2026-12-07T20:53:45.176Z",
-    "publication_queued_at": "2026-12-07T20:53:58.703+00:00",
-    "locked": true
+    "headline": "HSBC sets the sterling and Hong Kong dollar conversion rates for its already-approved US$0.10 third interim dividend for 2026, payable 17 December.",
+    "priority": "low",
+    "priority_reason": "Routine sterling/HK dollar exchange-rate confirmation for an already-declared dividend, with no impact on trading or guidance.",
+    "figures": [],
+    "guidance": {
+      "status": "none",
+      "previous": "",
+      "current": "",
+      "commentary": ""
+    },
+    "explainer": "",
+    "source_url": "https://www.investegate.co.uk/announcement/rns/hsbc-holdings--hsba/third-interim-dividend-for-2026-exchange-rate/9912710",
+    "related_news_url": "https://news.google.com/search?q=%22HSBC%20Holdings%22",
+    "added_at": "2026-12-07T20:52:03.604+00:00"
   },
   {
+    "announcement_id": "investegate:9912731",
+    "announcement_aliases": [
+      "investegate:9912731"
+    ],
+    "source_title": "Confirmation of Dividend Record date",
+    "summary_status": "complete",
+    "source_published_at": "2026-12-07T14:37:00+00:00",
+    "discovered_at": "2026-12-07T20:52:03.544+00:00",
+    "fetched_at": "2026-12-07T20:52:06.650+00:00",
+    "summary_started_at": "2026-12-07T20:53:07.490+00:00",
+    "summary_completed_at": "2026-12-07T20:53:35.028Z",
+    "publication_queued_at": "2026-12-07T20:53:58.884+00:00",
     "company": "Topps Tiles PLC",
     "ticker": "TPT",
     "publish_date": "07 December 2026",
@@ -3080,21 +3442,37 @@
     "time_period": "",
     "announcement_type": "Dividend declaration",
     "period_detail": "",
-    "priority": "low",
+    "type_workings": "Type stated explicitly in the source document. [rns.json record]",
+    "body": "<ul><li>Final dividend record date confirmed as <strong>18 December 2026</strong>, following the annual financial results published on <strong>7 December 2026</strong>.</li><li>Shares go ex-dividend on <strong>17 December 2026</strong>; final dividend payable on <strong>29 January 2027</strong>, subject to shareholder approval at the <strong>January 2027 AGM</strong>.</li><li>Routine follow-on administrative notice with <strong>no impact</strong> on trading or guidance; dividend amount not restated here.</li></ul>",
     "source_format": "html",
-    "added_at": "2026-12-07T20:52:03.544+00:00",
-    "announcement_id": "investegate:9912731",
-    "announcement_aliases": [
-      "investegate:9912731"
-    ],
-    "summary_status": "complete",
-    "source_published_at": "2026-12-07T14:37:00+00:00",
-    "discovered_at": "2026-12-07T20:52:03.544+00:00",
-    "summary_completed_at": "2026-12-07T20:53:35.028Z",
-    "publication_queued_at": "2026-12-07T20:53:58.884+00:00",
-    "locked": true
+    "headline": "Topps Tiles confirms final dividend record date of 18 December 2026, with payment on 29 January 2027 subject to AGM approval.",
+    "priority": "low",
+    "priority_reason": "Routine administrative confirmation of dividend record and payment dates following the annual results, with no new financial information.",
+    "figures": [],
+    "guidance": {
+      "status": "none",
+      "previous": "",
+      "current": "",
+      "commentary": ""
+    },
+    "explainer": "",
+    "source_url": "https://www.investegate.co.uk/announcement/rns/topps-tiles--tpt/confirmation-of-dividend-record-date/9912731",
+    "related_news_url": "https://news.google.com/search?q=%22Topps%20Tiles%22",
+    "added_at": "2026-12-07T20:52:03.544+00:00"
   },
   {
+    "announcement_id": "investegate:9912935",
+    "announcement_aliases": [
+      "investegate:9912935"
+    ],
+    "source_title": "PDMR transaction notification",
+    "summary_status": "complete",
+    "source_published_at": "2026-12-07T16:40:00+00:00",
+    "discovered_at": "2026-12-07T20:52:01.016+00:00",
+    "fetched_at": "2026-12-07T20:52:06.507+00:00",
+    "summary_started_at": "2026-12-07T20:52:59.305+00:00",
+    "summary_completed_at": "2026-12-07T20:53:18.749Z",
+    "publication_queued_at": "2026-12-07T20:53:59.209+00:00",
     "company": "Metlen Energy & Metals PLC",
     "ticker": "MTLN",
     "publish_date": "07 December 2026",
@@ -3102,21 +3480,37 @@
     "time_period": "",
     "announcement_type": "Board / management change",
     "period_detail": "",
-    "priority": "low",
+    "type_workings": "Type stated explicitly in the source document. [rns.json record]",
+    "body": "<ul><li><strong>Evangelos Chrysafis</strong>, Executive Vice Chairman of <strong>METLEN S.A.</strong>, sold single-stock futures over <strong>Metlen Energy & Metals PLC</strong> ordinary shares, notified under MAR Article 19(3).</li><li><strong>423 contracts</strong> (42,300 underlying shares) sold at <strong>€42.3700</strong> per share on <strong>3 December 2026</strong>, notional <strong>€1,792,251</strong>; a further <strong>142 contracts</strong> (14,200 shares) at <strong>€42.1900</strong> on <strong>4 December 2026</strong>, notional <strong>€599,098</strong>.</li><li>All trades on <strong>Euronext Athens</strong>; contracts (MTLN26L) expire <strong>18 December 2026</strong>.</li><li>Routine PDMR dealing disclosure with <strong>no impact</strong> on trading or guidance.</li></ul>",
     "source_format": "html",
-    "added_at": "2026-12-07T20:52:01.016+00:00",
-    "announcement_id": "investegate:9912935",
-    "announcement_aliases": [
-      "investegate:9912935"
-    ],
-    "summary_status": "complete",
-    "source_published_at": "2026-12-07T16:40:00+00:00",
-    "discovered_at": "2026-12-07T20:52:01.016+00:00",
-    "summary_completed_at": "2026-12-07T20:53:18.749Z",
-    "publication_queued_at": "2026-12-07T20:53:59.209+00:00",
-    "locked": true
+    "headline": "Executive Vice Chairman Evangelos Chrysafis sold 565 single-stock futures over Metlen shares on the Athens derivatives market, a notional €2.39m.",
+    "priority": "low",
+    "priority_reason": "Routine PDMR managers' transaction notification with no bearing on trading or guidance.",
+    "figures": [],
+    "guidance": {
+      "status": "none",
+      "previous": "",
+      "current": "",
+      "commentary": ""
+    },
+    "explainer": "",
+    "source_url": "https://www.investegate.co.uk/announcement/rns/metlen-energy-metals-plc--mtln/pdmr-transaction-notification-/9912935",
+    "related_news_url": "https://news.google.com/search?q=%22Metlen%20Energy%20%26%20Metals%20PLC%22",
+    "added_at": "2026-12-07T20:52:01.016+00:00"
   },
   {
+    "announcement_id": "investegate:9912949",
+    "announcement_aliases": [
+      "investegate:9912949"
+    ],
+    "source_title": "GENERAL MEETING INDEFINITELY ADJOURNED",
+    "summary_status": "complete",
+    "source_published_at": "2026-12-07T16:51:00+00:00",
+    "discovered_at": "2026-12-07T20:52:00.859+00:00",
+    "fetched_at": "2026-12-07T20:52:06.533+00:00",
+    "summary_started_at": "2026-12-07T20:53:02.569+00:00",
+    "summary_completed_at": "2026-12-07T20:53:37.604Z",
+    "publication_queued_at": "2026-12-07T20:53:59.415+00:00",
     "company": "Auction Technology Group PLC",
     "ticker": "ATG",
     "publish_date": "07 December 2026",
@@ -3124,21 +3518,37 @@
     "time_period": "",
     "announcement_type": "Board / management change",
     "period_detail": "",
-    "priority": "medium",
+    "type_workings": "Type stated explicitly in the source document. [rns.json record]",
+    "body": "<ul><li><strong>Auction Technology Group plc</strong> says the general meeting requisitioned by <strong>FitzWalter Capital Limited</strong> was convened today and <strong>indefinitely adjourned</strong> with the consent of shareholders present and voting, <strong>including FitzWalter</strong>.</li><li>The adjournment resolution was an ordinary resolution requiring <strong>more than 50 per cent</strong> of votes in favour; <strong>Civica Election Services</strong> was appointed as independent assessor to report on the poll.</li><li>The indefinite adjournment — with the requisitioning shareholder's agreement — points to a pause or standstill in the activist situation rather than a contested vote.</li><li>Resolutions passed have been filed with the <strong>FCA</strong> via the National Storage Mechanism; routine procedural disclosure with <strong>no impact</strong> on trading or guidance.</li></ul>",
     "source_format": "html",
-    "added_at": "2026-12-07T20:52:00.859+00:00",
-    "announcement_id": "investegate:9912949",
-    "announcement_aliases": [
-      "investegate:9912949"
-    ],
-    "summary_status": "complete",
-    "source_published_at": "2026-12-07T16:51:00+00:00",
-    "discovered_at": "2026-12-07T20:52:00.859+00:00",
-    "summary_completed_at": "2026-12-07T20:53:37.604Z",
-    "publication_queued_at": "2026-12-07T20:53:59.415+00:00",
-    "locked": true
+    "headline": "ATG's general meeting requisitioned by activist shareholder FitzWalter Capital was convened and immediately adjourned indefinitely with the consent of shareholders present, including FitzWalter.",
+    "priority": "medium",
+    "priority_reason": "Activist-requisitioned general meeting adjourned indefinitely, signalling a possible standstill in the FitzWalter situation but with no financial or guidance impact.",
+    "figures": [],
+    "guidance": {
+      "status": "none",
+      "previous": "",
+      "current": "",
+      "commentary": ""
+    },
+    "explainer": "",
+    "source_url": "https://www.investegate.co.uk/announcement/rns/auction-technology-group--atg/general-meeting-indefinitely-adjourned/9912949",
+    "related_news_url": "https://news.google.com/search?q=%22Auction%20Technology%20Group%22",
+    "added_at": "2026-12-07T20:52:00.859+00:00"
   },
   {
+    "announcement_id": "investegate:9913110",
+    "announcement_aliases": [
+      "investegate:9913110"
+    ],
+    "source_title": "Annual Financial Report",
+    "summary_status": "complete",
+    "source_published_at": "2026-12-07T17:48:00+00:00",
+    "discovered_at": "2026-12-07T20:51:53.641+00:00",
+    "fetched_at": "2026-12-07T20:52:03.823+00:00",
+    "summary_started_at": "2026-12-07T20:52:44.042+00:00",
+    "summary_completed_at": "2026-12-07T20:53:04.510Z",
+    "publication_queued_at": "2026-12-07T20:53:59.613+00:00",
     "company": "WH Smith PLC",
     "ticker": "SMWH",
     "publish_date": "07 December 2026",
@@ -3146,21 +3556,37 @@
     "time_period": "FY 2026",
     "announcement_type": "Annual Report and Notice of AGM availability",
     "period_detail": "FY 2026",
-    "priority": "low",
+    "type_workings": "Type stated explicitly in the source document. [rns.json record]",
+    "body": "<ul><li><strong>WH Smith PLC</strong> has submitted its <strong>FY 2026 Annual Report and Accounts</strong> and <strong>2027 Notice of AGM</strong> to the National Storage Mechanism under UK Listing Rule 6.4.1R.</li><li>Documents also cover the Proxy Form and the rules of the <strong>WH Smith Value Builder Plan</strong> and <strong>Share Incentive Plan</strong>; all available at www.whsmithplc.co.uk.</li><li>Routine document-availability disclosure with <strong>no impact</strong> on trading or guidance; the underlying FY 2026 results were reported separately.</li></ul>",
     "source_format": "html",
-    "added_at": "2026-12-07T20:51:53.641+00:00",
-    "announcement_id": "investegate:9913110",
-    "announcement_aliases": [
-      "investegate:9913110"
-    ],
-    "summary_status": "complete",
-    "source_published_at": "2026-12-07T17:48:00+00:00",
-    "discovered_at": "2026-12-07T20:51:53.641+00:00",
-    "summary_completed_at": "2026-12-07T20:53:04.510Z",
-    "publication_queued_at": "2026-12-07T20:53:59.613+00:00",
-    "locked": true
+    "headline": "WH Smith has published its FY 2026 Annual Report and Accounts and 2027 Notice of AGM, submitted to the National Storage Mechanism.",
+    "priority": "low",
+    "priority_reason": "Routine publication of the Annual Report and AGM notice to the National Storage Mechanism; no new financial content.",
+    "figures": [],
+    "guidance": {
+      "status": "none",
+      "previous": "",
+      "current": "",
+      "commentary": ""
+    },
+    "explainer": "",
+    "source_url": "https://www.investegate.co.uk/announcement/rns/wh-smith--smwh/annual-financial-report/9913110",
+    "related_news_url": "https://news.google.com/search?q=%22WH%20Smith%22",
+    "added_at": "2026-12-07T20:51:53.641+00:00"
   },
   {
+    "announcement_id": "investegate:9913114",
+    "announcement_aliases": [
+      "investegate:9913114"
+    ],
+    "source_title": "Capricorn Energy",
+    "summary_status": "complete",
+    "source_published_at": "2026-12-07T18:00:00+00:00",
+    "discovered_at": "2026-12-07T20:51:53.620+00:00",
+    "fetched_at": "2026-12-07T20:52:03.471+00:00",
+    "summary_started_at": "2026-12-07T20:52:06.540+00:00",
+    "summary_completed_at": "2026-12-07T20:52:37.475Z",
+    "publication_queued_at": "2026-12-07T20:53:59.767+00:00",
     "company": "Capricorn Energy PLC",
     "ticker": "CNE",
     "publish_date": "07 December 2026",
@@ -3168,21 +3594,37 @@
     "time_period": "",
     "announcement_type": "Index constituent change",
     "period_detail": "",
-    "priority": "low",
+    "type_workings": "Type stated explicitly in the source document. [rns.json record]",
+    "body": "<ul><li><strong>Capricorn Energy</strong> to be removed from the <strong>FTSE SmallCap</strong>, <strong>FTSE All-Share</strong>, <strong>FTSE All-Share ex Multinationals</strong> and <strong>FTSE All-Small</strong> indices, effective from start of trading on <strong>14 December 2026</strong>.</li><li>Deletion follows the cash acquisition of Capricorn by <strong>Genel Energy No.9 Limited</strong> via a scheme of arrangement, subject to court sanctioning.</li><li>Routine <strong>FTSE Russell</strong> index notice — no impact on trading or guidance beyond confirming the takeover is progressing to completion.</li></ul>",
     "source_format": "html",
-    "added_at": "2026-12-07T20:51:53.620+00:00",
-    "announcement_id": "investegate:9913114",
-    "announcement_aliases": [
-      "investegate:9913114"
-    ],
-    "summary_status": "complete",
-    "source_published_at": "2026-12-07T18:00:00+00:00",
-    "discovered_at": "2026-12-07T20:51:53.620+00:00",
-    "summary_completed_at": "2026-12-07T20:52:37.475Z",
-    "publication_queued_at": "2026-12-07T20:53:59.767+00:00",
-    "locked": true
+    "headline": "Capricorn Energy to be deleted from FTSE UK indices from 14 December 2026 following its cash acquisition by Genel Energy No.9 Limited.",
+    "priority": "low",
+    "priority_reason": "Routine FTSE Russell index deletion notice flagging the pending takeover; no new financial information.",
+    "figures": [],
+    "guidance": {
+      "status": "none",
+      "previous": "",
+      "current": "",
+      "commentary": ""
+    },
+    "explainer": "",
+    "source_url": "https://www.investegate.co.uk/announcement/rns/capricorn-energy--cne/capricorn-energy/9913114",
+    "related_news_url": "https://news.google.com/search?q=%22Capricorn%20Energy%22",
+    "added_at": "2026-12-07T20:51:53.620+00:00"
   },
   {
+    "announcement_id": "investegate:9913116",
+    "announcement_aliases": [
+      "investegate:9913116"
+    ],
+    "source_title": "Publication of a Prospectus",
+    "summary_status": "complete",
+    "source_published_at": "2026-12-07T18:01:00+00:00",
+    "discovered_at": "2026-12-07T20:51:53.508+00:00",
+    "fetched_at": "2026-12-07T20:52:03.201+00:00",
+    "summary_started_at": "2026-12-07T20:52:06.807+00:00",
+    "summary_completed_at": "2026-12-07T20:52:39.464Z",
+    "publication_queued_at": "2026-12-07T20:54:00.013+00:00",
     "company": "NatWest Group PLC",
     "ticker": "NWG",
     "publish_date": "07 December 2026",
@@ -3190,21 +3632,36 @@
     "time_period": "",
     "announcement_type": "Corporate update",
     "period_detail": "",
-    "priority": "low",
+    "type_workings": "Rule 'fallback': no specific pattern matched; generic corporate announcement [rns.json record]",
+    "body": "<ul><li><strong>NatWest Group plc</strong> has published a prospectus for its <strong>£40,000,000,000 Euro Medium Term Note Programme</strong>, dated <strong>7 December 2026</strong> and approved by the <strong>FCA</strong>.</li><li>Routine debt-programme documentation submitted to the National Storage Mechanism; <strong>no impact</strong> on equity trading or guidance.</li></ul>",
     "source_format": "html",
-    "added_at": "2026-12-07T20:51:53.508+00:00",
-    "announcement_id": "investegate:9913116",
-    "announcement_aliases": [
-      "investegate:9913116"
-    ],
-    "summary_status": "complete",
-    "source_published_at": "2026-12-07T18:01:00+00:00",
-    "discovered_at": "2026-12-07T20:51:53.508+00:00",
-    "summary_completed_at": "2026-12-07T20:52:39.464Z",
-    "publication_queued_at": "2026-12-07T20:54:00.013+00:00",
-    "locked": true
+    "headline": "NatWest Group has published an FCA-approved prospectus for its £40bn Euro Medium Term Note programme.",
+    "priority": "low",
+    "priority_reason": "Routine publication of a debt-programme prospectus with no new trading or guidance content.",
+    "figures": [],
+    "guidance": {
+      "status": "none",
+      "previous": "",
+      "current": "",
+      "commentary": ""
+    },
+    "explainer": "",
+    "source_url": "https://www.investegate.co.uk/announcement/rns/natwest-group--nwg/publication-of-a-prospectus/9913116",
+    "related_news_url": "https://news.google.com/search?q=%22NATWEST%20GROUP%22",
+    "added_at": "2026-12-07T20:51:53.508+00:00"
   },
   {
+    "announcement_id": "advfn:99850019",
+    "announcement_aliases": [
+      "investegate:9912225"
+    ],
+    "source_title": "Glencore PLC December 2026 Investor Update",
+    "summary_status": "complete",
+    "discovered_at": "2026-12-07T20:51:23.426+00:00",
+    "fetched_at": "2026-12-07T10:55:26.772921+00:00",
+    "summary_started_at": "2026-12-07T20:51:53.289+00:00",
+    "summary_completed_at": "2026-12-07T20:52:42.255Z",
+    "publication_queued_at": "2026-12-07T20:59:31.509+00:00",
     "company": "Glencore PLC",
     "ticker": "GLEN",
     "publish_date": "07 December 2026",
@@ -3212,21 +3669,49 @@
     "time_period": "FY2026f, with new four-year outlook 2027-2030f",
     "announcement_type": "Trading update",
     "period_detail": "FY2026f, with new four-year outlook 2027-2030f",
-    "priority": "high",
+    "type_workings": "Type stated explicitly in the source document. [rns.json record]",
+    "body": "<ul><li><strong>Marketing</strong> 2026f Adj. EBIT further upgraded, now expected to exceed <strong>$5.5bn</strong>, described as an exceptionally strong year.</li><li>New four-year production guidance (<strong>2027-2030f</strong>) supports <strong>c.6% CAGR</strong> copper-equivalent growth to 2030; 2026f on track within initial guidance for a third successive year.</li><li>Clear pathway for base copper to exceed <strong>1 million tonnes</strong> annual output by end-2028, targeting <strong>c.1.6 million tonnes by 2035</strong>.</li><li>Project pipeline running ahead of schedule — <strong>Alumbrera</strong>, <strong>Coroccohuayco</strong> and <strong>Mutanda</strong> sulphides included; <strong>Agua Rica</strong> FID targeted Q4 2027/Q1 2028 after October RIGI approval; <strong>El Pachón</strong> permit submission targeted Q1 2027.</li><li>Australian zinc growth flagged: <strong>Black Star Open Cut</strong> (Mount Isa) likely FID H2 2027, potentially adding <strong>c.200ktpy zinc by 2030</strong>.</li><li>2026 announced <strong>shareholder returns of $3.5bn</strong>; <strong>$28.7bn</strong> returned over the last six years.</li></ul>",
     "source_format": "html",
-    "added_at": "2026-12-07T20:51:23.426+00:00",
-    "announcement_id": "advfn:99850019",
-    "announcement_aliases": [
-      "investegate:9912225"
+    "headline": "Glencore upgrades 2026 marketing Adj. EBIT to exceed $5.5bn and sets new 2027-2030 guidance for c.6% copper-equivalent CAGR growth.",
+    "priority": "high",
+    "priority_reason": "Guidance event: marketing profit upgrade, new multi-year copper production growth targets and shareholder returns.",
+    "figures": [
+      {
+        "metric": "2026f Marketing Adj. EBIT",
+        "current": ">$5.5bn",
+        "prior": "not stated",
+        "change": "not stated",
+        "basis": "upgraded guidance",
+        "note": "FY2026 forecast"
+      },
+      {
+        "metric": "Shareholder returns",
+        "current": "$3.5bn",
+        "prior": "not stated",
+        "change": "not stated",
+        "basis": "announced",
+        "note": "2026"
+      }
     ],
-    "summary_status": "complete",
-    "discovered_at": "2026-12-07T20:51:23.426+00:00",
-    "summary_completed_at": "2026-12-07T20:52:42.255Z",
-    "publication_queued_at": "2026-12-07T20:59:31.509+00:00",
-    "locked": true,
-    "guidance_locked": true
+    "guidance": {
+      "status": "raised",
+      "previous": "Prior 2026f Marketing Adj. EBIT guidance not stated in the announcement; production guidance from last year's Capital Markets Day.",
+      "current": "2026f Marketing Adj. EBIT now expected to exceed $5.5bn; new 2027-2030f production guidance supporting c.6% copper-equivalent CAGR growth to 2030.",
+      "commentary": "Marketing profit guidance is upgraded again on an exceptionally strong trading year. Glencore also introduces a fresh four-year production outlook underpinned by brownfield projects running ahead of original timetables."
+    },
+    "explainer": "This is Glencore's December 2026 investor update, not a full results release. The headline numbers are forecasts ('f' denotes forecast): the marketing division's 2026 adjusted EBIT (earnings before interest and tax from its trading arm) is now guided to beat $5.5bn, an upgrade on earlier expectations, driven by exceptional trading conditions across its supply chain.\n\nThe production story is framed in 'copper-equivalent' terms, which converts all commodities into a common copper-value measure so growth can be expressed as a single c.6% compound annual growth rate (CAGR) over 2027-2030. Most of the growth is 'brownfield' — expansions of existing mines rather than new greenfield sites — which Glencore argues is more capital-efficient and lower-risk.\n\nOn guidance: marketing EBIT guidance is raised, and a new multi-year production framework is introduced. The copper ambition is substantial — exceeding 1Mt a year by end-2028 and c.1.6Mt by 2035 — supported by projects (Agua Rica, El Pachón, Mutanda sulphides, Alumbrera, Coroccohuayco) that management says are tracking ahead of schedule, though several still await final investment decisions (FID) and permits.\n\nShareholder returns of $3.5bn for 2026 sit within a stated $28.7bn returned over six years. Note the announcement does not print prior-year comparatives for most figures, so direct year-on-year percentage changes cannot be verified from this text alone.",
+    "source_url": "https://uk.advfn.com/stock-market/london/glencore-GLEN/share-news/Glencore-PLC-December-2026-Investor-Update/99850019",
+    "related_news_url": "https://news.google.com/search?q=%22Glencore%20PLC%22",
+    "added_at": "2026-12-07T20:51:23.426+00:00"
   },
   {
+    "announcement_id": "investegate:9912590",
+    "announcement_aliases": [
+      "advfn:99852216"
+    ],
+    "source_title": "",
+    "summary_status": "complete",
+    "publication_queued_at": "2026-12-07T20:52:31.374+00:00",
     "company": "Atalaya Mining Copper, S.A.",
     "ticker": "ATYM",
     "publish_date": "07 December 2026",
@@ -3234,18 +3719,32 @@
     "time_period": "",
     "announcement_type": "Regulatory / permitting milestone",
     "period_detail": "",
-    "priority": "high",
+    "type_workings": "Type stated explicitly in the source document. [rns.json record]",
+    "body": "<ul><li><strong>Atalaya Mining</strong> (LSE: <strong>ATYM</strong>) has received a positive Environmental Impact Statement (<strong>DIA</strong>) from the <strong>Xunta de Galicia</strong> for <strong>Proyecto Touro</strong>, described as the main milestone in the project's permitting process.</li><li>Touro was declared a strategic industrial project (<strong>PIE</strong>) by the Xunta in <strong>June 2024</strong> and a Strategic Project under the EU's Critical Raw Materials Act in <strong>October 2026</strong>.</li><li>Atalaya plans to enter <strong>binding purchase agreements</strong> for key long-lead equipment (SAG mill, ball mills, gyratory crusher, electrical transformers) in the coming days to maintain momentum.</li><li>Owner <strong>Cobre San Rafael S.L.</strong> now awaits completion of final administrative procedures under the PIE framework, after which site construction can begin.</li><li>Atalaya is targeting construction start <strong>as soon as practicable in early 2027</strong>; capital costs and potential new debt facilities to follow in due course.</li><li>Company says it remains well-capitalised with a net cash position of <strong>over €260m</strong> following the upfront payment for the <strong>Tharsis Mining, S.L.</strong> acquisition in <strong>November 2026</strong>.</li></ul>",
     "source_format": "html",
-    "added_at": "2026-12-07T13:36:07.367026",
-    "announcement_id": "investegate:9912590",
-    "announcement_aliases": [
-      "advfn:99852216"
-    ],
-    "summary_status": "complete",
-    "publication_queued_at": "2026-12-07T20:52:31.374+00:00",
-    "locked": true
+    "headline": "Atalaya has received a favourable Environmental Impact Statement for its Proyecto Touro copper project in Galicia, the main permitting milestone before construction.",
+    "priority": "high",
+    "priority_reason": "Main permitting milestone for Atalaya's strategic Touro copper project, clearing the path to construction — inside information for a FTSE 250 miner.",
+    "figures": [],
+    "guidance": {
+      "status": "none",
+      "previous": "",
+      "current": "",
+      "commentary": ""
+    },
+    "explainer": "",
+    "source_url": "https://uk.advfn.com/stock-market/london/atalaya-mining-copper-ATYM/share-news/Atalaya-Mining-Copper-S-A-Positive-Environmental/99852216",
+    "related_news_url": "https://news.google.com/search?q=%22Atalaya%20Mining%20Copper%2C%20S.A.%22",
+    "added_at": "2026-12-07T13:36:07.367026"
   },
   {
+    "announcement_id": "investegate:9912482",
+    "announcement_aliases": [
+      "advfn:99851652"
+    ],
+    "source_title": "",
+    "summary_status": "complete",
+    "publication_queued_at": "2026-12-07T20:53:58.417+00:00",
     "company": "The Sage Group plc",
     "ticker": "SGE",
     "publish_date": "07 December 2026",
@@ -3253,18 +3752,32 @@
     "time_period": "",
     "announcement_type": "Board / management change",
     "period_detail": "",
-    "priority": "low",
+    "type_workings": "Type stated explicitly in the source document. [rns.json record]",
+    "body": "<ul><li>Routine <strong>UKLR 6.4.9R</strong> disclosure: <strong>Derek Harding</strong> has been appointed a non-executive director and chair of the audit and risk committee of <strong>DS Smith plc</strong>, effective <strong>26 November 2026</strong>.</li><li><strong>DS Smith plc</strong> was admitted to trading on the Main Market of the <strong>London Stock Exchange</strong> on <strong>7 December 2026</strong>.</li><li>No further disclosures required; <strong>no impact</strong> on Sage's trading or guidance.</li></ul>",
     "source_format": "html",
-    "added_at": "2026-12-07T12:55:54.697007",
-    "announcement_id": "investegate:9912482",
-    "announcement_aliases": [
-      "advfn:99851652"
-    ],
-    "summary_status": "complete",
-    "publication_queued_at": "2026-12-07T20:53:58.417+00:00",
-    "locked": true
+    "headline": "Sage director Derek Harding has taken an external non-executive role at DS Smith plc, a routine Listing Rule disclosure.",
+    "priority": "low",
+    "priority_reason": "Routine Listing Rule 6.4.9R disclosure of an external directorship by a Sage director, with no impact on Sage's trading or guidance.",
+    "figures": [],
+    "guidance": {
+      "status": "none",
+      "previous": "",
+      "current": "",
+      "commentary": ""
+    },
+    "explainer": "",
+    "source_url": "https://uk.advfn.com/stock-market/london/sage-SGE/share-news/Sage-Group-PLC-The-Director-Declaration/99851652",
+    "related_news_url": "https://news.google.com/search?q=%22The%20Sage%20Group%20plc%22",
+    "added_at": "2026-12-07T12:55:54.697007"
   },
   {
+    "announcement_id": "advfn:99849865",
+    "announcement_aliases": [],
+    "source_title": "",
+    "summary_status": "complete",
+    "discovered_at": "2026-12-07T20:51:23.444+00:00",
+    "fetched_at": "2026-12-07T10:55:26.772921+00:00",
+    "publication_queued_at": "2026-12-07T21:03:49.718+00:00",
     "company": "J Sainsbury plc",
     "ticker": "SBRY",
     "publish_date": "07 December 2026",
@@ -3272,17 +3785,32 @@
     "time_period": "",
     "announcement_type": "Board / management change",
     "period_detail": "",
-    "priority": "low",
+    "type_workings": "Type stated explicitly in the source document. [rns.json record]",
+    "body": "<ul><li>Routine disclosure under <strong>Listing Rule 6.4.9(2)R</strong>: Non-Executive Director <strong>Jo Harlow</strong> was appointed to the board of <strong>DS Smith plc</strong> on <strong>26 November 2026</strong> as <strong>Senior Independent Director</strong>.</li><li>She will sit on DS Smith's <strong>Remuneration, Nomination and Audit & Risk Committees</strong>; <strong>DS Smith plc</strong> was admitted to the Main Market of the <strong>London Stock Exchange</strong> on <strong>7 December 2026</strong>.</li><li>External-directorship disclosure only — <strong>no impact</strong> on Sainsbury's trading or guidance.</li></ul>",
     "source_format": "html",
-    "added_at": "2026-12-07T10:56:41.848794",
-    "announcement_id": "advfn:99849865",
-    "announcement_aliases": [],
-    "summary_status": "complete",
-    "discovered_at": "2026-12-07T20:51:23.444+00:00",
-    "publication_queued_at": "2026-12-07T21:03:49.718+00:00",
-    "locked": true
+    "headline": "Sainsbury's discloses that NED Jo Harlow has joined the board of newly listed DS Smith plc as Senior Independent Director.",
+    "priority": "low",
+    "priority_reason": "Routine Listing Rule 6.4.9 disclosure of a non-executive director's external appointment, with no impact on Sainsbury's trading or guidance.",
+    "figures": [],
+    "guidance": {
+      "status": "none",
+      "previous": "",
+      "current": "",
+      "commentary": ""
+    },
+    "explainer": "",
+    "source_url": "https://uk.advfn.com/stock-market/london/sainsbury-j-SBRY/share-news/SainsburyJ-PLC-Director-Declaration/99849865",
+    "related_news_url": "https://news.google.com/search?q=%22J%20Sainsbury%20plc%22",
+    "added_at": "2026-12-07T10:56:41.848794"
   },
   {
+    "announcement_id": "advfn:99848489",
+    "announcement_aliases": [],
+    "source_title": "",
+    "summary_status": "complete",
+    "discovered_at": "2026-12-07T20:51:23.396+00:00",
+    "fetched_at": "2026-12-07T09:55:20.674401+00:00",
+    "publication_queued_at": "2026-12-07T21:03:49.594+00:00",
     "company": "Centrica plc",
     "ticker": "CNA",
     "publish_date": "07 December 2026",
@@ -3290,17 +3818,32 @@
     "time_period": "",
     "announcement_type": "Board / management change",
     "period_detail": "",
-    "priority": "low",
+    "type_workings": "Type stated explicitly in the source document. [rns.json record]",
+    "body": "<ul><li><strong>Jo Harlow</strong>, Senior Independent Director and Non-Executive Director of <strong>Centrica</strong>, has been appointed Non-Executive Director and Senior Independent Director of <strong>DS Smith plc</strong>, effective <strong>26 November 2026</strong>, with DS Smith shares commencing trading on the LSE on <strong>7 December 2026</strong>.</li><li>Routine external-directorship disclosure under <strong>UK Listing Rule 6.4.9R(2)</strong>, with <strong>no impact</strong> on Centrica's trading or guidance.</li></ul>",
     "source_format": "html",
-    "added_at": "2026-12-07T09:55:56.151784",
-    "announcement_id": "advfn:99848489",
-    "announcement_aliases": [],
-    "summary_status": "complete",
-    "discovered_at": "2026-12-07T20:51:23.396+00:00",
-    "publication_queued_at": "2026-12-07T21:03:49.594+00:00",
-    "locked": true
+    "headline": "Centrica notes Senior Independent Director Jo Harlow has taken the same role at DS Smith plc, disclosed under UK Listing Rule 6.4.9R(2).",
+    "priority": "low",
+    "priority_reason": "Routine Listing Rule 6.4.9R(2) disclosure of a director's external appointment, with no impact on trading or guidance.",
+    "figures": [],
+    "guidance": {
+      "status": "none",
+      "previous": "",
+      "current": "",
+      "commentary": ""
+    },
+    "explainer": "",
+    "source_url": "https://uk.advfn.com/stock-market/london/centrica-CNA/share-news/Centrica-PLC-Director-Declaration/99848489",
+    "related_news_url": "https://news.google.com/search?q=%22Centrica%20plc%22",
+    "added_at": "2026-12-07T09:55:56.151784"
   },
   {
+    "announcement_id": "investegate:9910967",
+    "announcement_aliases": [
+      "advfn:99847385"
+    ],
+    "source_title": "",
+    "summary_status": "complete",
+    "publication_queued_at": "2026-12-07T20:53:57.566+00:00",
     "company": "Bloomsbury Publishing Plc",
     "ticker": "BMY",
     "publish_date": "07 December 2026",
@@ -3308,18 +3851,32 @@
     "time_period": "",
     "announcement_type": "Corporate update",
     "period_detail": "",
-    "priority": "medium",
+    "type_workings": "Type stated explicitly in the source document. [rns.json record]",
+    "body": "<ul><li>Received <strong>£7.2m ($9.3m)</strong> as the first payment under the settlement of the <strong>Bartz et al vs. Anthropic PBC</strong> class action, in which the <strong>U.S. District Court for the Northern District of California</strong> ruled Anthropic liable for downloading pirated books; Bloomsbury continues engaging in the settlement administration process over future payments.</li><li>Held <strong>£22.8m net cash</strong> as at <strong>31 August 2026</strong>; the <strong>$10m</strong> debt from the <strong>Rowman & Littlefield</strong> acquisition has now been fully repaid, leaving <strong>no debt</strong> and reducing interest payments.</li><li>Capital allocation priorities stated as organic investment, dividend payments and bolt-on strategic acquisitions.</li><li><strong>HBO Max</strong> launches the first two episodes of <strong>J.K. Rowling's</strong> Harry Potter and the Philosopher's Stone TV series on <strong>25 December</strong>, with retailer support for Bloomsbury's special TV tie-in edition of the book.</li></ul>",
     "source_format": "html",
-    "added_at": "2026-12-07T09:55:56.115564",
-    "announcement_id": "investegate:9910967",
-    "announcement_aliases": [
-      "advfn:99847385"
-    ],
-    "summary_status": "complete",
-    "publication_queued_at": "2026-12-07T20:53:57.566+00:00",
-    "locked": true
+    "headline": "Bloomsbury has received **£7.2m ($9.3m)** as the first instalment of its settlement from the **Bartz et al vs Anthropic** copyright class action.",
+    "priority": "medium",
+    "priority_reason": "Material one-off cash receipt and confirmation of a now debt-free balance sheet, but not a results or guidance event.",
+    "figures": [],
+    "guidance": {
+      "status": "none",
+      "previous": "",
+      "current": "",
+      "commentary": ""
+    },
+    "explainer": "",
+    "source_url": "https://uk.advfn.com/stock-market/london/bloomsbury-publishing-BMY/share-news/Bloomsbury-Publishing-PLC-Anthropic-Settlement/99847385",
+    "related_news_url": "https://news.google.com/search?q=%22Bloomsbury%20Publishing%20Plc%22",
+    "added_at": "2026-12-07T09:55:56.115564"
   },
   {
+    "announcement_id": "advfn:99847343",
+    "announcement_aliases": [],
+    "source_title": "",
+    "summary_status": "complete",
+    "discovered_at": "2026-12-07T20:51:23.346+00:00",
+    "fetched_at": "2026-12-07T07:55:49.545579+00:00",
+    "publication_queued_at": "2026-12-07T21:03:49.415+00:00",
     "company": "Premier Foods PLC",
     "ticker": "PFD",
     "publish_date": "07 December 2026",
@@ -3327,17 +3884,32 @@
     "time_period": "",
     "announcement_type": "Acquisition / deal",
     "period_detail": "",
-    "priority": "high",
+    "type_workings": "Type stated explicitly in the source document. [rns.json record]",
+    "body": "<ul><li><strong>Premier Foods plc</strong> has agreed to acquire <strong>Openway Food Group Pty Ltd</strong>, an Australian better-for-you food company, for <strong>AUS$165m (c.£84m)</strong>, an implied <strong>10.0x EV/EBITDA</strong> multiple.</li><li>Deal continues the strategy of buying high-growth brands following <strong>The Spice Tailor</strong>, <strong>FUEL10K</strong> and <strong>Merchant Gourmet</strong>, and expands scale in <strong>Australia</strong>, the group's largest overseas market.</li><li>Melbourne-headquartered Openway employs <strong>c.160 people</strong>, runs an Australian manufacturing facility, and owns health-food brands <strong>Table of Plenty</strong> and <strong>Red Tractor</strong>, bought by more than <strong>30%</strong> of Australian households.</li><li>CEO <strong>Alex Whitehouse</strong> expects the <strong>Branded Growth Model</strong> to deliver further profitable revenue growth over the medium term; further detail is in an investor presentation on the group's website.</li></ul>",
     "source_format": "html",
-    "added_at": "2026-12-07T07:58:04.323310",
-    "announcement_id": "advfn:99847343",
-    "announcement_aliases": [],
-    "summary_status": "complete",
-    "discovered_at": "2026-12-07T20:51:23.346+00:00",
-    "publication_queued_at": "2026-12-07T21:03:49.415+00:00",
-    "locked": true
+    "headline": "Premier Foods agrees to acquire Australian better-for-you food business Openway Food Group for AUS$165m (c.£84m), a 10.0x EV/EBITDA multiple.",
+    "priority": "high",
+    "priority_reason": "An agreed acquisition that materially expands the group's scale in its largest overseas market.",
+    "figures": [],
+    "guidance": {
+      "status": "none",
+      "previous": "",
+      "current": "",
+      "commentary": ""
+    },
+    "explainer": "",
+    "source_url": "https://uk.advfn.com/stock-market/london/premier-foods-PFD/share-news/Premier-Foods-plc-Acquisition-of-Openway-Food-Grou/99847343",
+    "related_news_url": "https://news.google.com/search?q=%22Premier%20Foods%20plc%22",
+    "added_at": "2026-12-07T07:58:04.323310"
   },
   {
+    "announcement_id": "investegate:9910934",
+    "announcement_aliases": [
+      "advfn:99847377"
+    ],
+    "source_title": "",
+    "summary_status": "complete",
+    "publication_queued_at": "2026-12-07T20:53:57.278+00:00",
     "company": "Glencore PLC",
     "ticker": "GLEN",
     "publish_date": "07 December 2026",
@@ -3345,18 +3917,32 @@
     "time_period": "",
     "announcement_type": "Corporate update",
     "period_detail": "",
-    "priority": "medium",
+    "type_workings": "Type stated explicitly in the source document. [rns.json record]",
+    "body": "<ul><li><strong>Glencore plc</strong> will hold its <strong>2026 annual investor update</strong> presentation at <strong>11am UK time today (7 December 2026)</strong>.</li><li>Presentation slides available from <strong>10.30am UK</strong> via the Publications section of the company website; live audio webcast at the ADVFN/media-server link, with an on-demand replay within 24 hours.</li><li>Notice contains <strong>no financial figures or guidance</strong> — it is purely the event arrangements; any strategy, capital-returns or guidance news would come in the presentation itself.</li></ul>",
     "source_format": "html",
-    "added_at": "2026-12-07T07:58:04.309033",
-    "announcement_id": "investegate:9910934",
-    "announcement_aliases": [
-      "advfn:99847377"
-    ],
-    "summary_status": "complete",
-    "publication_queued_at": "2026-12-07T20:53:57.278+00:00",
-    "locked": true
+    "headline": "Glencore to host its 2026 annual investor update presentation at 11am UK time today, with a live audio webcast available.",
+    "priority": "medium",
+    "priority_reason": "Logistics-only notice, but flags a major miner's annual investor update that could carry strategy, capital-returns or guidance news when it runs.",
+    "figures": [],
+    "guidance": {
+      "status": "none",
+      "previous": "",
+      "current": "",
+      "commentary": ""
+    },
+    "explainer": "",
+    "source_url": "https://uk.advfn.com/stock-market/london/glencore-GLEN/share-news/Glencore-PLC-2026-Annual-Investor-Update/99847377",
+    "related_news_url": "https://news.google.com/search?q=%22Glencore%20plc%22",
+    "added_at": "2026-12-07T07:58:04.309033"
   },
   {
+    "announcement_id": "investegate:9910931",
+    "announcement_aliases": [
+      "advfn:99847372"
+    ],
+    "source_title": "",
+    "summary_status": "complete",
+    "publication_queued_at": "2026-12-07T20:53:56.773+00:00",
     "company": "CVS Group plc",
     "ticker": "CVSG",
     "publish_date": "07 December 2026",
@@ -3364,18 +3950,32 @@
     "time_period": "",
     "announcement_type": "Board / management change",
     "period_detail": "",
-    "priority": "medium",
+    "type_workings": "Type stated explicitly in the source document. [rns.json record]",
+    "body": "<ul><li><strong>CVS Group plc</strong> has appointed <strong>Paul Kenward</strong> as Chief Executive Officer, succeeding <strong>Richard Fairman</strong>, who announced his intention to retire on <strong>30 March 2026</strong>.</li><li>Kenward is expected to join CVS as an executive director in the <strong>second quarter of calendar 2027</strong>; Fairman remains CEO and continues to lead the business pending the transition.</li><li>Kenward joins from <strong>Associated British Foods</strong>, where he spent 20 years and has been Chief Executive of <strong>ABF Sugar</strong> (annual revenues of around <strong>£2 billion</strong>) since October 2022.</li><li>Chair <strong>David Wilton</strong> cited Kenward's credentials in scaling businesses as CVS enters its next phase of growth across the UK and Australia.</li><li>Announcement contains inside information and includes disclosures required under UK Listing Rules 6.4.6R and 6.4.8(1)R; an effective-date announcement under LR 6.4.7R will follow.</li></ul>",
     "source_format": "html",
-    "added_at": "2026-12-07T07:58:03.892579",
-    "announcement_id": "investegate:9910931",
-    "announcement_aliases": [
-      "advfn:99847372"
-    ],
-    "summary_status": "complete",
-    "publication_queued_at": "2026-12-07T20:53:56.773+00:00",
-    "locked": true
+    "headline": "CVS Group appoints Paul Kenward as CEO to succeed the retiring Richard Fairman, with Kenward expected to join as executive director in Q2 2027.",
+    "priority": "medium",
+    "priority_reason": "CEO succession at a FTSE 250 company is a significant management change, though the transition is well-signalled and over a year away.",
+    "figures": [],
+    "guidance": {
+      "status": "none",
+      "previous": "",
+      "current": "",
+      "commentary": ""
+    },
+    "explainer": "",
+    "source_url": "https://uk.advfn.com/stock-market/london/cvs-CVSG/share-news/CVS-Group-plc-CEO-succession/99847372",
+    "related_news_url": "https://news.google.com/search?q=%22CVS%20Group%20plc%22",
+    "added_at": "2026-12-07T07:58:03.892579"
   },
   {
+    "announcement_id": "investegate:9910886",
+    "announcement_aliases": [
+      "advfn:99847318"
+    ],
+    "source_title": "",
+    "summary_status": "complete",
+    "publication_queued_at": "2026-12-07T20:53:56.093+00:00",
     "company": "Topps Tiles PLC",
     "ticker": "TPT",
     "publish_date": "07 December 2026",
@@ -3383,19 +3983,113 @@
     "time_period": "FY to 26 September 2026 (52 weeks)",
     "announcement_type": "Annual results",
     "period_detail": "FY to 26 September 2026 (52 weeks)",
-    "priority": "high",
+    "type_workings": "Type stated explicitly in the source document. [rns.json record]",
+    "body": "<ul><li><strong>Revenue down 1.3% to £292.1m</strong> for the 52 weeks to <strong>26 September 2026</strong>, reflecting planned store closures at Topps Tiles and CTD and a challenging RMI market (down <strong>-1.5%</strong>).</li><li><strong>Adjusted profit before tax down 12.0% to £6.6m</strong>, in line with company-compiled consensus of <strong>£6.6m</strong>; statutory PBT was <strong>£0.9m</strong> (FY25: <strong>£8.3m</strong>) after closure, impairment, CMA, succession and restructuring costs.</li><li><strong>Adjusted EPS 2.47p</strong>, down <strong>11.5%</strong>; full-year dividend <strong>2.47p</strong> (final <strong>1.47p</strong>), a <strong>14.8%</strong> cut at a 100% payout ratio.</li><li><strong>Topps Tiles like-for-like sales down 0.1%</strong>, ahead of the market; <strong>Pro Tiler up 18.2%</strong> to a record year; online revenue rose to <strong>22.7%</strong> of sales (FY25: 19.0%).</li><li>Net debt <strong>£4.1m</strong>; <strong>£50m RCF refinanced</strong> in November 2026, committed to <strong>November 2029</strong>.</li><li>Medium-term targets <strong>maintained</strong> at <strong>£365m+ revenue</strong> and <strong>£30m+ adjusted PBT</strong>; FY27 like-for-likes down <strong>1.7%</strong> in the first nine weeks, with modest profit growth and c.<strong>£8m</strong> cumulative cost savings expected.</li></ul>",
     "source_format": "html",
-    "added_at": "2026-12-07T07:57:22.037977",
-    "announcement_id": "investegate:9910886",
-    "announcement_aliases": [
-      "advfn:99847318"
+    "headline": "Topps Tiles posts FY26 revenue of £292.1m, down 1.3%, with adjusted pre-tax profit down 12.0% to £6.6m, in line with consensus.",
+    "priority": "high",
+    "priority_reason": "Full-year audited results from a listed retailer, including current trading and medium-term targets.",
+    "figures": [
+      {
+        "metric": "Revenue",
+        "current": "£292.1m",
+        "prior": "not stated",
+        "change": "-1.3%",
+        "basis": "includes CTD in both years",
+        "note": "52 weeks to 26 September 2026"
+      },
+      {
+        "metric": "Adjusted profit before tax",
+        "current": "£6.6m",
+        "prior": "not stated",
+        "change": "-12.0%",
+        "basis": "APM, excludes significant items",
+        "note": "in line with consensus of £6.6m (range £6.5m-£6.7m)"
+      },
+      {
+        "metric": "Statutory profit before tax",
+        "current": "£0.9m",
+        "prior": "£8.3m",
+        "change": "not stated",
+        "basis": "",
+        "note": "includes closure, impairment, CMA, succession and restructuring costs"
+      },
+      {
+        "metric": "Adjusted EPS",
+        "current": "2.47p",
+        "prior": "not stated",
+        "change": "-11.5%",
+        "basis": "APM",
+        "note": ""
+      },
+      {
+        "metric": "Full-year dividend",
+        "current": "2.47p",
+        "prior": "not stated",
+        "change": "-14.8%",
+        "basis": "100% payout of adjusted EPS",
+        "note": "final dividend 1.47p"
+      },
+      {
+        "metric": "Group gross margin",
+        "current": "52.0%",
+        "prior": "not stated",
+        "change": "not stated",
+        "basis": "",
+        "note": "Topps Tiles and Pro Tiler each up year on year"
+      },
+      {
+        "metric": "Net debt",
+        "current": "£4.1m",
+        "prior": "not stated",
+        "change": "not stated",
+        "basis": "excludes IFRS 16 lease liabilities",
+        "note": "at period end"
+      },
+      {
+        "metric": "Topps Tiles like-for-like sales",
+        "current": "-0.1%",
+        "prior": "not stated",
+        "change": "not stated",
+        "basis": "",
+        "note": "ahead of RMI market down 1.5%"
+      },
+      {
+        "metric": "Pro Tiler revenue",
+        "current": "+18.2%",
+        "prior": "not stated",
+        "change": "not stated",
+        "basis": "",
+        "note": "record year"
+      },
+      {
+        "metric": "Online share of revenue",
+        "current": "22.7%",
+        "prior": "19.0%",
+        "change": "+4ppts",
+        "basis": "",
+        "note": ""
+      }
     ],
-    "summary_status": "complete",
-    "publication_queued_at": "2026-12-07T20:53:56.093+00:00",
-    "locked": true,
-    "guidance_locked": true
+    "guidance": {
+      "status": "maintained",
+      "previous": "Medium-term targets of £365m+ revenue and £30m+ Adjusted profit before tax",
+      "current": "Medium-term targets of £365m+ revenue and £30m+ Adjusted profit before tax maintained; FY27 expected to be second-half weighted with modest profit growth and c.£8m of cumulative cost savings",
+      "commentary": "The medium-term ambitions are unchanged. For FY27, management expects revenue to build through the year and modest profit growth, despite like-for-likes down 1.7% in the first nine weeks and ongoing cost inflation, supported by the cost reset programme delivering c.£8m of cumulative savings."
+    },
+    "explainer": "Revenue fell 1.3% to £292.1m, but the drop was largely planned — Topps Tiles and CTD closed stores during the year — and like-for-like sales at Topps Tiles were essentially flat (-0.1%), beating a repair-maintenance-improvement (RMI) market that shrank 1.5%. In other words, the underlying trading held up better than the headline revenue figure suggests, and both figures include CTD in the prior year to keep the comparison consistent.\n\nAdjusted profit before tax of £6.6m is a 'clean' measure that strips out one-off and non-trading items; it fell 12.0% but exactly matched analysts' consensus. The much lower statutory profit of £0.9m (versus £8.3m a year earlier) is what remains after those excluded costs — vacant-property and store-closure charges, impairments, CMA and management-change costs and restructuring — so the gap between £6.6m and £0.9m is essentially the cost of the transformation rather than a collapse in trading.\n\nThe dividend was cut 14.8% to 2.47p for the year, held at a policy of paying out 100% of adjusted EPS, with net debt a modest £4.1m and a newly refinanced £50m facility running to 2029.\n\nOn guidance, the medium-term targets of £365m+ revenue and £30m+ adjusted PBT are reaffirmed, not changed. The near-term signal is cautious: like-for-likes are running down 1.7% in the opening nine weeks of FY27 against weak consumer confidence and cost inflation, but management still expects modest profit growth, helped by c.£8m of cumulative cost savings, with performance weighted to the second half.",
+    "source_url": "https://uk.advfn.com/stock-market/london/topps-tiles-TPT/share-news/Topps-Tiles-PLC-Annual-Financial-Results/99847318",
+    "related_news_url": "https://news.google.com/search?q=%22Topps%20Tiles%20Plc%22",
+    "added_at": "2026-12-07T07:57:22.037977"
   },
   {
+    "announcement_id": "investegate:9910797",
+    "announcement_aliases": [
+      "advfn:99847283"
+    ],
+    "source_title": "",
+    "summary_status": "complete",
+    "publication_queued_at": "2026-12-07T20:53:52.757+00:00",
     "company": "Spire Healthcare Group plc",
     "ticker": "SPI",
     "publish_date": "07 December 2026",
@@ -3403,18 +4097,32 @@
     "time_period": "",
     "announcement_type": "Acquisition / deal",
     "period_detail": "",
-    "priority": "high",
+    "type_workings": "Type stated explicitly in the source document. [rns.json record]",
+    "body": "<ul><li><strong>Scheme of arrangement</strong> for the recommended final cash offer by <strong>Bidco</strong> (a consortium of <strong>Toscafund</strong>, <strong>THCP Advisory</strong> and <strong>Ares Management</strong>) has become <strong>effective</strong> today, following Court sanction on <strong>3 December 2026</strong>.</li><li>Scheme shareholders receive <strong>250 pence per share</strong> in cash, with the scheme record time set at <strong>6.00 p.m. on 4 December 2026</strong>; valid elections for the <strong>Alternative Offer</strong> get <strong>2.5 Rollover Securities</strong> per share instead.</li><li>Dealings in Spire shares <strong>suspended from 7.30 a.m. on 7 December 2026</strong>, with delisting from the Official List and cancellation of trading expected by <strong>8.00 a.m. on 8 December 2026</strong>.</li><li>Latest date for settlement of consideration is <strong>21 December 2026</strong>; share certificates have ceased to be valid and CREST entitlements cancelled on <strong>8 December 2026</strong>.</li><li>Board overhaul: <strong>Debbie White</strong>, <strong>Natalie Ceeney CBE</strong>, <strong>Jenny Kay</strong>, <strong>Dr Ronnie van der Merwe</strong>, <strong>Professor Cliff Shearman</strong>, <strong>Paula Bobbett</strong> and <strong>Jill Anderson</strong> have stepped down; <strong>Paolo Pieri</strong>, <strong>Shane Cobb</strong> and <strong>Henry Davies</strong> appointed.</li><li>Spire is no longer in an Offer Period under the Code, so dealing disclosure requirements no longer apply.</li></ul>",
     "source_format": "html",
-    "added_at": "2026-12-07T07:57:22.024768",
-    "announcement_id": "investegate:9910797",
-    "announcement_aliases": [
-      "advfn:99847283"
-    ],
-    "summary_status": "complete",
-    "publication_queued_at": "2026-12-07T20:53:52.757+00:00",
-    "locked": true
+    "headline": "Spire Healthcare's scheme of arrangement has become effective, delivering the consortium takeover at 250 pence cash per share.",
+    "priority": "high",
+    "priority_reason": "Completion of a recommended cash takeover with shares suspended today and delisting imminent.",
+    "figures": [],
+    "guidance": {
+      "status": "none",
+      "previous": "",
+      "current": "",
+      "commentary": ""
+    },
+    "explainer": "",
+    "source_url": "https://uk.advfn.com/stock-market/london/spire-healthcare-SPI/share-news/Spire-Healthcare-Group-PLC-Scheme-of-Arrangement-b/99847283",
+    "related_news_url": "https://news.google.com/search?q=%22Spire%20Healthcare%20Group%20plc%22",
+    "added_at": "2026-12-07T07:57:22.024768"
   },
   {
+    "announcement_id": "investegate:9911069",
+    "announcement_aliases": [
+      "advfn:99847509"
+    ],
+    "source_title": "",
+    "summary_status": "complete",
+    "publication_queued_at": "2026-12-07T20:53:57.863+00:00",
     "company": "Bytes Technology Group plc",
     "ticker": "BYIT",
     "publish_date": "07 December 2026",
@@ -3422,18 +4130,37 @@
     "time_period": "",
     "announcement_type": "Board / management change",
     "period_detail": "",
-    "priority": "medium",
+    "type_workings": "Type stated explicitly in the source document. [rns.json record]",
+    "body": "<ul><li><strong>Andy Kelly</strong> to join <strong>Bytes Technology Group plc</strong> as <strong>CFO</strong> and Executive Director, with effect from <strong>no later than 7 June 2027</strong>.</li><li>Kelly is currently <strong>CFO of Tracsis plc</strong>, the AIM-listed technology group, a role held since <strong>February 2021</strong>; earlier senior finance roles at <strong>Videndum plc</strong> (formerly Vitec), <strong>Anglo American plc</strong> and <strong>Carphone Warehouse/TalkTalk</strong>. Chartered Accountant (Deloitte-trained).</li><li>As flagged on <strong>12 May 2026</strong>, current combined CFO/COO <strong>Andrew Holden</strong> will transition to the dedicated <strong>COO</strong> role on Kelly's appointment, ensuring a smooth handover.</li><li>Routine Listing Rule 6.4.8R disclosure confirms <strong>no further details</strong> required; <strong>no impact</strong> on current trading or guidance.</li></ul>",
     "source_format": "html",
-    "added_at": "2026-12-07T07:56:31.826885",
-    "announcement_id": "investegate:9911069",
-    "announcement_aliases": [
-      "advfn:99847509"
-    ],
-    "summary_status": "complete",
-    "publication_queued_at": "2026-12-07T20:53:57.863+00:00",
-    "locked": true
+    "headline": "Bytes Technology Group appoints **Andrew 'Andy' Kelly** as Chief Financial Officer and Executive Director, effective no later than **7 June 2027**.",
+    "priority": "medium",
+    "priority_reason": "A new CFO appointment is a senior board change, but it is a planned, orderly succession with no financial or guidance impact.",
+    "figures": [],
+    "guidance": {
+      "status": "none",
+      "previous": "",
+      "current": "",
+      "commentary": ""
+    },
+    "explainer": "",
+    "source_url": "https://uk.advfn.com/stock-market/london/bytes-technology-BYIT/share-news/Bytes-Technology-Group-PLC-Appointment-of-Chief-Fi/99847509",
+    "related_news_url": "https://news.google.com/search?q=%22Bytes%20Technology%20Group%20plc%22",
+    "added_at": "2026-12-07T07:56:31.826885"
   },
   {
+    "announcement_id": "investegate:9908544",
+    "announcement_aliases": [
+      "advfn:99840547"
+    ],
+    "source_title": "Final Results",
+    "summary_status": "complete",
+    "source_published_at": "2026-12-04T07:00:00+00:00",
+    "discovered_at": "2026-12-07T20:44:09.265+00:00",
+    "fetched_at": "2026-12-07T20:44:09.265+00:00",
+    "summary_started_at": "2026-12-07T20:44:09.265+00:00",
+    "summary_completed_at": "2026-12-07T20:45:01.850Z",
+    "publication_queued_at": "2026-12-07T20:53:52.155+00:00",
     "company": "Schroder European Real Estate Investment Trust Ltd",
     "ticker": "SERE",
     "publish_date": "04 December 2026",
@@ -3441,20 +4168,88 @@
     "time_period": "FY to 30 September 2026",
     "announcement_type": "Annual results",
     "period_detail": "FY to 30 September 2026",
-    "priority": "high",
+    "type_workings": "Type stated explicitly in the source document. [rns.json record]",
+    "body": "<ul><li><strong>Managed wind-down</strong> under way after <strong>99.4%</strong> shareholder approval on <strong>3 September 2026</strong>; the Company will realise its portfolio in an orderly manner over an anticipated <strong>two to three years</strong>, repaying debt and returning capital.</li><li>Brokers appointed on five assets representing c.<strong>45%</strong> of portfolio value, targeting disposal within <strong>6–12 months</strong>; post-period end, contracts exchanged on the vacant <strong>Alkmaar</strong> asset with a second under exclusivity, aggregate proceeds <strong>€32.8m</strong> at a <strong>3.6%</strong> discount to September valuations.</li><li><strong>IFRS loss of €6.9m</strong> (FY25: €2.2m profit) and a <strong>negative NAV total return of 4.6%</strong>; NAV <strong>€139.5m / 106.2 cps</strong> (FY25 restated: €154.2m / 117.3 cps).</li><li>Direct property portfolio valued at <strong>€181.9m</strong>, down <strong>€12.8m / 6.6%</strong>, mainly from more conservative valuer assumptions on secondary offices.</li><li>Dividends declared <strong>5.65 cps</strong> (FY25: 5.90 cps), 92% covered by EPRA earnings ex-exceptionals; Q4 dividend cut to <strong>1.21 cps</strong> and future dividends will fall as the portfolio shrinks.</li><li>Accounts now prepared on a <strong>basis other than going concern</strong> given the committed wind-down; net LTV <strong>28%</strong>, and <strong>€14.9m</strong> ring-fenced against an unresolved <strong>French tax</strong> claim.</li></ul>",
     "source_format": "html",
-    "added_at": "2026-12-07T20:44:09.265+00:00",
-    "announcement_id": "investegate:9908544",
-    "announcement_aliases": [
-      "advfn:99840547"
+    "headline": "Schroder European Real Estate posts a full-year IFRS loss of €6.9m with NAV down to 106.2 cps as its shareholder-approved managed wind-down begins.",
+    "priority": "high",
+    "priority_reason": "Full-year results that also confirm a shareholder-approved managed wind-down, a non-going-concern accounting basis and a cut dividend — all material to the shares.",
+    "figures": [
+      {
+        "metric": "NAV per share",
+        "current": "106.2 euro cents",
+        "prior": "117.3 euro cents (restated)",
+        "change": "-9.5%",
+        "basis": "",
+        "note": "As at 30 September 2026 vs 30 September 2025"
+      },
+      {
+        "metric": "Net asset value",
+        "current": "€139.5m",
+        "prior": "€154.2m (restated)",
+        "change": "not stated",
+        "basis": "",
+        "note": "As at 30 September 2026"
+      },
+      {
+        "metric": "IFRS result after tax",
+        "current": "-€6.9m (loss)",
+        "prior": "€2.2m (profit)",
+        "change": "not stated",
+        "basis": "",
+        "note": "FY to 30 September 2026"
+      },
+      {
+        "metric": "EPRA earnings (after exceptionals)",
+        "current": "€6.6m",
+        "prior": "€6.7m",
+        "change": "not stated",
+        "basis": "after exceptional items",
+        "note": "€6.8m vs €7.3m before exceptional items"
+      },
+      {
+        "metric": "Dividends declared",
+        "current": "5.65 cps",
+        "prior": "5.90 cps",
+        "change": "not stated",
+        "basis": "",
+        "note": "Total for the year; 92% covered by EPRA earnings ex-exceptionals"
+      },
+      {
+        "metric": "NAV total return",
+        "current": "-4.6%",
+        "prior": "not stated",
+        "change": "not stated",
+        "basis": "",
+        "note": "FY to 30 September 2026"
+      },
+      {
+        "metric": "Direct property portfolio valuation",
+        "current": "€181.9m",
+        "prior": "€194.0m",
+        "change": "-6.6%",
+        "basis": "net of capex",
+        "note": "Independent valuation, down €12.8m"
+      },
+      {
+        "metric": "Net loan-to-value",
+        "current": "28%",
+        "prior": "not stated",
+        "change": "not stated",
+        "basis": "31% gross of cash",
+        "note": "As at 30 September 2026"
+      }
     ],
-    "summary_status": "complete",
-    "source_published_at": "2026-12-04T07:00:00+00:00",
-    "discovered_at": "2026-12-07T20:44:09.265+00:00",
-    "summary_completed_at": "2026-12-07T20:45:01.850Z",
-    "publication_queued_at": "2026-12-07T20:53:52.155+00:00",
-    "locked": true,
-    "guidance_locked": true
+    "guidance": {
+      "status": "lowered",
+      "previous": "Quarterly dividends of 1.48 cps (three paid in the year); FY25 total 5.90 cps",
+      "current": "Fourth interim dividend cut to 1.21 cps; FY total 5.65 cps, and 'future dividends will reflect the amount of income and EPRA earnings generated by the portfolio' with the expectation that 'as the portfolio reduces, so too will the dividend'",
+      "commentary": "There is no earnings guidance in the conventional sense — the Company is now in managed wind-down. The dividend has been explicitly set on a downward path: the Q4 payment was cut to 100% of final-quarter EPRA earnings and the Board states dividends will shrink alongside the disposing portfolio."
+    },
+    "explainer": "This is a full-year results statement, but the headline event is strategic rather than financial: on 3 September 2026 shareholders voted overwhelmingly (99.4%) to put the trust into a managed wind-down. Rather than continuing as a going concern, the Company will now sell its 14 Continental-European properties over roughly two to three years, repay its five loans and return the cash to shareholders. As a direct consequence, the accounts are prepared on a 'basis other than going concern' — an accounting flag that the business is being wound up, not a signal that it cannot pay its bills.\n\nThe reported numbers reflect that backdrop. The €6.9m IFRS loss (versus a €2.2m profit last year) is driven by a €12.8m, or 6.6%, write-down of the property portfolio to €181.9m, which more than offset the rental income the trust still earns. Management stress that the fall came from valuers adopting more cautious assumptions — especially on secondary offices — against a weak transaction market and higher bond yields, rather than from the buildings themselves performing badly. Underlying EPRA earnings (a property-sector measure of recurring rental profit) were broadly stable at €6.6m. Note the prior-year NAV has been restated down by €2.5m to €154.2m / 117.3 cps to correct historic service-charge accounting, so the year-on-year NAV comparison starts from that adjusted figure.\n\nOn distributions, the dividend has been cut and put on a declining track: the fourth-quarter payout was reduced to 1.21 cps (100% of that quarter's EPRA earnings) and the Board says future dividends will follow income down as assets are sold. Investors should read this as income steadily falling, with the return increasingly coming as lump-sum capital returns from disposals instead.\n\nTwo items warrant watching. First, post-period-end sales are progressing — Alkmaar is exchanged and a second asset is under exclusivity, together €32.8m but at a 3.6% discount to September valuations, a reminder that realisation prices may lag book value. Second, a disputed French tax claim of €14.9m remains unresolved; the Board has recognised no provision but has ring-fenced the full amount in cash, so it is a known contingent liability sitting against the capital eventually available to shareholders.",
+    "source_url": "https://www.investegate.co.uk/announcement/rns/schroder-european-real-estate-investment-trust--sere/final-results/9908544",
+    "related_news_url": "https://news.google.com/search?q=%22Schroder%20European%20Real%20Estate%20Investment%20Trust%22",
+    "added_at": "2026-12-07T20:44:09.265+00:00"
   },
   {
     "company": "Costain Group PLC",
@@ -3690,10 +4485,23 @@
     "time_period": "",
     "announcement_type": "Fundraising / debt issuance",
     "period_detail": "",
-    "priority": "medium",
+    "type_workings": "Type stated explicitly in the source document. [rns.json record]",
+    "body": "<ul><li><strong>JSC TBC Bank</strong> privately placed <strong>USD 75m</strong> of <strong>Perpetual Subordinated Callable Notes</strong> in Georgia on <strong>3 December 2026</strong>.</li><li>Notes carry a coupon of <strong>9.25%</strong> per annum, payable semi-annually, and are callable from the <strong>fifth anniversary</strong> of issue.</li><li>Intended to qualify as <strong>Additional Tier 1 (AT1) capital</strong>, subject to approval by the <strong>National Bank of Georgia</strong>.</li><li><strong>TBC Capital</strong>, the group's investment banking and brokerage subsidiary, acted as sole placement agent.</li><li>Routine capital-management action — <strong>no impact</strong> on trading or guidance; TBC Group is a <strong>FTSE 250</strong> London-listed financial services group operating in Georgia and Uzbekistan.</li></ul>",
     "source_format": "html",
-    "added_at": "2026-12-07T07:56:31.779441",
-    "locked": true
+    "headline": "TBC Bank's Georgian subsidiary privately placed USD 75m of perpetual subordinated notes at a 9.25% coupon, intended to qualify as Additional Tier 1 capital.",
+    "priority": "medium",
+    "priority_reason": "A capital-raising transaction, but a modest USD 75m private placement of subordinated debt with no impact on equity holders or guidance.",
+    "figures": [],
+    "guidance": {
+      "status": "none",
+      "previous": "",
+      "current": "",
+      "commentary": ""
+    },
+    "explainer": "",
+    "source_url": "https://uk.advfn.com/stock-market/london/tbc-bank-TBCG/share-news/TBC-Bank-Group-PLC-JSC-TBC-Bank-Places-USD-75mln-P/99844198",
+    "related_news_url": "https://news.google.com/search?q=%22TBC%20Bank%20Group%20PLC%22",
+    "added_at": "2026-12-07T07:56:31.779441"
   },
   {
     "company": "Meta Platforms Inc",
