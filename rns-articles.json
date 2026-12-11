@@ -1,5 +1,41 @@
 [
   {
+    "company": "Hikma Pharmaceuticals",
+    "ticker": "HIK",
+    "publish_date": "11 December 2026",
+    "date_iso": "2026-12-11",
+    "time_period": "",
+    "announcement_type": "Announcement",
+    "period_detail": "",
+    "priority": "medium",
+    "source_format": "html",
+    "added_at": "2026-12-11T07:55:50.471+00:00",
+    "announcement_id": "advfn:99882996",
+    "announcement_aliases": [],
+    "summary_status": "pending",
+    "discovered_at": "2026-12-11T07:55:50.471+00:00",
+    "publication_queued_at": "2026-12-11T07:55:55.605+00:00",
+    "locked": true
+  },
+  {
+    "company": "Segro PLC",
+    "ticker": "SGRO",
+    "publish_date": "11 December 2026",
+    "date_iso": "2026-12-11",
+    "time_period": "",
+    "announcement_type": "Announcement",
+    "period_detail": "",
+    "priority": "medium",
+    "source_format": "html",
+    "added_at": "2026-12-11T07:55:50.461+00:00",
+    "announcement_id": "advfn:99882958",
+    "announcement_aliases": [],
+    "summary_status": "pending",
+    "discovered_at": "2026-12-11T07:55:50.461+00:00",
+    "publication_queued_at": "2026-12-11T07:55:54.929+00:00",
+    "locked": true
+  },
+  {
     "company": "GSK",
     "ticker": "GSK",
     "publish_date": "11 December 2026",
@@ -71,12 +107,14 @@
     "source_format": "html",
     "added_at": "2026-12-11T07:01:28.759+00:00",
     "announcement_id": "investegate:9920587",
-    "announcement_aliases": [],
+    "announcement_aliases": [
+      "advfn:99883083"
+    ],
     "summary_status": "complete",
     "source_published_at": "2026-12-11T07:00:00+00:00",
-    "discovered_at": "2026-12-11T07:01:28.759+00:00",
+    "discovered_at": "2026-12-11T07:55:50.436+00:00",
     "summary_completed_at": "2026-12-11T07:01:42.683Z",
-    "publication_queued_at": "2026-12-11T07:01:50.568+00:00",
+    "publication_queued_at": "2026-12-11T07:55:55.919+00:00",
     "locked": true
   },
   {
@@ -111,12 +149,14 @@
     "source_format": "html",
     "added_at": "2026-12-11T07:00:48.706+00:00",
     "announcement_id": "investegate:9920417",
-    "announcement_aliases": [],
+    "announcement_aliases": [
+      "advfn:99882956"
+    ],
     "summary_status": "complete",
     "source_published_at": "2026-12-11T07:00:00+00:00",
-    "discovered_at": "2026-12-11T07:00:48.706+00:00",
+    "discovered_at": "2026-12-11T07:55:50.449+00:00",
     "summary_completed_at": "2026-12-11T07:01:26.376Z",
-    "publication_queued_at": "2026-12-11T07:01:49.609+00:00",
+    "publication_queued_at": "2026-12-11T07:55:54.609+00:00",
     "locked": true,
     "guidance_locked": true
   },
