@@ -2,6 +2,24 @@
   "_comment": "Trading Log registry. Newest first. Rebuild the index and the front-page teaser with: python build-trading-log.py. Register a new entry page (root HTML tagged tile-variant=trading-log) with: python build-trading-log.py --add <file.html>. 'url' is the branded address the row links to; 'source' is the Pages copy (null for entries stored only in Base44). 'time' is the UK time the note went live.",
   "entries": [
     {
+      "slug": "ftse-350-holding-up-cash-over-defensives",
+      "date": "2026-12-11",
+      "time": "11:22",
+      "tag": "Market view",
+      "tickers": [
+        "NASDAQ",
+        "FTSE 350",
+        "US RATES"
+      ],
+      "companies": "Nasdaq 100, FTSE 350, Federal Reserve",
+      "title": "The FTSE 350 is holding up. I still prefer cash to defensives.",
+      "why": "The Nasdaq 100 is down -13.2% since 15 October while the FTSE 350 is up 0.3%, helped by utilities and a technology weighting of only 2.76%. I'd still be nervous about moving into defensives. My preference remains towards cash.",
+      "url": "https://equityandmarketsinsight.com/TradeDetail?slug=ftse-350-holding-up-cash-over-defensives",
+      "source": "ftse-350-holding-up-cash-over-defensives.html",
+      "readMinutes": 3,
+      "related": null
+    },
+    {
       "slug": "uk-gdp-october-2026-what-is-really-stalling",
       "date": "2026-12-11",
       "time": "14:55",
