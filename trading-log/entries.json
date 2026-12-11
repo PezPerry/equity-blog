@@ -2,6 +2,22 @@
   "_comment": "Trading Log registry. Newest first. Rebuild the index and the front-page teaser with: python build-trading-log.py. Register a new entry page (root HTML tagged tile-variant=trading-log) with: python build-trading-log.py --add <file.html>. 'url' is the branded address the row links to; 'source' is the Pages copy (null for entries stored only in Base44). 'time' is the UK time the note went live.",
   "entries": [
     {
+      "slug": "uk-gdp-october-2026-what-is-really-stalling",
+      "date": "2026-12-11",
+      "time": "14:55",
+      "tag": "Market view",
+      "tickers": [
+        "UK GDP"
+      ],
+      "companies": "UK economy, Office for National Statistics",
+      "title": "UK GDP: what is really stalling?",
+      "why": "UK GDP was flat in October but grew +0.6% over three months. Motor dealers and repairs explain most of the latest weakness. Private new housing, down -6.2%, is the more sustained problem.",
+      "url": "https://equityandmarketsinsight.com/TradeDetail?slug=uk-gdp-october-2026-what-is-really-stalling",
+      "source": "uk-gdp-october-2026-what-is-really-stalling.html",
+      "readMinutes": 6,
+      "related": null
+    },
+    {
       "slug": "housebuilders-vistry-cash-call",
       "date": "2026-11-30",
       "time": "09:20",
