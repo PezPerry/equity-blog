@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T12:01:21.326+00:00",
+  "generated_at": "2026-12-14T12:01:48.368+00:00",
   "window_start": "2026-12-07",
   "records": [
     {
@@ -15,10 +15,10 @@
       "added_at": "2026-12-14T12:01:15.104+00:00",
       "announcement_id": "investegate:9924222",
       "announcement_aliases": [],
-      "summary_status": "pending",
+      "summary_status": "review_required",
       "source_published_at": "2026-12-14T11:59:00+00:00",
       "discovered_at": "2026-12-14T12:01:15.104+00:00",
-      "publication_queued_at": "2026-12-14T12:01:18.284+00:00",
+      "publication_queued_at": "2026-12-14T12:01:46.929+00:00",
       "locked": true
     },
     {
@@ -27,17 +27,18 @@
       "publish_date": "14 December 2026",
       "date_iso": "2026-12-14",
       "time_period": "",
-      "announcement_type": "Results",
+      "announcement_type": "AGM statement",
       "period_detail": "",
-      "priority": "high",
+      "priority": "low",
       "source_format": "html",
       "added_at": "2026-12-14T12:01:15.090+00:00",
       "announcement_id": "investegate:9924223",
       "announcement_aliases": [],
-      "summary_status": "pending",
+      "summary_status": "complete",
       "source_published_at": "2026-12-14T12:00:00+00:00",
       "discovered_at": "2026-12-14T12:01:15.090+00:00",
-      "publication_queued_at": "2026-12-14T12:01:18.461+00:00",
+      "summary_completed_at": "2026-12-14T12:01:29.928Z",
+      "publication_queued_at": "2026-12-14T12:01:47.064+00:00",
       "locked": true
     },
     {
