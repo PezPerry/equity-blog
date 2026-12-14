@@ -1,7 +1,7 @@
 {
  "snapshot_version": 1,
- "generated_at_utc": "2026-12-13T07:00:09.072295+00:00",
- "synced_at_utc": "2026-12-13T07:10:02+00:00",
+ "generated_at_utc": "2026-12-14T07:00:11.357145+00:00",
+ "synced_at_utc": "2026-12-14T07:10:05+00:00",
  "note": "Latest prices, checked about once an hour and possibly delayed, compared with the last completed close.",
  "instruments": [
   {
@@ -16,7 +16,7 @@
    "previous_date": "2026-12-10",
    "direction": "Down",
    "description": "Falling",
-   "status": "Market closed",
+   "status": "Latest completed session",
    "roll_warning": null,
    "live": null
   },
@@ -32,7 +32,7 @@
    "previous_date": "2026-12-10",
    "direction": "Up",
    "description": "Rising",
-   "status": "Market closed",
+   "status": "Latest completed session",
    "roll_warning": null,
    "live": null
   },
@@ -48,7 +48,7 @@
    "previous_date": "2026-12-10",
    "direction": "Down",
    "description": "Anxiety easing",
-   "status": "Market closed",
+   "status": "Latest completed session",
    "roll_warning": null,
    "live": null
   },
@@ -56,17 +56,25 @@
    "id": "brent",
    "name": "Brent crude futures",
    "units": "USD per barrel",
-   "latest": 83.04000091552734,
+   "latest": 84.7699966430664,
    "previous": 90.18000030517578,
-   "change": -0.0791749763305184,
+   "change": -0.05999116925927617,
    "score": -1.0,
    "observation_date": "2026-12-11",
    "previous_date": "2026-12-10",
    "direction": "Down",
    "description": "Falling strongly",
-   "status": "Market closed",
+   "status": "Latest completed session",
    "roll_warning": "Rolling front-contract series: expiry/roll can cause artificial daily jumps. Yahoo does not supply a verified daily contract mapping here, so no roll adjustment is claimed. Closes are not guaranteed official settlements.",
-   "live": null
+   "live": {
+    "price": 83.96,
+    "change": -0.009555227971483782,
+    "score": -0.17326324758747894,
+    "as_at_utc": "2026-12-14T07:00:01+00:00",
+    "session_date": "2026-12-14",
+    "direction": "Down",
+    "description": "Falling slightly"
+   }
   },
   {
    "id": "gas",
@@ -80,9 +88,17 @@
    "previous_date": "2026-12-10",
    "direction": "Down",
    "description": "Little changed",
-   "status": "Market closed",
+   "status": "Latest completed session",
    "roll_warning": "Rolling front-contract series: expiry/roll can cause artificial daily jumps. Yahoo does not supply a verified daily contract mapping here, so no roll adjustment is claimed. Closes are not guaranteed official settlements.",
-   "live": null
+   "live": {
+    "price": 3.915,
+    "change": -0.014102230357500023,
+    "score": -0.1950009699158464,
+    "as_at_utc": "2026-12-14T07:00:12+00:00",
+    "session_date": "2026-12-14",
+    "direction": "Down",
+    "description": "Falling slightly"
+   }
   },
   {
    "id": "gold",
@@ -96,9 +112,17 @@
    "previous_date": "2026-12-10",
    "direction": "Down",
    "description": "Little changed",
-   "status": "Market closed",
+   "status": "Latest completed session",
    "roll_warning": "Rolling front-contract series: expiry/roll can cause artificial daily jumps. Yahoo does not supply a verified daily contract mapping here, so no roll adjustment is claimed. Closes are not guaranteed official settlements.",
-   "live": null
+   "live": {
+    "price": 3729.6,
+    "change": -0.0037663144364604717,
+    "score": -0.11798600052805633,
+    "as_at_utc": "2026-12-14T07:00:13+00:00",
+    "session_date": "2026-12-14",
+    "direction": "Down",
+    "description": "Falling slightly"
+   }
   },
   {
    "id": "pound",
@@ -112,9 +136,17 @@
    "previous_date": "2026-12-10",
    "direction": "Down",
    "description": "Weakening",
-   "status": "Market closed",
+   "status": "Latest completed session",
    "roll_warning": null,
-   "live": null
+   "live": {
+    "price": 101.60803823110153,
+    "change": -0.0009258886334441163,
+    "score": -0.23829279330538908,
+    "as_at_utc": "2026-12-14T07:09:42+00:00",
+    "session_date": "2026-12-14",
+    "direction": "Down",
+    "description": "Weakening slightly"
+   }
   },
   {
    "id": "dollar",
@@ -128,9 +160,17 @@
    "previous_date": "2026-12-10",
    "direction": "Down",
    "description": "Weakening slightly",
-   "status": "Market closed",
+   "status": "Latest completed session",
    "roll_warning": null,
-   "live": null
+   "live": {
+    "price": 105.535,
+    "change": 0.00023692411395503932,
+    "score": 0.03702183277704843,
+    "as_at_utc": "2026-12-14T07:00:13+00:00",
+    "session_date": "2026-12-14",
+    "direction": "Up",
+    "description": "Little changed"
+   }
   }
  ]
 }
