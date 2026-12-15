@@ -1,5 +1,41 @@
 [
   {
+    "company": "AstraZeneca",
+    "ticker": "AZN",
+    "publish_date": "15 December 2026",
+    "date_iso": "2026-12-15",
+    "time_period": "",
+    "announcement_type": "Announcement",
+    "period_detail": "",
+    "priority": "medium",
+    "source_format": "html",
+    "added_at": "2026-12-15T07:55:58.281+00:00",
+    "announcement_id": "advfn:99899779",
+    "announcement_aliases": [],
+    "summary_status": "pending",
+    "discovered_at": "2026-12-15T07:55:58.281+00:00",
+    "publication_queued_at": "2026-12-15T07:56:02.684+00:00",
+    "locked": true
+  },
+  {
+    "company": "Endeavour Mining",
+    "ticker": "EDV",
+    "publish_date": "15 December 2026",
+    "date_iso": "2026-12-15",
+    "time_period": "",
+    "announcement_type": "Announcement",
+    "period_detail": "",
+    "priority": "medium",
+    "source_format": "html",
+    "added_at": "2026-12-15T07:55:58.090+00:00",
+    "announcement_id": "advfn:99899704",
+    "announcement_aliases": [],
+    "summary_status": "pending",
+    "discovered_at": "2026-12-15T07:55:58.090+00:00",
+    "publication_queued_at": "2026-12-15T07:56:02.076+00:00",
+    "locked": true
+  },
+  {
     "company": "Prudential PLC",
     "ticker": "PRU",
     "publish_date": "15 December 2026",
@@ -31,12 +67,14 @@
     "source_format": "html",
     "added_at": "2026-12-15T07:01:16.207+00:00",
     "announcement_id": "investegate:9925419",
-    "announcement_aliases": [],
+    "announcement_aliases": [
+      "advfn:99899922"
+    ],
     "summary_status": "complete",
     "source_published_at": "2026-12-15T07:00:00+00:00",
-    "discovered_at": "2026-12-15T07:01:16.207+00:00",
+    "discovered_at": "2026-12-15T07:55:58.295+00:00",
     "summary_completed_at": "2026-12-15T07:01:41.813Z",
-    "publication_queued_at": "2026-12-15T07:01:45.514+00:00",
+    "publication_queued_at": "2026-12-15T07:56:03.520+00:00",
     "locked": true,
     "guidance_locked": true
   },
@@ -72,12 +110,14 @@
     "source_format": "html",
     "added_at": "2026-12-15T07:00:36.786+00:00",
     "announcement_id": "investegate:9925196",
-    "announcement_aliases": [],
+    "announcement_aliases": [
+      "advfn:99899734"
+    ],
     "summary_status": "complete",
     "source_published_at": "2026-12-15T07:00:00+00:00",
-    "discovered_at": "2026-12-15T07:00:36.786+00:00",
+    "discovered_at": "2026-12-15T07:55:58.238+00:00",
     "summary_completed_at": "2026-12-15T07:01:04.476Z",
-    "publication_queued_at": "2026-12-15T07:01:23.368+00:00",
+    "publication_queued_at": "2026-12-15T07:56:02.518+00:00",
     "locked": true
   },
   {
@@ -150,12 +190,14 @@
     "source_format": "html",
     "added_at": "2026-12-15T07:00:36.258+00:00",
     "announcement_id": "investegate:9925246",
-    "announcement_aliases": [],
+    "announcement_aliases": [
+      "advfn:99899792"
+    ],
     "summary_status": "complete",
     "source_published_at": "2026-12-15T07:00:00+00:00",
-    "discovered_at": "2026-12-15T07:00:36.258+00:00",
+    "discovered_at": "2026-12-15T07:55:58.258+00:00",
     "summary_completed_at": "2026-12-15T07:00:50.650Z",
-    "publication_queued_at": "2026-12-15T07:00:55.473+00:00",
+    "publication_queued_at": "2026-12-15T07:56:03.010+00:00",
     "locked": true
   },
   {
