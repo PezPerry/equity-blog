@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T12:01:25.732+00:00",
+  "generated_at": "2026-12-15T12:01:54.470+00:00",
   "window_start": "2026-12-08",
   "records": [
     {
@@ -7,19 +7,21 @@
       "ticker": "BP.",
       "publish_date": "15 December 2026",
       "date_iso": "2026-12-15",
-      "time_period": "",
-      "announcement_type": "Announcement",
-      "period_detail": "",
+      "time_period": "Q4 and FY 2026; FY 2027",
+      "announcement_type": "Trading update",
+      "period_detail": "Q4 and FY 2026; FY 2027",
       "priority": "high",
       "source_format": "html",
       "added_at": "2026-12-15T12:01:22.532+00:00",
       "announcement_id": "investegate:9926885",
       "announcement_aliases": [],
-      "summary_status": "pending",
+      "summary_status": "complete",
       "source_published_at": "2026-12-15T12:01:00+00:00",
       "discovered_at": "2026-12-15T12:01:22.532+00:00",
-      "publication_queued_at": "2026-12-15T12:01:24.930+00:00",
-      "locked": true
+      "summary_completed_at": "2026-12-15T12:01:50.313Z",
+      "publication_queued_at": "2026-12-15T12:01:53.027+00:00",
+      "locked": true,
+      "guidance_locked": true
     },
     {
       "company": "BP PLC",
