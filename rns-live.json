@@ -1,7 +1,25 @@
 {
-  "generated_at": "2026-12-15T10:27:23.634+00:00",
+  "generated_at": "2026-12-15T10:55:50.627+00:00",
   "window_start": "2026-12-08",
   "records": [
+    {
+      "company": "Pennon Group",
+      "ticker": "PNN",
+      "publish_date": "15 December 2026",
+      "date_iso": "2026-12-15",
+      "time_period": "",
+      "announcement_type": "Announcement",
+      "period_detail": "",
+      "priority": "medium",
+      "source_format": "html",
+      "added_at": "2026-12-15T10:55:46.300+00:00",
+      "announcement_id": "advfn:99902896",
+      "announcement_aliases": [],
+      "summary_status": "pending",
+      "discovered_at": "2026-12-15T10:55:46.300+00:00",
+      "publication_queued_at": "2026-12-15T10:55:49.494+00:00",
+      "locked": true
+    },
     {
       "company": "Pennon Group",
       "ticker": "PNN",
@@ -34,12 +52,14 @@
       "source_format": "html",
       "added_at": "2026-12-15T10:01:21.859+00:00",
       "announcement_id": "investegate:9926431",
-      "announcement_aliases": [],
+      "announcement_aliases": [
+        "advfn:99902239"
+      ],
       "summary_status": "complete",
       "source_published_at": "2026-12-15T10:00:00+00:00",
-      "discovered_at": "2026-12-15T10:01:21.859+00:00",
+      "discovered_at": "2026-12-15T10:55:46.312+00:00",
       "summary_completed_at": "2026-12-15T10:01:36.106Z",
-      "publication_queued_at": "2026-12-15T10:01:48.740+00:00",
+      "publication_queued_at": "2026-12-15T10:55:49.297+00:00",
       "locked": true
     },
     {
