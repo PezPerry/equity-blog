@@ -11,6 +11,7 @@ else about them.
 | `run-hidden.js` | Launcher. Starts a `.ps1`, `.py`, `.cmd`, `.bat` or `.exe` with its console hidden, logs its output beside it, passes its exit code back to Task Scheduler. |
 | `Convert-TasksToHidden.ps1` | Re-points existing tasks through the launcher in bulk. Dry run by default, backs every task up first. |
 | `install.ps1` | One-shot runner: downloads the two files above, smoke-tests the launcher, runs the converter, lists what is left. |
+| `no_subprocess_windows.py` | For jobs started by `pythonw.exe`: hides the console windows their own `subprocess` children would otherwise flash. See the pythonw section below. |
 
 ## Quickest route: one line on the RemotePC
 
@@ -88,26 +89,68 @@ are passed on. Output goes to `job.log` next to the script.
 
 ## Jobs that start from pythonw.exe
 
-`pythonw.exe` has no console, so every console program it launches (`powershell.exe`,
-`python.exe`, `git.exe`) gets a brand new, visible window. The Task Scheduler change does
-not help there; the fix is in the Python script itself. Pasting this near the top makes
-every `subprocess` call in that script windowless:
+`pythonw.exe` has no console, so the task itself is silent and the converter above
+skips it. But every console program such a script launches (`powershell.exe`,
+`python.exe`, `git.exe`, `ffmpeg`, a `.bat`) is still handed a brand new, visible
+window that steals focus the moment it appears. The Task Scheduler change cannot touch
+those child windows; the fix is on the Python side.
 
-```python
-import subprocess, functools
+`no_subprocess_windows.py` is that fix. It patches `subprocess.Popen` so every child is
+created with `CREATE_NO_WINDOW` — unless the caller explicitly asked for its own console
+(`CREATE_NEW_CONSOLE`) or a detached process (`DETACHED_PROCESS`), which Windows will not
+combine with it. `subprocess.run` / `call` / `check_output` / `Popen` all go through
+`Popen`, so one patch covers them all. It is Windows-only and a no-op elsewhere, and
+importing it twice patches once.
 
-if hasattr(subprocess, "CREATE_NO_WINDOW"):          # Windows only
-    _popen_init = subprocess.Popen.__init__
+On the RemotePC these pythonw tasks are the ones it is for:
 
-    @functools.wraps(_popen_init)
-    def _quiet_init(self, *args, **kwargs):
-        kwargs["creationflags"] = kwargs.get("creationflags", 0) | subprocess.CREATE_NO_WINDOW
-        _popen_init(self, *args, **kwargs)
+- Group Mission Control Runner
+- MasterControl Watcher
+- MasterControl Social Publisher Preflight
+- Plaud Doorbell
+- Plaud Gmail Puller
 
-    subprocess.Popen.__init__ = _quiet_init
+Download it alongside the other tools:
+
+```powershell
+$base = 'https://raw.githubusercontent.com/PezPerry/equity-blog/main/tools/windows'
+Invoke-WebRequest -UseBasicParsing "$base/no_subprocess_windows.py" -OutFile C:\Automation\no_subprocess_windows.py
 ```
 
-`os.system()` is not covered; replace it with `subprocess.run(...)` where it is used.
+Then pick one of two ways to apply it.
+
+**A. Global, no script edits (simplest).** Copy it to the Python install's
+`site-packages` as `sitecustomize.py`; Python imports that automatically at startup, so
+every pythonw job is covered without being touched. Find the folder and copy:
+
+```powershell
+$sp = python -c "import site; print(site.getsitepackages()[0])"
+Copy-Item C:\Automation\no_subprocess_windows.py (Join-Path $sp 'sitecustomize.py')
+```
+
+(If a `sitecustomize.py` already exists there, add `import no_subprocess_windows` to it
+instead of overwriting, and keep `no_subprocess_windows.py` on the path.) This affects
+every Python process on that machine — which is what you want on a box that only runs
+these jobs, but keep it in mind if you ever use that Python interactively.
+
+**B. Per script, explicit.** Put `no_subprocess_windows.py` where the script can import it
+(the same folder, or any folder on `PYTHONPATH`) and make this the script's **first**
+import, before anything that might spawn a child:
+
+```python
+import no_subprocess_windows  # noqa: F401
+```
+
+Verify from a `pythonw`-style process (no console of its own) that a child no longer
+shows a window:
+
+```powershell
+pythonw -c "import sys; sys.path.insert(0,'C:\Automation'); import no_subprocess_windows; import subprocess; subprocess.run(['cmd','/c','echo hi'])"
+```
+
+No window should flash. `os.system()` and `os.popen()` are not covered (they do not go
+through `subprocess.Popen`); replace those with `subprocess.run(...)` where a script uses
+them.
 
 ## If a window still flashes
 
