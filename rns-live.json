@@ -1,7 +1,25 @@
 {
-  "generated_at": "2026-12-16T14:30:39.447+00:00",
+  "generated_at": "2026-12-16T14:56:13.152+00:00",
   "window_start": "2026-12-09",
   "records": [
+    {
+      "company": "Kingfisher PLC",
+      "ticker": "KGF",
+      "publish_date": "16 December 2026",
+      "date_iso": "2026-12-16",
+      "time_period": "",
+      "announcement_type": "Announcement",
+      "period_detail": "",
+      "priority": "medium",
+      "source_format": "html",
+      "added_at": "2026-12-16T14:56:04.261+00:00",
+      "announcement_id": "advfn:99914328",
+      "announcement_aliases": [],
+      "summary_status": "pending",
+      "discovered_at": "2026-12-16T14:56:04.261+00:00",
+      "publication_queued_at": "2026-12-16T14:56:12.065+00:00",
+      "locked": true
+    },
     {
       "company": "Kenmare Resources PLC",
       "ticker": "KMR",
@@ -53,12 +71,14 @@
       "source_format": "html",
       "added_at": "2026-12-16T14:01:09.025+00:00",
       "announcement_id": "investegate:9929597",
-      "announcement_aliases": [],
+      "announcement_aliases": [
+        "advfn:99914102"
+      ],
       "summary_status": "complete",
       "source_published_at": "2026-12-16T14:00:00+00:00",
-      "discovered_at": "2026-12-16T14:01:09.025+00:00",
+      "discovered_at": "2026-12-16T14:56:04.273+00:00",
       "summary_completed_at": "2026-12-16T14:01:23.384Z",
-      "publication_queued_at": "2026-12-16T14:01:36.507+00:00",
+      "publication_queued_at": "2026-12-16T14:56:11.970+00:00",
       "locked": true
     },
     {
