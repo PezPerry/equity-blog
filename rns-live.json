@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T12:00:19.532+00:00",
+  "generated_at": "2026-12-17T12:00:43.313+00:00",
   "window_start": "2026-12-10",
   "records": [
     {
@@ -7,18 +7,19 @@
       "ticker": "MAB",
       "publish_date": "17 December 2026",
       "date_iso": "2026-12-17",
-      "time_period": "",
-      "announcement_type": "Announcement",
-      "period_detail": "",
-      "priority": "medium",
+      "time_period": "FY2026",
+      "announcement_type": "Annual report publication",
+      "period_detail": "FY2026",
+      "priority": "low",
       "source_format": "html",
       "added_at": "2026-12-17T12:00:15.319+00:00",
       "announcement_id": "investegate:9931647",
       "announcement_aliases": [],
-      "summary_status": "pending",
+      "summary_status": "complete",
       "source_published_at": "2026-12-17T12:00:00+00:00",
       "discovered_at": "2026-12-17T12:00:15.319+00:00",
-      "publication_queued_at": "2026-12-17T12:00:18.092+00:00",
+      "summary_completed_at": "2026-12-17T12:00:28.395Z",
+      "publication_queued_at": "2026-12-17T12:00:42.370+00:00",
       "locked": true
     },
     {
