@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T07:00:34.689+00:00",
+  "generated_at": "2026-12-17T07:01:02.396+00:00",
   "window_start": "2026-12-10",
   "records": [
     {
@@ -8,17 +8,18 @@
       "publish_date": "17 December 2026",
       "date_iso": "2026-12-17",
       "time_period": "",
-      "announcement_type": "Announcement",
+      "announcement_type": "Corporate update",
       "period_detail": "",
-      "priority": "medium",
+      "priority": "low",
       "source_format": "html",
       "added_at": "2026-12-17T07:00:31.454+00:00",
       "announcement_id": "investegate:9930000",
       "announcement_aliases": [],
-      "summary_status": "pending",
+      "summary_status": "complete",
       "source_published_at": "2026-12-17T07:00:00+00:00",
       "discovered_at": "2026-12-17T07:00:31.454+00:00",
-      "publication_queued_at": "2026-12-17T07:00:33.630+00:00",
+      "summary_completed_at": "2026-12-17T07:00:48.587Z",
+      "publication_queued_at": "2026-12-17T07:01:01.242+00:00",
       "locked": true
     },
     {
@@ -26,19 +27,21 @@
       "ticker": "BNZL",
       "publish_date": "17 December 2026",
       "date_iso": "2026-12-17",
-      "time_period": "",
-      "announcement_type": "Announcement",
-      "period_detail": "",
+      "time_period": "FY to 31 December 2026",
+      "announcement_type": "Trading update",
+      "period_detail": "FY to 31 December 2026",
       "priority": "high",
       "source_format": "html",
       "added_at": "2026-12-17T07:00:31.439+00:00",
       "announcement_id": "investegate:9930132",
       "announcement_aliases": [],
-      "summary_status": "pending",
+      "summary_status": "complete",
       "source_published_at": "2026-12-17T07:00:00+00:00",
       "discovered_at": "2026-12-17T07:00:31.439+00:00",
-      "publication_queued_at": "2026-12-17T07:00:33.744+00:00",
-      "locked": true
+      "summary_completed_at": "2026-12-17T07:00:56.129Z",
+      "publication_queued_at": "2026-12-17T07:01:01.394+00:00",
+      "locked": true,
+      "guidance_locked": true
     },
     {
       "company": "Legal & General Group PLC",
