@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T16:30:20.778+00:00",
+  "generated_at": "2026-12-17T16:30:48.971+00:00",
   "window_start": "2026-12-10",
   "records": [
     {
@@ -7,18 +7,19 @@
       "ticker": "SSE",
       "publish_date": "17 December 2026",
       "date_iso": "2026-12-17",
-      "time_period": "",
-      "announcement_type": "Announcement",
-      "period_detail": "",
-      "priority": "medium",
+      "time_period": "Interim dividend FY to 31 March 2027",
+      "announcement_type": "Dividend declaration",
+      "period_detail": "Interim dividend FY to 31 March 2027",
+      "priority": "low",
       "source_format": "html",
       "added_at": "2026-12-17T16:30:16.356+00:00",
       "announcement_id": "investegate:9932225",
       "announcement_aliases": [],
-      "summary_status": "pending",
+      "summary_status": "complete",
       "source_published_at": "2026-12-17T16:30:00+00:00",
       "discovered_at": "2026-12-17T16:30:16.356+00:00",
-      "publication_queued_at": "2026-12-17T16:30:18.946+00:00",
+      "summary_completed_at": "2026-12-17T16:30:28.829Z",
+      "publication_queued_at": "2026-12-17T16:30:47.854+00:00",
       "locked": true
     },
     {
