@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T10:01:12.056+00:00",
+  "generated_at": "2026-12-18T10:01:43.587+00:00",
   "window_start": "2026-12-11",
   "records": [
     {
@@ -15,10 +15,10 @@
       "added_at": "2026-12-18T10:01:06.593+00:00",
       "announcement_id": "investegate:9933792",
       "announcement_aliases": [],
-      "summary_status": "pending",
+      "summary_status": "review_required",
       "source_published_at": "2026-12-18T10:00:00+00:00",
       "discovered_at": "2026-12-18T10:01:06.593+00:00",
-      "publication_queued_at": "2026-12-18T10:01:09.978+00:00",
+      "publication_queued_at": "2026-12-18T10:01:42.527+00:00",
       "locked": true
     },
     {
@@ -26,18 +26,19 @@
       "ticker": "EXPN",
       "publish_date": "18 December 2026",
       "date_iso": "2026-12-18",
-      "time_period": "",
-      "announcement_type": "Announcement",
-      "period_detail": "",
-      "priority": "medium",
+      "time_period": "FY to 31 March 2027",
+      "announcement_type": "Dividend declaration",
+      "period_detail": "FY to 31 March 2027",
+      "priority": "low",
       "source_format": "html",
       "added_at": "2026-12-18T10:01:06.579+00:00",
       "announcement_id": "investegate:9933794",
       "announcement_aliases": [],
-      "summary_status": "pending",
+      "summary_status": "complete",
       "source_published_at": "2026-12-18T10:00:00+00:00",
       "discovered_at": "2026-12-18T10:01:06.579+00:00",
-      "publication_queued_at": "2026-12-18T10:01:10.081+00:00",
+      "summary_completed_at": "2026-12-18T10:01:24.044Z",
+      "publication_queued_at": "2026-12-18T10:01:42.646+00:00",
       "locked": true
     },
     {
