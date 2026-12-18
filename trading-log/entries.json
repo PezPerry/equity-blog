@@ -2,6 +2,25 @@
   "_comment": "Trading Log registry. Newest first. Rebuild the index and the front-page teaser with: python build-trading-log.py. Register a new entry page (root HTML tagged tile-variant=trading-log) with: python build-trading-log.py --add <file.html>. 'url' is the branded address the row links to; 'source' is the Pages copy (null for entries stored only in Base44). 'time' is the UK time the note went live.",
   "entries": [
     {
+      "slug": "uk-and-us-inflation-nearly-level",
+      "date": "2026-12-18",
+      "time": "16:40",
+      "tag": "Market view",
+      "tickers": [
+        "UK CPI",
+        "US CPI",
+        "UK RATES",
+        "US RATES"
+      ],
+      "companies": "Bank of England, Federal Reserve, Office for National Statistics",
+      "title": "UK and US inflation nearly level",
+      "why": "UK inflation was 3.6% in November and US inflation 3.7%. The Bank of England held at 4% and the Federal Reserve raised its range to 4.00% to 4.25%. Households in both countries expect 3.5% in twelve months' time.",
+      "url": "https://equityandmarketsinsight.com/TradeDetail?slug=uk-and-us-inflation-nearly-level",
+      "source": "uk-and-us-inflation-nearly-level.html",
+      "readMinutes": 5,
+      "related": null
+    },
+    {
       "slug": "north-sea-oil-uk-not-competing-for-capital",
       "date": "2026-12-14",
       "time": "17:03",
