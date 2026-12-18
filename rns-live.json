@@ -1,7 +1,43 @@
 {
-  "generated_at": "2026-12-18T07:46:14.900+00:00",
+  "generated_at": "2026-12-18T07:56:02.914+00:00",
   "window_start": "2026-12-11",
   "records": [
+    {
+      "company": "Gamma Communications",
+      "ticker": "GAMA",
+      "publish_date": "18 December 2026",
+      "date_iso": "2026-12-18",
+      "time_period": "",
+      "announcement_type": "Announcement",
+      "period_detail": "",
+      "priority": "medium",
+      "source_format": "html",
+      "added_at": "2026-12-18T07:55:56.293+00:00",
+      "announcement_id": "advfn:99928480",
+      "announcement_aliases": [],
+      "summary_status": "pending",
+      "discovered_at": "2026-12-18T07:55:56.293+00:00",
+      "publication_queued_at": "2026-12-18T07:56:00.467+00:00",
+      "locked": true
+    },
+    {
+      "company": "XP Power Ltd. (DI)",
+      "ticker": "XPP",
+      "publish_date": "18 December 2026",
+      "date_iso": "2026-12-18",
+      "time_period": "",
+      "announcement_type": "Announcement",
+      "period_detail": "",
+      "priority": "high",
+      "source_format": "html",
+      "added_at": "2026-12-18T07:55:56.279+00:00",
+      "announcement_id": "advfn:99928522",
+      "announcement_aliases": [],
+      "summary_status": "pending",
+      "discovered_at": "2026-12-18T07:55:56.279+00:00",
+      "publication_queued_at": "2026-12-18T07:56:01.691+00:00",
+      "locked": true
+    },
     {
       "company": "Yellow Cake PLC",
       "ticker": "YCA",
@@ -151,12 +187,14 @@
       "source_format": "html",
       "added_at": "2026-12-18T07:00:17.005+00:00",
       "announcement_id": "investegate:9932574",
-      "announcement_aliases": [],
+      "announcement_aliases": [
+        "advfn:99928486"
+      ],
       "summary_status": "complete",
       "source_published_at": "2026-12-18T07:00:00+00:00",
-      "discovered_at": "2026-12-18T07:00:17.005+00:00",
+      "discovered_at": "2026-12-18T07:55:56.263+00:00",
       "summary_completed_at": "2026-12-18T07:00:54.888Z",
-      "publication_queued_at": "2026-12-18T07:01:21.782+00:00",
+      "publication_queued_at": "2026-12-18T07:56:01.035+00:00",
       "locked": true
     },
     {
