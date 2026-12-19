@@ -1,0 +1,690 @@
+{
+  "schema_version": 1,
+  "id": "week-2026-12-18",
+  "title": "Who put the brakes on the shopping trolley?",
+  "summary": "A close vote in London, a rate rise in Frankfurt and two different stories about prices at the checkout. Can you untangle the week’s headlines in ten questions?",
+  "quiz_url": "https://equityandmarketsinsight.com/KnowledgeQuizzes?quiz=week-2026-12-18",
+  "week_ending": "2026-12-18",
+  "release_at": "2026-12-19T08:00:00+00:00",
+  "feature_until": "2026-12-21T00:00:00+00:00",
+  "content_cutoff": "2026-12-18T16:30:00+00:00",
+  "question_count": 10,
+  "cover": {
+    "src": "https://pezperry.github.io/equity-blog/knowledge-quizzes/media/week-2026-12-18/cover.png",
+    "alt": "Imagined editorial satire. Andrew Bailey and Christine Lagarde work pound and euro brake levers beside a runaway shopping trolley.",
+    "caption": "Imagined editorial satire, created with AI. Two central banks wrestle with the cost of a shopping trip."
+  },
+  "status": "published",
+  "questions": [
+    {
+      "id": "basket",
+      "kind": "fact",
+      "prompt": "A shopper compares November’s UK price level with both October and the previous November. Which pattern did the latest Consumer Prices Index (CPI) show?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Prices fell over both periods",
+          "feedback": "The annual change was positive."
+        },
+        {
+          "id": "b",
+          "text": "Prices fell over the month and rose over the year",
+          "feedback": "The two comparisons use different starting points."
+        },
+        {
+          "id": "c",
+          "text": "Prices rose over the month and fell over the year",
+          "feedback": "That reverses the two movements."
+        },
+        {
+          "id": "d",
+          "text": "Prices rose over both periods",
+          "feedback": "November was cheaper on average than October."
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "The UK price index slipped 0.3% from October. It was still 3.6% above November last year. A small step back in one month can leave a sizeable rise over twelve months.",
+      "sources": [
+        {
+          "title": "ONS UK consumer prices, November 2026",
+          "url": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/november2026",
+          "accessed_at": "2026-12-19T08:06:45+00:00",
+          "supports": "Monthly and annual November CPI changes.",
+          "published_at": "2026-12-16"
+        }
+      ],
+      "visual": {
+        "kind": "chart",
+        "src": "https://pezperry.github.io/equity-blog/knowledge-quizzes/media/week-2026-12-18/basket.png",
+        "alt": "One basket, two comparisons. November vs October 2026: -0.3 percent; November vs November 2025: 3.6 percent",
+        "caption": "UK CPI fell over the month but was higher than a year earlier.",
+        "generated": false,
+        "source_urls": [
+          "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/november2026"
+        ],
+        "data": {
+          "x_label": "Measure or period",
+          "y_label": "One basket, two comparisons",
+          "unit": "percent",
+          "points": [
+            {
+              "label": "November vs October 2026",
+              "value": -0.3
+            },
+            {
+              "label": "November vs November 2025",
+              "value": 3.6
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "two-measures",
+      "kind": "fact",
+      "prompt": "Two headlines appeared on inflation day. One said the annual rate was steady, the other said it eased. Which pair of measures explains that?",
+      "options": [
+        {
+          "id": "a",
+          "text": "CPI eased and CPIH held steady",
+          "feedback": "It was CPIH that edged down."
+        },
+        {
+          "id": "b",
+          "text": "CPI and CPIH both eased",
+          "feedback": "CPI stayed at 3.6% to one decimal place."
+        },
+        {
+          "id": "c",
+          "text": "CPI and CPIH both held steady",
+          "feedback": "CPIH was slightly higher in October."
+        },
+        {
+          "id": "d",
+          "text": "CPI held steady and CPIH eased",
+          "feedback": "Both ended at 3.6%, from different starting points."
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "At the published precision, CPI stayed at 3.6%. CPIH, which also includes the housing costs of people who own and live in their homes, fell from 3.7% to 3.6%. The measure matters when comparing headlines.",
+      "sources": [
+        {
+          "title": "ONS UK consumer prices, November 2026",
+          "url": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/november2026",
+          "accessed_at": "2026-12-19T08:06:45+00:00",
+          "supports": "October and November CPI and CPIH rates and the definition of CPIH.",
+          "published_at": "2026-12-16"
+        }
+      ],
+      "visual": {
+        "kind": "chart",
+        "src": "https://pezperry.github.io/equity-blog/knowledge-quizzes/media/week-2026-12-18/measures.png",
+        "alt": "Two UK inflation measures. CPI, October: 3.6 percent; CPI, November: 3.6 percent; CPIH, October: 3.7 percent; CPIH, November: 3.6 percent",
+        "caption": "Annual UK rates for October and November 2026. CPIH includes owner occupiers’ housing costs.",
+        "generated": false,
+        "source_urls": [
+          "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/november2026"
+        ],
+        "data": {
+          "x_label": "Measure or period",
+          "y_label": "Two UK inflation measures",
+          "unit": "percent",
+          "points": [
+            {
+              "label": "CPI, October",
+              "value": 3.6
+            },
+            {
+              "label": "CPI, November",
+              "value": 3.6
+            },
+            {
+              "label": "CPIH, October",
+              "value": 3.7
+            },
+            {
+              "label": "CPIH, November",
+              "value": 3.6
+            }
+          ]
+        }
+      },
+      "follow_up_to": "basket"
+    },
+    {
+      "id": "mpc",
+      "kind": "fact",
+      "prompt": "After raising Bank Rate in November, what did the Bank of England decide in December?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hold it, with a narrow majority",
+          "feedback": "One vote separated the two sides."
+        },
+        {
+          "id": "b",
+          "text": "Raise it again, with a narrow majority",
+          "feedback": "Those favouring a rise were in the minority."
+        },
+        {
+          "id": "c",
+          "text": "Hold it unanimously",
+          "feedback": "Four members wanted another rise."
+        },
+        {
+          "id": "d",
+          "text": "Cut it to reverse the previous rise",
+          "feedback": "No member voted for a cut."
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Five members voted to keep Bank Rate at 4%. The other four favoured 4.25%. A close vote can leave the rate exactly where it was.",
+      "sources": [
+        {
+          "title": "Bank of England monetary policy minutes, December 2026",
+          "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+          "accessed_at": "2026-12-19T08:06:45+00:00",
+          "supports": "November increase and December vote split between holding and raising.",
+          "published_at": "2026-12-17"
+        }
+      ],
+      "visual": {
+        "kind": "chart",
+        "src": "https://pezperry.github.io/equity-blog/knowledge-quizzes/media/week-2026-12-18/vote.png",
+        "alt": "A narrow vote at the Bank. Hold at 4%: 5 votes; Raise to 4.25%: 4 votes",
+        "caption": "Nine members voted on Bank Rate at the meeting ending 16 December 2026.",
+        "generated": false,
+        "source_urls": [
+          "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
+        ],
+        "data": {
+          "x_label": "Measure or period",
+          "y_label": "A narrow vote at the Bank",
+          "unit": "votes",
+          "points": [
+            {
+              "label": "Hold at 4%",
+              "value": 5
+            },
+            {
+              "label": "Raise to 4.25%",
+              "value": 4
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "one-vote",
+      "kind": "mechanism",
+      "prompt": "Suppose one member who voted to hold had backed the proposed rise instead. With every other vote unchanged, what would have won?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A tie",
+          "feedback": "Nine votes split between two options cannot tie."
+        },
+        {
+          "id": "b",
+          "text": "A hold by one vote",
+          "feedback": "The original majority would have lost a member."
+        },
+        {
+          "id": "c",
+          "text": "A rise by one vote",
+          "feedback": "One side loses a vote and the other gains it."
+        },
+        {
+          "id": "d",
+          "text": "A rise by two votes",
+          "feedback": "The margin moves by two, from one behind to one ahead."
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "This is a hypothetical vote. Start with five for a hold and four for a rise. Switching one vote leaves four for a hold and five for a rise. The actual decision was a hold.",
+      "sources": [
+        {
+          "title": "Bank of England monetary policy minutes, December 2026",
+          "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+          "accessed_at": "2026-12-19T08:06:45+00:00",
+          "supports": "Actual votes used as the starting point for the hypothetical switch.",
+          "published_at": "2026-12-17"
+        }
+      ],
+      "visual": {
+        "kind": "chart",
+        "src": "https://pezperry.github.io/equity-blog/knowledge-quizzes/media/week-2026-12-18/vote.png",
+        "alt": "A narrow vote at the Bank. Hold at 4%: 5 votes; Raise to 4.25%: 4 votes",
+        "caption": "Nine members voted on Bank Rate at the meeting ending 16 December 2026.",
+        "generated": false,
+        "source_urls": [
+          "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
+        ],
+        "data": {
+          "x_label": "Measure or period",
+          "y_label": "A narrow vote at the Bank",
+          "unit": "votes",
+          "points": [
+            {
+              "label": "Hold at 4%",
+              "value": 5
+            },
+            {
+              "label": "Raise to 4.25%",
+              "value": 4
+            }
+          ]
+        }
+      },
+      "follow_up_to": "mpc"
+    },
+    {
+      "id": "deposit",
+      "kind": "fact",
+      "prompt": "Across the Channel, what did the European Central Bank announce for its deposit rate on 17 December?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A cut effective immediately",
+          "feedback": "Both the direction and the timing differ."
+        },
+        {
+          "id": "b",
+          "text": "A rise taking effect the following week",
+          "feedback": "The announcement and the change were six days apart."
+        },
+        {
+          "id": "c",
+          "text": "A rise already in force that morning",
+          "feedback": "The new rate applied from 23 December."
+        },
+        {
+          "id": "d",
+          "text": "A hold until the next meeting",
+          "feedback": "The ECB had already decided on a rise."
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "The ECB announced a rise of 25 basis points. The deposit rate was due to move from 2.50% to 2.75% on 23 December. The announcement date can differ from the day the rate changes.",
+      "sources": [
+        {
+          "title": "ECB monetary policy decisions, 17 December 2026",
+          "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+          "accessed_at": "2026-12-19T08:06:46+00:00",
+          "supports": "Decision date, quarter-point increase, new deposit rate and effective date.",
+          "published_at": "2026-12-17"
+        }
+      ],
+      "visual": {
+        "kind": "chart",
+        "src": "https://pezperry.github.io/equity-blog/knowledge-quizzes/media/week-2026-12-18/deposit.png",
+        "alt": "The ECB raises its deposit rate. Before the change: 2.5 percent; From 23 December: 2.75 percent",
+        "caption": "Deposit facility rate. Subtracting the announced quarter-point rise gives the previous rate.",
+        "generated": false,
+        "source_urls": [
+          "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+        ],
+        "data": {
+          "x_label": "Measure or period",
+          "y_label": "The ECB raises its deposit rate",
+          "unit": "percent",
+          "points": [
+            {
+              "label": "Before the change",
+              "value": 2.5
+            },
+            {
+              "label": "From 23 December",
+              "value": 2.75
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "rate-maths",
+      "kind": "mechanism",
+      "prompt": "A headline calls that move a rise of 25 basis points. How would you express the same change in percentage points?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0.025 percentage points",
+          "feedback": "That would be 2.5 basis points."
+        },
+        {
+          "id": "b",
+          "text": "2.5 percentage points",
+          "feedback": "That would be 250 basis points."
+        },
+        {
+          "id": "c",
+          "text": "25 percentage points",
+          "feedback": "That would be 2,500 basis points."
+        },
+        {
+          "id": "d",
+          "text": "0.25 percentage points",
+          "feedback": "One percentage point contains 100 basis points."
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Subtract the old rate from the new one. The difference between 2.75% and 2.50% is 0.25 percentage points. This convention lets people compare changes in rates without confusing them with percentage growth.",
+      "sources": [
+        {
+          "title": "ECB monetary policy decisions, 17 December 2026",
+          "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+          "accessed_at": "2026-12-19T08:06:46+00:00",
+          "supports": "The stated rise in basis points and the deposit rate after the move.",
+          "published_at": "2026-12-17"
+        }
+      ],
+      "visual": {
+        "kind": "chart",
+        "src": "https://pezperry.github.io/equity-blog/knowledge-quizzes/media/week-2026-12-18/deposit.png",
+        "alt": "The ECB raises its deposit rate. Before the change: 2.5 percent; From 23 December: 2.75 percent",
+        "caption": "Deposit facility rate. Subtracting the announced quarter-point rise gives the previous rate.",
+        "generated": false,
+        "source_urls": [
+          "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+        ],
+        "data": {
+          "x_label": "Measure or period",
+          "y_label": "The ECB raises its deposit rate",
+          "unit": "percent",
+          "points": [
+            {
+              "label": "Before the change",
+              "value": 2.5
+            },
+            {
+              "label": "From 23 December",
+              "value": 2.75
+            }
+          ]
+        }
+      },
+      "follow_up_to": "deposit"
+    },
+    {
+      "id": "forecast",
+      "kind": "mechanism",
+      "prompt": "Eurosystem staff see inflation slowing between 2027 and 2029. If their figures prove right, what happens to the average price level over those years?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It keeps rising, more slowly",
+          "feedback": "All three projected rates are positive."
+        },
+        {
+          "id": "b",
+          "text": "It falls back to the 2026 level",
+          "feedback": "That would need enough negative inflation to undo the rises."
+        },
+        {
+          "id": "c",
+          "text": "It stays flat as soon as inflation reaches 2%",
+          "feedback": "A stable price level would mean zero inflation."
+        },
+        {
+          "id": "d",
+          "text": "It rises faster each year",
+          "feedback": "The projected rates decline each year."
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Staff projected annual inflation of 3.1%, 2.3% and 2.0% for those three years. Each positive figure adds to the previous price level. These are forecasts, so the actual path could differ.",
+      "sources": [
+        {
+          "title": "ECB monetary policy decisions, 17 December 2026",
+          "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+          "accessed_at": "2026-12-19T08:06:46+00:00",
+          "supports": "Eurosystem staff projections for headline inflation in 2027, 2028 and 2029.",
+          "published_at": "2026-12-17"
+        }
+      ],
+      "visual": {
+        "kind": "chart",
+        "src": "https://pezperry.github.io/equity-blog/knowledge-quizzes/media/week-2026-12-18/outlook.png",
+        "alt": "The euro area inflation outlook. 2027 forecast: 3.1 percent; 2028 forecast: 2.3 percent; 2029 forecast: 2 percent",
+        "caption": "Eurosystem staff projections for average annual headline inflation. Actual inflation may differ.",
+        "generated": false,
+        "source_urls": [
+          "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+        ],
+        "data": {
+          "x_label": "Measure or period",
+          "y_label": "The euro area inflation outlook",
+          "unit": "percent",
+          "points": [
+            {
+              "label": "2027 forecast",
+              "value": 3.1
+            },
+            {
+              "label": "2028 forecast",
+              "value": 2.3
+            },
+            {
+              "label": "2029 forecast",
+              "value": 2.0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "rate-path",
+      "kind": "mechanism",
+      "prompt": "A friend sees that 2% inflation projection for 2029 and says the ECB has promised a particular sequence of rate cuts. What is missing from that argument?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The forecast is for UK inflation",
+          "feedback": "It concerns the euro area."
+        },
+        {
+          "id": "b",
+          "text": "The forecast already fixes next year’s deposit rate",
+          "feedback": "Inflation and the deposit rate measure different things."
+        },
+        {
+          "id": "c",
+          "text": "Future rate decisions still depend on incoming evidence",
+          "feedback": "The ECB kept its options open."
+        },
+        {
+          "id": "d",
+          "text": "The 2% figure is the latest measured inflation rate",
+          "feedback": "It is a projection for 2029."
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "The ECB said it would assess new information at each meeting. A forecast for what prices might do cannot tell you exactly when policymakers will raise, cut or hold rates.",
+      "sources": [
+        {
+          "title": "ECB monetary policy decisions, 17 December 2026",
+          "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+          "accessed_at": "2026-12-19T08:06:46+00:00",
+          "supports": "The decision describes a data-dependent approach and makes no commitment to a rate path.",
+          "published_at": "2026-12-17"
+        }
+      ],
+      "visual": {
+        "kind": "chart",
+        "src": "https://pezperry.github.io/equity-blog/knowledge-quizzes/media/week-2026-12-18/outlook.png",
+        "alt": "The euro area inflation outlook. 2027 forecast: 3.1 percent; 2028 forecast: 2.3 percent; 2029 forecast: 2 percent",
+        "caption": "Eurosystem staff projections for average annual headline inflation. Actual inflation may differ.",
+        "generated": false,
+        "source_urls": [
+          "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+        ],
+        "data": {
+          "x_label": "Measure or period",
+          "y_label": "The euro area inflation outlook",
+          "unit": "percent",
+          "points": [
+            {
+              "label": "2027 forecast",
+              "value": 3.1
+            },
+            {
+              "label": "2028 forecast",
+              "value": 2.3
+            },
+            {
+              "label": "2029 forecast",
+              "value": 2.0
+            }
+          ]
+        }
+      },
+      "follow_up_to": "forecast"
+    },
+    {
+      "id": "shops",
+      "kind": "fact",
+      "prompt": "What happened to the quantity of goods bought in Great Britain in November compared with October?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It fell as September’s decline continued",
+          "feedback": "The direction had already changed in October."
+        },
+        {
+          "id": "b",
+          "text": "It rose more slowly than in October",
+          "feedback": "Both months recorded growth, with a smaller rise in November."
+        },
+        {
+          "id": "c",
+          "text": "It rose faster than in October",
+          "feedback": "October’s revised increase was twice November’s."
+        },
+        {
+          "id": "d",
+          "text": "It stayed exactly level",
+          "feedback": "The estimated change was small but positive."
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "The ONS estimated that sales volumes rose 0.3% in November after an updated 0.6% rise in October. Volume measures how much shoppers bought, so higher prices alone cannot explain this rise.",
+      "sources": [
+        {
+          "title": "ONS retail sales in Great Britain, November 2026",
+          "url": "https://www.ons.gov.uk/businessindustryandtrade/retailindustry/bulletins/retailsales/november2026",
+          "accessed_at": "2026-12-19T08:06:46+00:00",
+          "supports": "Seasonally adjusted monthly retail sales volume changes in Great Britain.",
+          "published_at": "2026-12-18"
+        }
+      ],
+      "visual": {
+        "kind": "chart",
+        "src": "https://pezperry.github.io/equity-blog/knowledge-quizzes/media/week-2026-12-18/shops.png",
+        "alt": "How much did shoppers buy?. September: -0.7 percent; October: 0.6 percent; November: 0.3 percent",
+        "caption": "Monthly changes in retail volumes in Great Britain, seasonally adjusted. September and October were revised.",
+        "generated": false,
+        "source_urls": [
+          "https://www.ons.gov.uk/businessindustryandtrade/retailindustry/bulletins/retailsales/november2026"
+        ],
+        "data": {
+          "x_label": "Measure or period",
+          "y_label": "How much did shoppers buy?",
+          "unit": "percent",
+          "points": [
+            {
+              "label": "September",
+              "value": -0.7
+            },
+            {
+              "label": "October",
+              "value": 0.6
+            },
+            {
+              "label": "November",
+              "value": 0.3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "revision",
+      "kind": "mechanism",
+      "prompt": "A commentator says October sales shrank because the ONS revised its estimate down. What actually changed?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The ONS switched from volume to spending",
+          "feedback": "Both estimates measure the quantity bought."
+        },
+        {
+          "id": "b",
+          "text": "The comparison switched to the previous year",
+          "feedback": "Both compare October with September."
+        },
+        {
+          "id": "c",
+          "text": "Growth turned into a fall",
+          "feedback": "The revised figure remained above zero."
+        },
+        {
+          "id": "d",
+          "text": "The estimated increase got smaller",
+          "feedback": "The revision reduced the size of the rise."
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "October’s estimated growth went from 0.7% to 0.6%. That is a downward revision of 0.1 percentage points. It still means shoppers bought more than in September.",
+      "sources": [
+        {
+          "title": "ONS retail sales in Great Britain, November 2026",
+          "url": "https://www.ons.gov.uk/businessindustryandtrade/retailindustry/bulletins/retailsales/november2026",
+          "accessed_at": "2026-12-19T08:06:46+00:00",
+          "supports": "Previous and revised October monthly sales volume growth estimates.",
+          "published_at": "2026-12-18"
+        }
+      ],
+      "visual": {
+        "kind": "chart",
+        "src": "https://pezperry.github.io/equity-blog/knowledge-quizzes/media/week-2026-12-18/revisions.png",
+        "alt": "A second look at October. First estimate: 0.7 percent; Revised estimate: 0.6 percent",
+        "caption": "October 2026 retail sales volumes in Great Britain compared with September, seasonally adjusted.",
+        "generated": false,
+        "source_urls": [
+          "https://www.ons.gov.uk/businessindustryandtrade/retailindustry/bulletins/retailsales/november2026"
+        ],
+        "data": {
+          "x_label": "Measure or period",
+          "y_label": "A second look at October",
+          "unit": "percent",
+          "points": [
+            {
+              "label": "First estimate",
+              "value": 0.7
+            },
+            {
+              "label": "Revised estimate",
+              "value": 0.6
+            }
+          ]
+        }
+      },
+      "follow_up_to": "shops"
+    }
+  ],
+  "related_articles": [
+    {
+      "title": "Inflation turned up in July. The story underneath is cooling. (UK inflation background, 25 August 2026)",
+      "url": "https://equityandmarketsinsight.com/LongReads/2026-08-uk-inflation-outlook",
+      "metered": true
+    }
+  ],
+  "review": {
+    "reviewed_at": "2026-12-19T08:07:02+00:00",
+    "reviewer": "Codex editorial review, 19 December 2026",
+    "source_check": true,
+    "one_best_answer_check": true,
+    "visual_check": true,
+    "article_links_check": true
+  }
+}
