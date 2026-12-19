@@ -516,7 +516,7 @@ h2.h .sub{font-weight:400;font-style:italic;color:var(--slate)}
       <div class="t">
         <div class="kick">Regulatory news</div>
         <h2 class="h" id="rns-h"><a target="_top" href="https://equityandmarketsinsight.com/RNSNews">RNS News</a></h2>
-        <p class="lede">Find our summaries updated throughout the day of the Regulatory News Service</p>
+        <p class="lede">Headlines from public company announcements. Open RNS News for full summaries.</p>
         <div class="tools">
           <a class="all" target="_top" href="https://equityandmarketsinsight.com/RNSNews">All<span class="vh"> RNS news</span> <span aria-hidden="true">→</span></a>
           <button type="button" class="tog" aria-expanded="true" aria-label="Collapse or expand RNS News"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 15l6-6 6 6"></path></svg></button>
@@ -999,8 +999,8 @@ const brandedHref=f=>/^https?:/.test(f)?f:
   setInterval(function(){if(!document.hidden)load();},9e5);
 })();
 
-/* RNS News: the six newest one-line summaries from rns-feed.xml (headlines only), each linking to that item in the RNS section.
-   High and medium priority first choice; low-priority items only fill the row if there are too few. */
+/* RNS News: keep selection and links from public RSS; overlay a separately approved public issuer title by exact item GUID.
+   Neither request uses a Premium feed. Missing or ambiguous teasers leave the existing public RSS wording unchanged. */
 (function(){
   var list=document.getElementById('rnsList');if(!list)return;
   var MAX=6,MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
@@ -1008,7 +1008,31 @@ const brandedHref=f=>/^https?:/.test(f)?f:
   function txt(n,tag){var e=n.getElementsByTagName(tag)[0];return e?(e.textContent||'').trim():'';}
   function when(id){var m=/^(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2})/.exec(id);return m?(+m[3])+' '+MON[+m[2]-1]+' '+m[1]+' · '+m[4]+':'+m[5]:'';}
   function failed(){list.innerHTML='<p class="rns-note">The latest announcements could not be loaded just now. <a target="_top" href="'+SITE+'/RNSNews">Open RNS News</a>.</p>';}
-  fetch('rns-feed.xml?t='+Math.floor(Date.now()/6e5),{cache:'no-store'}).then(function(r){if(!r.ok)throw new Error(r.status);return r.text();}).then(function(x){
+  function teaserMap(data){
+    var byId=Object.create(null), duplicates=Object.create(null);
+    if(!data||data.version!==1||!Array.isArray(data.items)||data.items.length>50)return byId;
+    data.items.forEach(function(row){
+      if(!row||typeof row!=='object'||Object.keys(row).length!==3
+        ||typeof row.item_anchor!=='string'||typeof row.company!=='string'||typeof row.headline!=='string'
+        ||!row.company.trim()||row.company.length>140||!row.headline.trim()||row.headline.length>180
+        ||!/^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(?:\.[0-9]{1,6})?(?:Z|[+-][0-9]{2}:[0-9]{2})$/.test(row.item_anchor)
+        ||!/\p{L}/u.test(row.headline)||/^(?:premium (?:announcement|content)|announcement|sign in to read)[.!]?$/i.test(row.headline.trim()))return;
+      if(byId[row.item_anchor]||duplicates[row.item_anchor]){
+        delete byId[row.item_anchor];duplicates[row.item_anchor]=true;return;
+      }
+      byId[row.item_anchor]=row;
+    });
+    return byId;
+  }
+  var suffix='?t='+Math.floor(Date.now()/6e5);
+  var rss=fetch('rns-feed.xml'+suffix,{cache:'no-store'}).then(function(r){if(!r.ok)throw new Error(r.status);return r.text();});
+  var controller=new AbortController();
+  var timer=setTimeout(function(){controller.abort();},2500);
+  var teasers=fetch('rns-home.json'+suffix,{cache:'no-store',signal:controller.signal})
+    .then(function(r){if(!r.ok)throw new Error(r.status);return r.json();})
+    .then(teaserMap).catch(function(){return Object.create(null);}).finally(function(){clearTimeout(timer);});
+  Promise.all([rss,teasers]).then(function(parts){
+    var x=parts[0], byId=parts[1];
     var doc=new DOMParser().parseFromString(x,'application/xml');
     var items=Array.prototype.map.call(doc.getElementsByTagName('item'),function(n){
       var t=txt(n,'title'),cut=t.indexOf(' — '),id=txt(n,'guid'),p=/^\[([A-Z]+)\]/.exec(txt(n,'description'));
@@ -1017,12 +1041,15 @@ const brandedHref=f=>/^https?:/.test(f)?f:
     if(!items.length)throw new Error('empty');
     var pick=items.filter(function(i){return i.pr!=='LOW';}).slice(0,MAX);
     if(pick.length<MAX){pick=items.slice(0,MAX);}
+    var rssIds=Object.create(null);
+    items.forEach(function(i){rssIds[i.id]=(rssIds[i.id]||0)+1;});
     list.innerHTML=pick.map(function(i){
       var pr=i.pr?i.pr.charAt(0)+i.pr.slice(1).toLowerCase():'';
+      var teaser=byId[i.id], headline=teaser&&rssIds[i.id]===1&&teaser.company===i.co?teaser.headline:i.hl;
       return '<a class="tl-row rns-row" target="_top" href="'+SITE+'/RNSNews#item='+encodeURIComponent(i.id)+'">'
         +'<span class="tl-date">'+esc(when(i.id))+'</span>'
         +'<span class="tl-pill">'+esc(pr||'RNS')+'</span>'
-        +'<span><span class="rns-co">'+esc(i.co)+'</span>'+(i.hl?'<span class="rns-hl">'+esc(i.hl)+'</span>':'')+'</span></a>';
+        +'<span><span class="rns-co">'+esc(i.co)+'</span>'+(headline?'<span class="rns-hl">'+esc(headline)+'</span>':'')+'</span></a>';
     }).join('');
   }).catch(failed);
 })();
