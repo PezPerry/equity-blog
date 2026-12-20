@@ -1,7 +1,7 @@
 {
  "snapshot_version": 1,
- "generated_at_utc": "2026-12-19T07:00:09.497266+00:00",
- "synced_at_utc": "2026-12-19T07:10:02+00:00",
+ "generated_at_utc": "2026-12-20T07:00:08.609372+00:00",
+ "synced_at_utc": "2026-12-20T07:10:03+00:00",
  "note": "Latest prices, checked about once an hour and possibly delayed, compared with the last completed close.",
  "instruments": [
   {
@@ -56,14 +56,14 @@
    "id": "brent",
    "name": "Brent crude futures",
    "units": "USD per barrel",
-   "latest": 90.0199966430664,
+   "latest": 87.80000305175781,
    "previous": 89.66000366210938,
-   "change": 0.004015089964904517,
-   "score": 0.06971904994361404,
+   "change": -0.020745042765792365,
+   "score": -0.3602222329543946,
    "observation_date": "2026-12-18",
    "previous_date": "2026-12-17",
-   "direction": "Up",
-   "description": "Rising slightly",
+   "direction": "Down",
+   "description": "Falling",
    "status": "Market closed",
    "roll_warning": "Rolling front-contract series: expiry/roll can cause artificial daily jumps. Yahoo does not supply a verified daily contract mapping here, so no roll adjustment is claimed. Closes are not guaranteed official settlements.",
    "live": null
