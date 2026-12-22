@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T07:35:46.203+00:00",
+  "generated_at": "2026-12-22T07:36:17.740+00:00",
   "window_start": "2026-12-15",
   "records": [
     {
@@ -8,16 +8,17 @@
       "publish_date": "22 December 2026",
       "date_iso": "2026-12-22",
       "time_period": "",
-      "announcement_type": "Announcement",
+      "announcement_type": "Board / management change",
       "period_detail": "",
       "priority": "medium",
       "source_format": "html",
       "added_at": "2026-12-22T07:35:37.656+00:00",
       "announcement_id": "advfn:99947211",
       "announcement_aliases": [],
-      "summary_status": "pending",
+      "summary_status": "complete",
       "discovered_at": "2026-12-22T07:35:37.656+00:00",
-      "publication_queued_at": "2026-12-22T07:35:44.278+00:00",
+      "summary_completed_at": "2026-12-22T07:35:51.089Z",
+      "publication_queued_at": "2026-12-22T07:36:15.159+00:00",
       "locked": true
     },
     {
@@ -25,18 +26,20 @@
       "ticker": "RKT",
       "publish_date": "22 December 2026",
       "date_iso": "2026-12-22",
-      "time_period": "",
-      "announcement_type": "Announcement",
-      "period_detail": "",
+      "time_period": "FY to 31 December 2026",
+      "announcement_type": "Trading update",
+      "period_detail": "FY to 31 December 2026",
       "priority": "high",
       "source_format": "html",
       "added_at": "2026-12-22T07:35:37.644+00:00",
       "announcement_id": "advfn:99947203",
       "announcement_aliases": [],
-      "summary_status": "pending",
+      "summary_status": "complete",
       "discovered_at": "2026-12-22T07:35:37.644+00:00",
-      "publication_queued_at": "2026-12-22T07:35:43.119+00:00",
-      "locked": true
+      "summary_completed_at": "2026-12-22T07:36:04.885Z",
+      "publication_queued_at": "2026-12-22T07:36:14.959+00:00",
+      "locked": true,
+      "guidance_locked": true
     },
     {
       "company": "AstraZeneca",
