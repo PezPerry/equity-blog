@@ -1,7 +1,25 @@
 {
-  "generated_at": "2026-12-23T07:16:05.764+00:00",
+  "generated_at": "2026-12-23T07:55:46.241+00:00",
   "window_start": "2026-12-16",
   "records": [
+    {
+      "company": "RTW Biotech Opportunities Ltd",
+      "ticker": "RTW",
+      "publish_date": "23 December 2026",
+      "date_iso": "2026-12-23",
+      "time_period": "",
+      "announcement_type": "Announcement",
+      "period_detail": "",
+      "priority": "medium",
+      "source_format": "html",
+      "added_at": "2026-12-23T07:55:40.259+00:00",
+      "announcement_id": "advfn:99956686",
+      "announcement_aliases": [],
+      "summary_status": "pending",
+      "discovered_at": "2026-12-23T07:55:40.259+00:00",
+      "publication_queued_at": "2026-12-23T07:55:44.821+00:00",
+      "locked": true
+    },
     {
       "company": "Barclays PLC",
       "ticker": "BARC",
@@ -54,12 +72,14 @@
       "source_format": "html",
       "added_at": "2026-12-23T07:00:34.559+00:00",
       "announcement_id": "investegate:9939979",
-      "announcement_aliases": [],
+      "announcement_aliases": [
+        "advfn:99956674"
+      ],
       "summary_status": "complete",
       "source_published_at": "2026-12-23T07:00:00+00:00",
-      "discovered_at": "2026-12-23T07:00:34.559+00:00",
+      "discovered_at": "2026-12-23T07:55:40.243+00:00",
       "summary_completed_at": "2026-12-23T07:01:09.614Z",
-      "publication_queued_at": "2026-12-23T07:01:28.887+00:00",
+      "publication_queued_at": "2026-12-23T07:55:44.555+00:00",
       "locked": true
     },
     {
@@ -94,12 +114,14 @@
       "source_format": "html",
       "added_at": "2026-12-23T07:00:34.524+00:00",
       "announcement_id": "investegate:9940009",
-      "announcement_aliases": [],
+      "announcement_aliases": [
+        "advfn:99956699"
+      ],
       "summary_status": "complete",
       "source_published_at": "2026-12-23T07:00:00+00:00",
-      "discovered_at": "2026-12-23T07:00:34.524+00:00",
+      "discovered_at": "2026-12-23T07:55:40.277+00:00",
       "summary_completed_at": "2026-12-23T07:01:09.574Z",
-      "publication_queued_at": "2026-12-23T07:01:29.151+00:00",
+      "publication_queued_at": "2026-12-23T07:55:45.191+00:00",
       "locked": true
     },
     {
