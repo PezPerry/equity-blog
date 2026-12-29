@@ -1,7 +1,7 @@
 {
  "snapshot_version": 1,
  "generated_at_utc": "2026-12-29T07:00:09.530872+00:00",
- "synced_at_utc": "2026-12-29T11:10:05+00:00",
+ "synced_at_utc": "2026-12-29T12:10:03+00:00",
  "note": "Latest prices, checked about once an hour and possibly delayed, compared with the last completed close.",
  "instruments": [
   {
@@ -19,10 +19,10 @@
    "status": "Latest completed session",
    "roll_warning": null,
    "live": {
-    "price": 10944.93,
-    "change": 0.0006335710367526559,
-    "score": 0.03809893695436083,
-    "as_at_utc": "2026-12-29T10:55:13+00:00",
+    "price": 10938.2,
+    "change": 1.8284878405605554e-05,
+    "score": 0.0010995364200420096,
+    "as_at_utc": "2026-12-29T11:55:12+00:00",
     "session_date": "2026-12-29",
     "direction": "Up",
     "description": "Little changed"
@@ -59,10 +59,10 @@
    "status": "Latest completed session",
    "roll_warning": null,
    "live": {
-    "price": 15.86,
-    "change": 0.027867769690191224,
-    "score": -0.09901928247486176,
-    "as_at_utc": "2026-12-29T10:55:01+00:00",
+    "price": 16.03,
+    "change": 0.03888526785206592,
+    "score": -0.138166468445791,
+    "as_at_utc": "2026-12-29T11:55:01+00:00",
     "session_date": "2026-12-29",
     "direction": "Up",
     "description": "Anxiety rising slightly"
@@ -83,10 +83,10 @@
    "status": "Latest completed session",
    "roll_warning": "Rolling front-contract series: expiry/roll can cause artificial daily jumps. Yahoo does not supply a verified daily contract mapping here, so no roll adjustment is claimed. Closes are not guaranteed official settlements.",
    "live": {
-    "price": 88.55,
-    "change": -0.01774821407429039,
-    "score": -0.3076701986973272,
-    "as_at_utc": "2026-12-29T11:00:08+00:00",
+    "price": 88.36,
+    "change": -0.019855812485649937,
+    "score": -0.34420599994938017,
+    "as_at_utc": "2026-12-29T12:00:08+00:00",
     "session_date": "2026-12-29",
     "direction": "Down",
     "description": "Falling"
@@ -107,10 +107,10 @@
    "status": "Latest completed session",
    "roll_warning": "Rolling front-contract series: expiry/roll can cause artificial daily jumps. Yahoo does not supply a verified daily contract mapping here, so no roll adjustment is claimed. Closes are not guaranteed official settlements.",
    "live": {
-    "price": 2.755,
-    "change": -0.07766989937889845,
+    "price": 2.769,
+    "change": -0.07298292246104165,
     "score": -1.0,
-    "as_at_utc": "2026-12-29T11:00:02+00:00",
+    "as_at_utc": "2026-12-29T12:00:11+00:00",
     "session_date": "2026-12-29",
     "direction": "Down",
     "description": "Falling strongly"
@@ -131,12 +131,12 @@
    "status": "Latest completed session",
    "roll_warning": "Rolling front-contract series: expiry/roll can cause artificial daily jumps. Yahoo does not supply a verified daily contract mapping here, so no roll adjustment is claimed. Closes are not guaranteed official settlements.",
    "live": {
-    "price": 3607.3,
-    "change": 0.0011656357664007189,
-    "score": 0.03563512808745271,
-    "as_at_utc": "2026-12-29T11:00:11+00:00",
+    "price": 3602.7,
+    "change": -0.00011104261480565647,
+    "score": -0.0033947292248794197,
+    "as_at_utc": "2026-12-29T12:00:10+00:00",
     "session_date": "2026-12-29",
-    "direction": "Up",
+    "direction": "Down",
     "description": "Little changed"
    }
   },
@@ -155,10 +155,10 @@
    "status": "Latest completed session",
    "roll_warning": null,
    "live": {
-    "price": 100.91095480252226,
-    "change": 0.001954551426189388,
-    "score": 0.5237925110778978,
-    "as_at_utc": "2026-12-29T11:09:42+00:00",
+    "price": 100.95494625096698,
+    "change": 0.0023913467382472575,
+    "score": 0.6408475602642458,
+    "as_at_utc": "2026-12-29T12:09:43+00:00",
     "session_date": "2026-12-29",
     "direction": "Up",
     "description": "Strengthening"
@@ -179,10 +179,10 @@
    "status": "Latest completed session",
    "roll_warning": null,
    "live": {
-    "price": 106.385,
-    "change": -0.00014099178255422284,
-    "score": -0.020396785687772662,
-    "as_at_utc": "2026-12-29T11:00:13+00:00",
+    "price": 106.365,
+    "change": -0.00032896170467067165,
+    "score": -0.04758973372842919,
+    "as_at_utc": "2026-12-29T12:00:11+00:00",
     "session_date": "2026-12-29",
     "direction": "Down",
     "description": "Little changed"
